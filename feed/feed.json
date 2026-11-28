@@ -1,12 +1,11 @@
 {
- "generated": "2026-11-28 18:51 UTC",
+ "generated": "2026-11-28 23:33 UTC",
  "report": [
-  "Last run: 2026-11-28T18:48+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 478 postings in total, and 227 matched your skills.",
+  "Last run: 2026-11-28T23:32+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 480 postings in total, and 223 matched your skills.",
   "These sources could not be reached: themuse.",
-  "27 postings were scored against your CV this run.",
+  "16 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-  "2 cover letters were written.",
   "No application emails were sent this run.",
   "Overall, 76 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
  ],
@@ -16,12 +15,12 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 332,
-    "week": 1745,
+    "today": 348,
+    "week": 1761,
     "limited": 5,
     "overloaded": 227,
-    "tokens_in": 1818739,
-    "tokens_out": 130843
+    "tokens_in": 1840666,
+    "tokens_out": 132416
    },
    {
     "process": "letters",
@@ -34,9 +33,9 @@
    },
    {
     "process": "web_search",
-    "today": 24,
-    "week": 128,
-    "limited": 128,
+    "today": 28,
+    "week": 132,
+    "limited": 132,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -1432,12 +1431,12 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-11-28T18:48+00:00",
+ "last_run": "2026-11-28T23:32+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 7 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
-  "- jobicy: 48 fetched, 43 passed filter",
+  "- jobicy: 50 fetched, 44 passed filter",
   "- remoteok: 100 fetched, 39 passed filter",
   "- greenhouse: 64 fetched, 33 passed filter",
   "- lever: 0 fetched, 0 passed filter",
@@ -1448,23 +1447,23 @@
   "- jooble: 0 fetched, 0 passed filter",
   "- arbeitnow: 50 fetched, 20 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 46 passed filter",
+  "- weworkremotely: 100 fetched, 41 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 64 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 10 linked pages",
   "- 26 jobs older than 30 days skipped",
-  "- 27 new jobs sent to scoring",
+  "- 16 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 75: Practicante en Product Management at Sezzle. Blockers: none",
-  "  - 45: Sales Operations Analyst at Ping Identity. Blockers: none",
-  "  - 25: Events Lead, Product & Financial Services at Stripe. Blockers: Requires an experienced events professional with substantial portfolio management experience.",
-  "  - 15: [Fiat] Payment Operations Specialist - Brazil at Bybit. Blockers: Candidate is not based in Brazil and lacks expertise in the Brazilian banking and regulatory landscape (BRL payment methods).",
-  "  - 15: Legal Intern (Practicante / Becario de Derecho) at Sezzle. Blockers: Requires a degree in Law (Derecho) or a related field."
+  "  - 25: Senior Third Party Vendor Analyst at GR8 Global. Blockers: Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
+  "  - 25: Customer Success Internship (f/m/d) at bunch. Blockers: Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
+  "  - 15: Solutions Engineer: ERP Integrations Expert (d/f/m) at Luminovo GmbH. Blockers: Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
+  "  - 15: Praktikant*in Brand & Product Marketing (m/w/d) at Amperecloud GmbH. Blockers: Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
+  "  - 15: Payroll Tax Analyst at Cummins. Blockers: Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)"
  ],
  "stats": {
-  "jobs_scored": 1753,
+  "jobs_scored": 1769,
   "strong": 132,
   "drafts": 133,
   "sent_today": 1,
@@ -1473,7 +1472,7 @@
  "skills": [
   {
    "skill": "Python",
-   "count": 73,
+   "count": 77,
    "examples": [
     "Financial Analyst at CertiK",
     "Data Science Intern at Corporate Web Solutions",
@@ -1508,6 +1507,15 @@
    ]
   },
   {
+   "skill": "Sql",
+   "count": 51,
+   "examples": [
+    "Practicante en Product Management at Sezzle",
+    "Financial Analyst at CertiK",
+    "Revenue Operations Analyst at Augment"
+   ]
+  },
+  {
    "skill": "Enterprise Sales",
    "count": 50,
    "examples": [
@@ -1517,17 +1525,8 @@
    ]
   },
   {
-   "skill": "Sql",
-   "count": 49,
-   "examples": [
-    "Practicante en Product Management at Sezzle",
-    "Financial Analyst at CertiK",
-    "Revenue Operations Analyst at Augment"
-   ]
-  },
-  {
    "skill": "Executive Leadership",
-   "count": 47,
+   "count": 48,
    "examples": [
     "Chief of Staff Director, Product at Affirm",
     "Director Technology & Data Intelligence (w/m/d) at enua Pharma GmbH",
@@ -1536,16 +1535,16 @@
   },
   {
    "skill": "German Language",
-   "count": 46,
+   "count": 47,
    "examples": [
     "Launch Intern (f/m/d) at Upvest",
-    "Working student Digital Learning & Technical Documentation (m/w/d) at Dornier MedTech GmbH",
-    "Quality Assurance & Documentation Technician (m/f/d) at Esmc"
+    "Customer Success Internship (f/m/d) at bunch",
+    "Working student Digital Learning & Technical Documentation (m/w/d) at Dornier MedTech GmbH"
    ]
   },
   {
    "skill": "German Language Proficiency",
-   "count": 39,
+   "count": 42,
    "examples": [
     "Interne Projekt- und Prozessanalyse (m/w/d) at S-Akquise GmbH",
     "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH",
@@ -2500,7 +2499,7 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-practicante-en-product-management",
    "drafted": true,
    "pdf": "sezzle-practicante-en-product-management-4738c15a",
-   "recent": true
+   "recent": false
   },
   {
    "score": 65,
@@ -3761,7 +3760,7 @@
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-sales-operations-analyst",
    "drafted": true,
    "pdf": "ping-identity-sales-operations-analyst-1967c1cd",
-   "recent": true
+   "recent": false
   },
   {
    "score": 40,
@@ -5192,6 +5191,43 @@
     "marketing strategy"
    ],
    "url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 25,
+   "title": "Senior Third Party Vendor Analyst",
+   "company": "GR8 Global",
+   "location": "Philippines",
+   "source": "Himalayas",
+   "reason": "The job is a senior-level position requiring 2-5 years of experience specifically in third-party risk management and relevant risk certifications, which exceeds the candidate's junior-level background.",
+   "blockers": "Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
+   "gaps": [
+    "third-party risk management",
+    "vendor management",
+    "CTPRP/CISA/CRISC/CISSP certifications",
+    "regulatory compliance"
+   ],
+   "url": "https://himalayas.app/companies/gr8-global/jobs/senior-third-party-vendor-analyst?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 25,
+   "title": "Customer Success Internship (f/m/d)",
+   "company": "bunch",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "The candidate has a background in finance and process review, but this is a customer success internship located in Hamburg, Germany, requiring physical presence or EU residency and ideally German language skills.",
+   "blockers": "Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
+   "gaps": [
+    "German language",
+    "customer success experience",
+    "private asset investing knowledge"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -11832,7 +11868,7 @@
    "url": "https://weworkremotely.com/remote-jobs/bybit-fiat-payment-operations-specialist-brazil",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -11851,6 +11887,64 @@
     "Notion"
    ],
    "url": "https://weworkremotely.com/remote-jobs/sezzle-legal-intern-practicante-becario-de-derecho",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "Payroll Tax Analyst",
+   "company": "Cummins",
+   "location": "Mexico",
+   "source": "Himalayas",
+   "reason": "The job requires handling U.S. and Canadian payroll tax compliance and operations, which do not align with the candidate's Nigerian experience and geographical location.",
+   "blockers": "Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)",
+   "gaps": [
+    "U.S. payroll tax compliance",
+    "Canadian payroll tax compliance",
+    "ADP GlobalView",
+    "SAP"
+   ],
+   "url": "https://himalayas.app/companies/cummins/jobs/payroll-tax-analyst?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+   "company": "Luminovo GmbH",
+   "location": "🇪🇺 Europe (remote)",
+   "source": "Arbeitnow",
+   "reason": "The role requires software engineering skills like writing Python and building REST API connectors, which do not match the candidate's finance and accounting background.",
+   "blockers": "Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
+   "gaps": [
+    "Python",
+    "REST APIs",
+    "database access",
+    "ERP implementation engineering"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
+   "company": "Amperecloud GmbH",
+   "location": "Berlin , Berlin, Germany",
+   "source": "Arbeitnow",
+   "reason": "This is a brand and product marketing internship based in Berlin requiring German language skills and marketing experience, which completely misaligns with the candidate's finance, accounting, and Nigeria/remote preferences.",
+   "blockers": "Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
+   "gaps": [
+    "German language proficiency",
+    "brand marketing",
+    "copywriting",
+    "content creation",
+    "product marketing"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-160456",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -21688,7 +21782,7 @@
    "url": "https://weworkremotely.com/remote-jobs/bitwarden-sr-product-marketing-manager-secrets-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21707,7 +21801,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-capacity-delivery-canada",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21727,7 +21821,7 @@
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-enterprise-account-executive-growth-meta-remote-spain",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21746,7 +21840,7 @@
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-enterprise-account-executive-acquisition-tokyo-japan",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21765,7 +21859,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-west",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21787,7 +21881,7 @@
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-field-partner-marketing-manager-us-enterprise",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21806,7 +21900,7 @@
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-l2c-process-owner",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21826,7 +21920,7 @@
    "url": "https://weworkremotely.com/remote-jobs/databricks-named-core-account-executive-gaming",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21845,7 +21939,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-core-account-executive-dach",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21865,7 +21959,7 @@
    "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -21887,6 +21981,44 @@
     "coding"
    ],
    "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "Customer Success Manager - Renewable Supply",
+   "company": "trawa",
+   "location": "Berlin HQ",
+   "source": "Arbeitnow",
+   "reason": "The candidate lacks the required 2-4 years of experience in key account management within the energy sector, and the role is based in Berlin, whereas the candidate is seeking remote work or roles in Nigeria.",
+   "blockers": "2-4 years experience in key account management in the energy sector required; location in Berlin, Germany required.",
+   "gaps": [
+    "key account management",
+    "energy sector experience",
+    "German language proficiency",
+    "C-level stakeholder management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Strategic Procurement Engineer (m/f/d)",
+   "company": "TYTAN Technologies GmbH",
+   "location": "Munich, Bayern, Germany",
+   "source": "Arbeitnow",
+   "reason": "The role is a senior procurement engineering position requiring extensive industry experience and technical engineering expertise, which heavily misaligns with the candidate's entry-level accounting profile.",
+   "blockers": "Senior role requiring proven track record and technical engineering background; international relocation to Germany required.",
+   "gaps": [
+    "Strategic procurement experience",
+    "technical engineering degree",
+    "supplier management",
+    "contract negotiation"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-strategic-procurement-engineer-munich-26119",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -29178,7 +29310,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29196,7 +29328,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-money-movement",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29215,7 +29347,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-customer-engagement-experience",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29234,7 +29366,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-mid-market-east",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29254,7 +29386,7 @@
    "url": "https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29273,7 +29405,7 @@
    "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-simple-trading-growth-retention",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29293,7 +29425,7 @@
    "url": "https://weworkremotely.com/remote-jobs/glean-mid-market-account-executive-central",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29313,7 +29445,7 @@
    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-manager-security-operations-center",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29333,7 +29465,7 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-ads-product-innovation",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -29352,6 +29484,109 @@
     "Rally"
    ],
    "url": "https://weworkremotely.com/remote-jobs/mercury-research-operations-lead",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "Lead Data Manager",
+   "company": "United-Biosource-Corporation",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The role requires 5+ years of clinical data management experience, which significantly exceeds the candidate's experience level.",
+   "blockers": "5+ years of clinical data management experience required.",
+   "gaps": [
+    "clinical data management experience",
+    "Merative Zelta",
+    "database build specifications"
+   ],
+   "url": "https://himalayas.app/companies/united-biosource-corporation/jobs/lead-data-manager?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Group Chief Procurement Officer (Group CPO) – Insurance & Investment",
+   "company": "TheHiveCareers",
+   "location": "Sint Maarten (Dutch part)",
+   "source": "Himalayas",
+   "reason": "This is a C-suite executive procurement role requiring extensive senior leadership experience, which does not match an entry-level candidate with under a year of junior experience.",
+   "blockers": "Requires extensive senior executive experience (Group Chief Procurement Officer level) which the candidate lacks.",
+   "gaps": [
+    "procurement strategy",
+    "strategic sourcing",
+    "vendor management",
+    "cost optimization",
+    "executive leadership"
+   ],
+   "url": "https://himalayas.app/companies/thehivecareers/jobs/group-chief-procurement-officer-group-cpo-insurance-investment-272777269?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "OT Compliance Engineer (GxP), Poland",
+   "company": "Yadimen Consulting Limited",
+   "location": "Poland",
+   "source": "Himalayas",
+   "reason": "The role requires specialized OT compliance, engineering, and IT/OT integration skills in pharmaceutical manufacturing, which do not align with the candidate's finance, accounting, and general administrative background.",
+   "blockers": "Candidate lacks required OT compliance, IT/OT integration, and Computer System Validation engineering experience.",
+   "gaps": [
+    "OT compliance",
+    "IT/OT integration",
+    "Computer System Validation",
+    "GxP",
+    "LeanIX",
+    "ServiceNow",
+    "ITIL"
+   ],
+   "url": "https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-poland?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior IT Infrastructure Project Manager - freelance - IDF, France",
+   "company": "Comgent",
+   "location": "France",
+   "source": "Himalayas",
+   "reason": "This is a senior IT infrastructure project management role in France requiring 8-10 years of technical experience, which completely misaligns with the candidate's background as a junior accountant in Nigeria.",
+   "blockers": "Senior level role requiring 8-10 years IT infrastructure experience; must be located in France; requires fluent French; lacks PMP/PRINCE2 certification.",
+   "gaps": [
+    "IT infrastructure management",
+    "datacenter transformation",
+    "WAN/LAN networks",
+    "server virtualisation",
+    "PMP certification",
+    "fluent French"
+   ],
+   "url": "https://himalayas.app/companies/comgent/jobs/senior-it-infrastructure-project-manager-freelance-idf-france?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Actuarial Associate, UK",
+   "company": "Lemonade",
+   "location": "UK",
+   "source": "Jobicy",
+   "reason": "The candidate lacks the required 3-5 years of UK personal lines pricing experience, actuarial background, and UK residency.",
+   "blockers": "Requires 3-5 years of UK personal lines pricing experience, actuarial qualifications/education, and UK residency.",
+   "gaps": [
+    "Actuarial pricing",
+    "SQL",
+    "Python",
+    "R",
+    "UK personal lines pricing",
+    "demand modelling",
+    "insurance regulations"
+   ],
+   "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -34005,10 +34240,139 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Senior Model Risk Analyst, AI & Model Risk",
+   "company": "Block",
+   "location": "Canada",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the required senior-level experience and specialized technical expertise in AI model risk validation, Python, and SQL required for this role.",
+   "blockers": "Requires senior-level experience in model risk analysis, advanced Python and SQL proficiency, and specialized AI/model validation expertise which the candidate lacks.",
+   "gaps": [
+    "Model risk validation",
+    "Python",
+    "SQL",
+    "AI model evaluation",
+    "credit model development",
+    "benchmark model building"
+   ],
+   "url": "https://himalayas.app/companies/block/jobs/senior-model-risk-analyst-ai-model-risk-9688612953?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Customer Operations Engineer 24/7 (w/m/d)",
+   "company": "IONOS SE",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The role requires extensive cloud operations engineering experience, Linux, and German language fluency, none of which match the candidate's profile.",
+   "blockers": "Requires multiple years of experience in cloud operations and infrastructure, Linux, Windows, networking, and fluent German language skills.",
+   "gaps": [
+    "Cloud operations",
+    "Linux",
+    "Windows",
+    "networking",
+    "virtualization",
+    "Kubernetes",
+    "bash",
+    "Python",
+    "Ansible",
+    "Terraform",
+    "German language proficiency"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Linux System Administrator (w/m/d) Defense Products",
+   "company": "IONOS SE",
+   "location": "Karlsruhe",
+   "source": "Arbeitnow",
+   "reason": "The job is a highly technical Linux System Administrator role requiring specialized infrastructure and cybersecurity expertise, which does not match the candidate's finance and accounting background.",
+   "blockers": "Mandatory technical expertise in Linux system administration and cybersecurity operations required",
+   "gaps": [
+    "Linux system administration",
+    "DDoS mitigation",
+    "SRE",
+    "network engineering",
+    "cybersecurity operations"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+   "company": "Travoom",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires 8+ years of professional backend engineering experience and advanced proficiency in Rust, which far exceeds the candidate's profile and technical skill set.",
+   "blockers": "8+ years of professional backend engineering experience required; advanced proficiency in Rust required.",
+   "gaps": [
+    "Rust",
+    "backend engineering",
+    "Fireblocks",
+    "cryptocurrency payments",
+    "distributed systems"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-11-28T23:32+00:00",
+   "report": [
+    "Last run: 2026-11-28T23:32+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 480 postings in total, and 223 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "16 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "No application emails were sent this run.",
+    "Overall, 76 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 7 passed filter",
+    "- workingnomads: 36 fetched, 11 passed filter",
+    "- jobicy: 50 fetched, 44 passed filter",
+    "- remoteok: 100 fetched, 39 passed filter",
+    "- greenhouse: 64 fetched, 33 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 44 fetched, 26 passed filter",
+    "- jooble: 0 fetched, 0 passed filter",
+    "- arbeitnow: 50 fetched, 20 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 41 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 64 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 10 linked pages",
+    "- 26 jobs older than 30 days skipped",
+    "- 16 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 25: Senior Third Party Vendor Analyst at GR8 Global. Blockers: Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
+    "  - 25: Customer Success Internship (f/m/d) at bunch. Blockers: Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
+    "  - 15: Solutions Engineer: ERP Integrations Expert (d/f/m) at Luminovo GmbH. Blockers: Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
+    "  - 15: Praktikant*in Brand & Product Marketing (m/w/d) at Amperecloud GmbH. Blockers: Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
+    "  - 15: Payroll Tax Analyst at Cummins. Blockers: Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)"
+   ]
+  },
   {
    "last_run": "2026-11-28T18:48+00:00",
    "report": [

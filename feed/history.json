@@ -1843,5 +1843,47 @@
    "  - 15: [Fiat] Payment Operations Specialist - Brazil at Bybit. Blockers: Candidate is not based in Brazil and lacks expertise in the Brazilian banking and regulatory landscape (BRL payment methods).",
    "  - 15: Legal Intern (Practicante / Becario de Derecho) at Sezzle. Blockers: Requires a degree in Law (Derecho) or a related field."
   ]
+ },
+ {
+  "last_run": "2026-11-28T23:32+00:00",
+  "report": [
+   "Last run: 2026-11-28T23:32+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 480 postings in total, and 223 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "16 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "No application emails were sent this run.",
+   "Overall, 76 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 7 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 44 passed filter",
+   "- remoteok: 100 fetched, 39 passed filter",
+   "- greenhouse: 64 fetched, 33 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 0 fetched, 0 passed filter",
+   "- arbeitnow: 50 fetched, 20 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 41 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 64 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 10 linked pages",
+   "- 26 jobs older than 30 days skipped",
+   "- 16 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 25: Senior Third Party Vendor Analyst at GR8 Global. Blockers: Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
+   "  - 25: Customer Success Internship (f/m/d) at bunch. Blockers: Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
+   "  - 15: Solutions Engineer: ERP Integrations Expert (d/f/m) at Luminovo GmbH. Blockers: Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
+   "  - 15: Praktikant*in Brand & Product Marketing (m/w/d) at Amperecloud GmbH. Blockers: Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
+   "  - 15: Payroll Tax Analyst at Cummins. Blockers: Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)"
+  ]
  }
 ]

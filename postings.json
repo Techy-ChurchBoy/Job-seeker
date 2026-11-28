@@ -29060,5 +29060,325 @@
   "company": "Pinterest",
   "source": "We Work Remotely",
   "updated": "2026-11-28T18:48:58+00:00"
+ },
+ "https://himalayas.app/companies/gr8-global/jobs/senior-third-party-vendor-analyst": {
+  "url": "https://himalayas.app/companies/gr8-global/jobs/senior-third-party-vendor-analyst?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "The job is a senior-level position requiring 2-5 years of experience specifically in third-party risk management and relevant risk certifications, which exceeds the candidate's junior-level background.",
+  "blockers": "Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
+  "skill_gaps": "third-party risk management; vendor management; CTPRP/CISA/CRISC/CISSP certifications; regulatory compliance",
+  "title": "Senior Third Party Vendor Analyst",
+  "company": "GR8 Global",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409": {
+  "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "The candidate has a background in finance and process review, but this is a customer success internship located in Hamburg, Germany, requiring physical presence or EU residency and ideally German language skills.",
+  "blockers": "Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
+  "skill_gaps": "German language; customer success experience; private asset investing knowledge",
+  "title": "Customer Success Internship (f/m/d)",
+  "company": "bunch",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:34+00:00"
+ },
+ "https://himalayas.app/companies/cummins/jobs/payroll-tax-analyst": {
+  "url": "https://himalayas.app/companies/cummins/jobs/payroll-tax-analyst?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires handling U.S. and Canadian payroll tax compliance and operations, which do not align with the candidate's Nigerian experience and geographical location.",
+  "blockers": "Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)",
+  "skill_gaps": "U.S. payroll tax compliance; Canadian payroll tax compliance; ADP GlobalView; SAP",
+  "title": "Payroll Tax Analyst",
+  "company": "Cummins",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931": {
+  "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The role requires software engineering skills like writing Python and building REST API connectors, which do not match the candidate's finance and accounting background.",
+  "blockers": "Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
+  "skill_gaps": "Python; REST APIs; database access; ERP implementation engineering",
+  "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+  "company": "Luminovo GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-160456": {
+  "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-160456",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a brand and product marketing internship based in Berlin requiring German language skills and marketing experience, which completely misaligns with the candidate's finance, accounting, and Nigeria/remote preferences.",
+  "blockers": "Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
+  "skill_gaps": "German language proficiency; brand marketing; copywriting; content creation; product marketing",
+  "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
+  "company": "Amperecloud GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445": {
+  "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required 2-4 years of experience in key account management within the energy sector, and the role is based in Berlin, whereas the candidate is seeking remote work or roles in Nigeria.",
+  "blockers": "2-4 years experience in key account management in the energy sector required; location in Berlin, Germany required.",
+  "skill_gaps": "key account management; energy sector experience; German language proficiency; C-level stakeholder management",
+  "title": "Customer Success Manager - Renewable Supply",
+  "company": "trawa",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-strategic-procurement-engineer-munich-26119": {
+  "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-strategic-procurement-engineer-munich-26119",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The role is a senior procurement engineering position requiring extensive industry experience and technical engineering expertise, which heavily misaligns with the candidate's entry-level accounting profile.",
+  "blockers": "Senior role requiring proven track record and technical engineering background; international relocation to Germany required.",
+  "skill_gaps": "Strategic procurement experience; technical engineering degree; supplier management; contract negotiation",
+  "title": "Senior Strategic Procurement Engineer (m/f/d)",
+  "company": "TYTAN Technologies GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://himalayas.app/companies/united-biosource-corporation/jobs/lead-data-manager": {
+  "url": "https://himalayas.app/companies/united-biosource-corporation/jobs/lead-data-manager?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires 5+ years of clinical data management experience, which significantly exceeds the candidate's experience level.",
+  "blockers": "5+ years of clinical data management experience required.",
+  "skill_gaps": "clinical data management experience; Merative Zelta; database build specifications",
+  "title": "Lead Data Manager",
+  "company": "United-Biosource-Corporation",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://himalayas.app/companies/thehivecareers/jobs/group-chief-procurement-officer-group-cpo-insurance-investment-272777269": {
+  "url": "https://himalayas.app/companies/thehivecareers/jobs/group-chief-procurement-officer-group-cpo-insurance-investment-272777269?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a C-suite executive procurement role requiring extensive senior leadership experience, which does not match an entry-level candidate with under a year of junior experience.",
+  "blockers": "Requires extensive senior executive experience (Group Chief Procurement Officer level) which the candidate lacks.",
+  "skill_gaps": "procurement strategy; strategic sourcing; vendor management; cost optimization; executive leadership",
+  "title": "Group Chief Procurement Officer (Group CPO) – Insurance & Investment",
+  "company": "TheHiveCareers",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-poland": {
+  "url": "https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-poland?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires specialized OT compliance, engineering, and IT/OT integration skills in pharmaceutical manufacturing, which do not align with the candidate's finance, accounting, and general administrative background.",
+  "blockers": "Candidate lacks required OT compliance, IT/OT integration, and Computer System Validation engineering experience.",
+  "skill_gaps": "OT compliance; IT/OT integration; Computer System Validation; GxP; LeanIX; ServiceNow; ITIL",
+  "title": "OT Compliance Engineer (GxP), Poland",
+  "company": "Yadimen Consulting Limited",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://himalayas.app/companies/comgent/jobs/senior-it-infrastructure-project-manager-freelance-idf-france": {
+  "url": "https://himalayas.app/companies/comgent/jobs/senior-it-infrastructure-project-manager-freelance-idf-france?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior IT infrastructure project management role in France requiring 8-10 years of technical experience, which completely misaligns with the candidate's background as a junior accountant in Nigeria.",
+  "blockers": "Senior level role requiring 8-10 years IT infrastructure experience; must be located in France; requires fluent French; lacks PMP/PRINCE2 certification.",
+  "skill_gaps": "IT infrastructure management; datacenter transformation; WAN/LAN networks; server virtualisation; PMP certification; fluent French",
+  "title": "Senior IT Infrastructure Project Manager - freelance - IDF, France",
+  "company": "Comgent",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://jobicy.com/jobs/164715-actuarial-associate-uk-4": {
+  "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate lacks the required 3-5 years of UK personal lines pricing experience, actuarial background, and UK residency.",
+  "blockers": "Requires 3-5 years of UK personal lines pricing experience, actuarial qualifications/education, and UK residency.",
+  "skill_gaps": "Actuarial pricing; SQL; Python; R; UK personal lines pricing; demand modelling; insurance regulations",
+  "title": "Actuarial Associate, UK",
+  "company": "Lemonade",
+  "source": "Jobicy",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://himalayas.app/companies/block/jobs/senior-model-risk-analyst-ai-model-risk-9688612953": {
+  "url": "https://himalayas.app/companies/block/jobs/senior-model-risk-analyst-ai-model-risk-9688612953?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the required senior-level experience and specialized technical expertise in AI model risk validation, Python, and SQL required for this role.",
+  "blockers": "Requires senior-level experience in model risk analysis, advanced Python and SQL proficiency, and specialized AI/model validation expertise which the candidate lacks.",
+  "skill_gaps": "Model risk validation; Python; SQL; AI model evaluation; credit model development; benchmark model building",
+  "title": "Senior Model Risk Analyst, AI & Model Risk",
+  "company": "Block",
+  "source": "Himalayas",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418": {
+  "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires extensive cloud operations engineering experience, Linux, and German language fluency, none of which match the candidate's profile.",
+  "blockers": "Requires multiple years of experience in cloud operations and infrastructure, Linux, Windows, networking, and fluent German language skills.",
+  "skill_gaps": "Cloud operations; Linux; Windows; networking; virtualization; Kubernetes; bash; Python; Ansible; Terraform; German language proficiency",
+  "title": "Customer Operations Engineer 24/7 (w/m/d)",
+  "company": "IONOS SE",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416": {
+  "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The job is a highly technical Linux System Administrator role requiring specialized infrastructure and cybersecurity expertise, which does not match the candidate's finance and accounting background.",
+  "blockers": "Mandatory technical expertise in Linux system administration and cybersecurity operations required",
+  "skill_gaps": "Linux system administration; DDoS mitigation; SRE; network engineering; cybersecurity operations",
+  "title": "Linux System Administrator (w/m/d) Defense Products",
+  "company": "IONOS SE",
+  "source": "Arbeitnow",
+  "updated": "2026-11-28T23:32:35+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust": {
+  "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires 8+ years of professional backend engineering experience and advanced proficiency in Rust, which far exceeds the candidate's profile and technical skill set.",
+  "blockers": "8+ years of professional backend engineering experience required; advanced proficiency in Rust required.",
+  "skill_gaps": "Rust; backend engineering; Fireblocks; cryptocurrency payments; distributed systems",
+  "title": "Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+  "company": "Travoom",
+  "source": "We Work Remotely",
+  "updated": "2026-11-28T23:32:35+00:00"
  }
 }
