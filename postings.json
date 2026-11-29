@@ -34522,5 +34522,411 @@
   "company": "Fivetran",
   "source": "We Work Remotely",
   "updated": "2026-11-29T18:48:32+00:00"
+ },
+ "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management": {
+  "url": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 55,
+  "reason": "The role is an entry-level product internship in fintech which aligns with the candidate's interest in fintech operations and digital product projects, though it lacks direct finance or accounting duties.",
+  "blockers": "",
+  "skill_gaps": "SQL; Product Management; fintech payments experience",
+  "title": "Practicante en Product Management",
+  "company": "Sezzle",
+  "source": "Himalayas",
+  "updated": "2026-11-29T23:56:51+00:00",
+  "drafted": true
+ },
+ "https://jobs.smartyacad.com/virtual-assistant-at-growix": {
+  "url": "https://jobs.smartyacad.com/virtual-assistant-at-growix/",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 55,
+  "reason": "The candidate has strong organizational and documentation skills that transfer well to administrative support, though the role is outside core accounting.",
+  "blockers": "",
+  "skill_gaps": "Virtual Assistant experience; Executive Assistant experience",
+  "title": "Virtual Assistant",
+  "company": "Growix",
+  "source": "Dixcover Hub",
+  "updated": "2026-11-29T23:57:06+00:00",
+  "drafted": true
+ },
+ "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer": {
+  "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 45,
+  "reason": "The role involves administrative, coordination, and reporting tasks that align with the candidate's organizational and documentation skills, but it leans heavily towards engineering and real estate project management rather than core finance or accounting.",
+  "blockers": "",
+  "skill_gaps": "engineering project management experience; real estate construction processes",
+  "title": "Project Administrative Office Engineer",
+  "company": "Turner & Townsend",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:57:22+00:00",
+  "drafted": true
+ },
+ "https://himalayas.app/companies/ekwa-marketing-inc/jobs/marketing-success-associate-sri-lanka": {
+  "url": "https://himalayas.app/companies/ekwa-marketing-inc/jobs/marketing-success-associate-sri-lanka?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "The job is a marketing customer success and client coordination role based in Sri Lanka with non-negotiable night shifts and international client communication, which does not align with the candidate's finance and accounting career path.",
+  "blockers": "Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
+  "skill_gaps": "Customer service; marketing communications; complaint management; Zoom",
+  "title": "Marketing Success Associate : Sri Lanka",
+  "company": "Ekwa Marketing Inc.",
+  "source": "Himalayas",
+  "updated": "2026-11-29T23:56:33+00:00"
+ },
+ "https://himalayas.app/companies/panasonic/jobs/digital-marketing-intern": {
+  "url": "https://himalayas.app/companies/panasonic/jobs/digital-marketing-intern?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job is a digital marketing internship based in the United States, which does not align with the candidate's finance background, degree requirements, or geographical location.",
+  "blockers": "Requires US residency and a degree or current pursuit in Marketing, Business, Communications, Digital Media, or related field with a core focus on digital marketing.",
+  "skill_gaps": "HubSpot; SEO; Google Analytics 4; Looker Studio; digital marketing",
+  "title": "Digital Marketing Intern",
+  "company": "Panasonic Well",
+  "source": "Himalayas",
+  "updated": "2026-11-29T23:56:33+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/consultant-processes-collaboration-ai-munich-20923": {
+  "url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/consultant-processes-collaboration-ai-munich-20923",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks business-fluent German, professional experience in process/organisational consulting, and the required ability to demonstrate a self-built AI workflow live.",
+  "blockers": "Business-fluent German required; requires demonstrable hands-on experience building AI workflows and professional consulting experience.",
+  "skill_gaps": "Business-fluent German; Atlassian ecosystem tools; professional consulting experience; AI workflow development",
+  "title": "Consultant – Processes, Collaboration & AI",
+  "company": "XALT Business Consulting GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:33+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/werkstudentin-compliance-frankfurt-am-main-357055": {
+  "url": "https://www.arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/werkstudentin-compliance-frankfurt-am-main-357055",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires fluent German language skills and physical presence in Frankfurt am Main as a student, neither of which the candidate possesses.",
+  "blockers": "Requires fluent German language skills and residence/student status in Germany.",
+  "skill_gaps": "German language proficiency; legal/compliance expertise (AMLR, DSGVO, DORA)",
+  "title": "Werkstudent:in Compliance (m/w/d)",
+  "company": "ClariLab GmbH & Co.KG",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/delticom-ag/junior-export-sales-manager-international-wholesale-sehnde-168951": {
+  "url": "https://www.arbeitnow.com/jobs/companies/delticom-ag/junior-export-sales-manager-international-wholesale-sehnde-168951",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job is a sales and export management role focused on B2B wholesale, which does not utilize the candidate's core accounting, finance, and reporting skills.",
+  "blockers": "The candidate lacks prior experience in international sales, export, or business development required for this role.",
+  "skill_gaps": "sales experience; negotiation skills; export management; international trade",
+  "title": "(Junior) Export Sales Manager (m/w/d) - International Wholesale",
+  "company": "Delticom AG",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist": {
+  "url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate is heavily mismatched for this role as it requires 5+ years of professional accounting experience and senior-level cleanup expertise, whereas the candidate is a junior accountant with under a year of experience.",
+  "blockers": "5+ years of professional accounting experience required (candidate has 11 months)",
+  "skill_gaps": "U.S. GAAP; complex accounting cleanup project management; advanced QuickBooks Online troubleshooting",
+  "title": "Senior Accountant | Accounting Cleanup Specialist",
+  "company": "BrighterHire",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction": {
+  "url": "https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The role requires an experienced risk professional for large-scale construction projects, which completely mismatches the candidate's junior accounting and finance profile.",
+  "blockers": "Senior role requiring extensive risk management experience in construction, far exceeding the candidate's junior 11-month accounting background.",
+  "skill_gaps": "risk management; construction project risk; program risk leadership; quantitative risk analysis",
+  "title": "Risk Manager - Aviation - Construction",
+  "company": "Turner & Townsend",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/ergomed-clinical-trial-assistant-ii": {
+  "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-trial-assistant-ii",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the mandatory prior clinical trial assistant experience required for this role.",
+  "blockers": "Must have at least 1 year of Clinical Trial Assistant experience.",
+  "skill_gaps": "clinical trial assistant experience; clinical research experience",
+  "title": "Clinical Trial Assistant II",
+  "company": "Ergomed",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://himalayas.app/companies/johnson-controls/jobs/sr-data-center-controls-account-executive": {
+  "url": "https://himalayas.app/companies/johnson-controls/jobs/sr-data-center-controls-account-executive?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required senior sales and construction account executive experience and resides in Nigeria while the role requires a US-based candidate.",
+  "blockers": "Required to be resident in the United States; requires seasoned account executive / construction project executive experience.",
+  "skill_gaps": "sales; data center controls; building automation systems; construction project leadership",
+  "title": "Sr. Data Center Controls Account Executive",
+  "company": "Johnson Controls",
+  "source": "Himalayas",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-process-manager-hamburg-229057": {
+  "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-process-manager-hamburg-229057",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The role is a senior-level position requiring extensive experience in intralogistics and project management, which the junior candidate lacks.",
+  "blockers": "Senior role requiring years of experience in intralogistics and supply chain management; German and English fluency required; located in Germany.",
+  "skill_gaps": "intralogistics expertise; WMS implementations; BPMN; MTM or REFA; German language",
+  "title": "Senior Process Manager (m/w/d)",
+  "company": "logistik-consultants.de | Baykolog GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232": {
+  "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires a specialized engineering degree and technical skills in bioprocess data engineering, Python, and SQL which do not align with the candidate's accounting background.",
+  "blockers": "Degree in Electrical, Mechanical, Data, Chemical, or Bioprocess Engineering required; candidate has B.Sc. Accounting.",
+  "skill_gaps": "Python; SQL; GitHub; industrial sensors and instrumentation; OPC UA and Modbus; bioprocess engineering",
+  "title": "Bioprocess Data Engineer",
+  "company": "MicroHarvest",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/famedly-gmbh/technical-product-owner-matrix-berlin-12108": {
+  "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/technical-product-owner-matrix-berlin-12108",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks residency in Germany or the EU/EEA, does not speak German, and lacks the required technical product owner experience for this specialized software engineering role.",
+  "blockers": "Residency in Germany or EU/EEA required; German language required; proven experience as a Technical Product Owner required.",
+  "skill_gaps": "Matrix protocol; backend services; API product management; German language skills; Jira; agile delivery management",
+  "title": "Technical Product Owner Matrix (m/f/d)",
+  "company": "Famedly GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972": {
+  "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires senior product management experience in the German healthcare sector and Berlin residency, which the candidate lacks.",
+  "blockers": "Requires location in Berlin/Germany and product management experience in the healthcare sector.",
+  "skill_gaps": "product management; healthcare IT experience; gematik regulations; German language proficiency",
+  "title": "Product Manager Healthcare (m/w/d)",
+  "company": "Famedly GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/john-snow-labs-senior-director-vp-enterprise-sales-healthcare": {
+  "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-senior-director-vp-enterprise-sales-healthcare",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior enterprise sales leadership role requiring extensive executive-level healthcare sales experience and an existing US healthcare network, none of which match the candidate's entry-level accounting profile.",
+  "blockers": "Senior executive role requiring years of enterprise sales experience in the US healthcare market, which the candidate lacks.",
+  "skill_gaps": "enterprise sales; US healthcare industry network; healthcare AI solutions; contract negotiation; executive management experience",
+  "title": "Senior Director / VP, Enterprise Sales (Healthcare)",
+  "company": "John Snow Labs",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/eversana-pharmacovigilance-project-director": {
+  "url": "https://weworkremotely.com/remote-jobs/eversana-pharmacovigilance-project-director",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior-level Pharmacovigilance Project Director role requiring deep clinical safety and regulatory experience, which completely misaligns with an entry-level accounting and finance professional.",
+  "blockers": "Requires senior-level pharmacovigilance and healthcare industry leadership experience which the candidate lacks.",
+  "skill_gaps": "pharmacovigilance operations; regulatory compliance; safety reporting; clinical project management; healthcare industry expertise",
+  "title": "Pharmacovigilance Project Director",
+  "company": "EVERSANA",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://himalayas.app/companies/psi-cro/jobs/clinical-lead-project-manager": {
+  "url": "https://himalayas.app/companies/psi-cro/jobs/clinical-lead-project-manager?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the mandatory prior experience in clinical research project management and a life sciences degree.",
+  "blockers": "Recent clinical research experience as a project manager; BSc or MSc in Life Sciences",
+  "skill_gaps": "clinical trial management; therapeutic area experience; project management",
+  "title": "Clinical Lead Project Manager",
+  "company": "PSI CRO",
+  "source": "Himalayas",
+  "updated": "2026-11-29T23:56:34+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist": {
+  "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires a degree and professional background in geology, which completely misaligns with the candidate's accounting and finance profile.",
+  "blockers": "Required degree in Geology and technical geological/environmental work experience",
+  "skill_gaps": "Geology; hydrogeology; environmental remediation; field sampling; geotechnical data interpretation",
+  "title": "Project Geologist",
+  "company": "J.S. Held LLC",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T23:56:34+00:00"
  }
 }

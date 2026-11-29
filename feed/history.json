@@ -2100,5 +2100,48 @@
    "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
    "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
   ]
+ },
+ {
+  "last_run": "2026-11-29T23:56+00:00",
+  "report": [
+   "Last run: 2026-11-29T23:56+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 217 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "20 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "3 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 95 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 5 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 44 passed filter",
+   "- remoteok: 100 fetched, 40 passed filter",
+   "- greenhouse: 65 fetched, 34 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 0 fetched, 0 passed filter",
+   "- arbeitnow: 50 fetched, 7 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 48 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 65 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 10 linked pages",
+   "- 31 jobs older than 30 days skipped",
+   "- 20 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 55: Virtual Assistant at Growix. Blockers: none",
+   "  - 55: Practicante en Product Management at Sezzle. Blockers: none",
+   "  - 45: Project Administrative Office Engineer at Turner & Townsend. Blockers: none",
+   "  - 25: Marketing Success Associate : Sri Lanka at Ekwa Marketing Inc.. Blockers: Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
+   "  - 15: Werkstudent:in Compliance (m/w/d) at ClariLab GmbH & Co.KG. Blockers: Requires fluent German language skills and residence/student status in Germany."
+  ]
  }
 ]

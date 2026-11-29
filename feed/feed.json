@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29 18:50 UTC",
+ "generated": "2026-11-29 23:59 UTC",
  "report": [
-  "Last run: 2026-11-29T18:48+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 225 matched your skills.",
+  "Last run: 2026-11-29T23:56+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 217 matched your skills.",
   "These sources could not be reached: themuse.",
-  "23 postings were scored against your CV this run.",
+  "20 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-  "1 cover letters were written.",
+  "3 cover letters were written.",
   "No application emails were sent this run.",
-  "Overall, 92 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  "Overall, 95 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
  ],
  "batches": [],
  "tracker": [],
@@ -16,27 +16,27 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 291,
-    "week": 2052,
+    "today": 313,
+    "week": 2074,
     "limited": 5,
-    "overloaded": 233,
-    "tokens_in": 2173448,
-    "tokens_out": 156074
+    "overloaded": 235,
+    "tokens_in": 2201168,
+    "tokens_out": 157913
    },
    {
     "process": "letters",
-    "today": 28,
-    "week": 201,
+    "today": 31,
+    "week": 204,
     "limited": 1,
     "overloaded": 67,
-    "tokens_in": 239049,
-    "tokens_out": 112380
+    "tokens_in": 245015,
+    "tokens_out": 114985
    },
    {
     "process": "web_search",
-    "today": 20,
-    "week": 152,
-    "limited": 152,
+    "today": 24,
+    "week": 156,
+    "limited": 156,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -678,6 +678,16 @@
    "requirements": []
   },
   {
+   "title": "Practicante en Product Management",
+   "company": "Sezzle",
+   "score": 55,
+   "url": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api",
+   "letter": "Dear Hiring Manager,\n\nWorking in the Payments and Fees team at Sezzle as a Product Intern offers a rare opportunity to understand fintech from the center of technical and business operations. The chance to support product managers by organizing backlogs, analyzing payment flows, and collaborating with cross-functional engineering teams strongly appeals to my background in finance and structured documentation.\n\nDuring my recent accounting role at the Nigerian College of Aviation Technology, I managed financial records, investigated transaction discrepancies, and maintained clear audit trails across multiple revenue streams. My experience reviewing transaction classifications and compiling supporting schedules aligns well with the need to keep work well-documented and properly prioritized. Furthermore, my independent digital product projects have involved workflow design, process reviews, and organizing requirements to reduce process risks and improve operational clarity.\n\nWhile my professional background is rooted in finance and accounting rather than dedicated product management, my strong foundation in data analysis, ledger reconciliation, and systematic documentation translates naturally to ticket management and product support. I am comfortable navigating complex systems, whether working in Microsoft Dynamics 365 Business Central, QuickBooks, or mapping out independent digital product workflows.\n\nI would welcome the opportunity to discuss how my administrative rigour and technical familiarity can support your product team. My complete CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, as the candidate brings strong analytical, reconciliation, and documentation skills from a finance background, though formal product management internship experience is absent.\nGap: Lacks formal prior experience working as a dedicated product intern in a software or fintech company.\nGap: Lacks direct experience managing product backlogs or drafting engineering tickets in tools like Jira or Linear.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Accounting Assistant",
    "company": "NAKA Tech",
    "score": 55,
@@ -704,6 +714,16 @@
    "url": "https://jooble.org/jdp/334556861255021317",
    "letter": "Dear Hiring Manager,\n\nAccurate revenue recognition and month-end close support are essential for maintaining reliable financial records, which makes the Revenue Staff Accountant position at Beacon Hill Staffing Group a strong match for my background. Having recently completed my accounting degree and practical training, I am eager to apply my experience in transaction processing and account reconciliations to support your finance team.\n\nDuring my time in the Bursary Department at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I also processed internally generated revenue transactions and prepared journal postings to support month-end close activities. Furthermore, my proficiency in accounting packages such as QuickBooks, Microsoft Dynamics 365 Business Central, Zoho Books and Sage allows me to navigate financial workflows and manage ledger activities efficiently.\n\nI look forward to discussing how my attention to detail and accounting foundation can support your team. Please find my CV attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Strong fit due to direct experience with revenue transactions, reconciliations, month-end support and accounting software.\nGap: The job is based in Washington DC, which may require relocation or remote work arrangements not specified in your profile.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Virtual Assistant",
+   "company": "Growix",
+   "score": 55,
+   "url": "https://jobs.smartyacad.com/virtual-assistant-at-growix/",
+   "letter": "Dear Hiring Manager,\n\nProviding reliable remote support to executives and business teams at Growix requires strong organisational skills and meticulous attention to detail. This Virtual Assistant role matches my background in handling administrative documentation, managing schedules, and coordinating communication.\n\nDuring my recent accounting role at the Nigerian College of Aviation Technology, I managed complex records, tracked receipt and payment transactions, and resolved inter-departmental discrepancies. My experience as General Secretary for a zonal organisation further developed my administrative capabilities, where I prepared formal notices, maintained structured records, and coordinated communication with partners. Furthermore, my proficiency in digital tools and independent project documentation allows me to organise digital files efficiently and support daily business operations.\n\nWhile my primary background is in accounting rather than dedicated virtual assistance, my strong foundation in documentation, record-keeping, and process coordination translates directly to remote administrative support. I adapt quickly to new productivity tools and maintain high professional standards when handling information.\n\nI welcome the opportunity to discuss how my organisational skills can support your team, and my CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate fit, because your strong background in administrative documentation, record management, and coordination translates well to virtual assistance, though your formal title was junior accountant rather than virtual assistant.\nGap: Experience working specifically as a Virtual Assistant or Executive Assistant in a dedicated administrative role.\nGap: Familiarity with specific remote collaboration tools mentioned in general BPO contexts.",
    "handled": false,
    "requirements": []
   },
@@ -1378,6 +1398,16 @@
    "requirements": []
   },
   {
+   "title": "Project Administrative Office Engineer",
+   "company": "Turner & Townsend",
+   "score": 45,
+   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
+   "letter": "Dear Hiring Manager,\n\nCoordinating schedules and maintaining structured project records at Turner & Townsend as a Project Administrative Office Engineer offers an ideal match for my background in finance administration and documentation. My experience running administrative workflows and keeping accurate records will help support your project managers and technical teams effectively.\n\nDuring my recent time in the Bursary Department at the Nigerian College of Aviation Technology, I maintained receipt records, tracked transaction details and prepared supporting schedules for audit review. I regularly investigated variances and followed reconciliation items through to resolution while helping our team meet tight reporting deadlines. My work as general secretary for an executive team further strengthened my ability to handle formal correspondence, maintain clear schedules and organise administrative documentation.\n\nWhile my direct background is in accounting rather than engineering administration, my strong organisational foundation and advanced Excel skills translate naturally to tracking project data and supporting governance processes. I learn new operational workflows quickly and pay close attention to detail in all administrative tasks.\n\nI welcome the chance to discuss how my administrative and documentation background can support your project teams. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, as the candidate brings strong administrative, documentation, and record-tracking experience from a finance environment, though lacks direct engineering or construction project administration background.\nGap: No direct experience in commercial real estate or engineering project administration.\nGap: Limited exposure to large-scale construction project scheduling tools beyond general administrative scheduling.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Accounting Assistant",
    "company": "Express Commercial Cleaning Inc",
    "score": 45,
@@ -1651,13 +1681,13 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-11-29T18:48+00:00",
+ "last_run": "2026-11-29T23:56+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 3 passed filter",
+  "- himalayas: 20 fetched, 5 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
   "- jobicy: 50 fetched, 44 passed filter",
-  "- remoteok: 100 fetched, 41 passed filter",
+  "- remoteok: 100 fetched, 40 passed filter",
   "- greenhouse: 65 fetched, 34 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
@@ -1665,34 +1695,34 @@
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 44 fetched, 26 passed filter",
   "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 16 passed filter",
+  "- arbeitnow: 50 fetched, 7 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
   "- weworkremotely: 100 fetched, 48 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 65 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
-  "  - Dixcover Hub: opened 11 linked pages",
+  "  - Dixcover Hub: opened 10 linked pages",
   "- 31 jobs older than 30 days skipped",
-  "- 23 new jobs sent to scoring",
+  "- 20 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 45: Governance Intern / Business Manager at Bybit. Blockers: none",
-  "  - 20: Senior Provider Operations Manager at Maven Clinic. Blockers: Senior-level management experience required (the candidate is a junior accountant).",
-  "  - 15: Senior Compliance Analyst at OKX. Blockers: Requires 3+ years of experience in AML/CFT compliance.",
-  "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
-  "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
+  "  - 55: Virtual Assistant at Growix. Blockers: none",
+  "  - 55: Practicante en Product Management at Sezzle. Blockers: none",
+  "  - 45: Project Administrative Office Engineer at Turner & Townsend. Blockers: none",
+  "  - 25: Marketing Success Associate : Sri Lanka at Ekwa Marketing Inc.. Blockers: Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
+  "  - 15: Werkstudent:in Compliance (m/w/d) at ClariLab GmbH & Co.KG. Blockers: Requires fluent German language skills and residence/student status in Germany."
  ],
  "stats": {
-  "jobs_scored": 2054,
-  "strong": 159,
-  "drafts": 154,
+  "jobs_scored": 2074,
+  "strong": 162,
+  "drafts": 157,
   "sent_today": 0,
   "sent_total": 12
  },
  "skills": [
   {
    "skill": "Python",
-   "count": 86,
+   "count": 87,
    "examples": [
     "Financial Analyst at CertiK",
     "Data Science Intern at Corporate Web Solutions",
@@ -1728,16 +1758,16 @@
   },
   {
    "skill": "Sql",
-   "count": 56,
+   "count": 58,
    "examples": [
     "Practicante en Product Management at Sezzle",
-    "Financial Analyst at CertiK",
-    "Revenue Operations Analyst at Augment"
+    "Practicante en Product Management at Sezzle",
+    "Financial Analyst at CertiK"
    ]
   },
   {
    "skill": "Enterprise Sales",
-   "count": 56,
+   "count": 57,
    "examples": [
     "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
     "Strategic Account Executive 7 at Wrike",
@@ -1755,7 +1785,7 @@
   },
   {
    "skill": "German Language",
-   "count": 49,
+   "count": 50,
    "examples": [
     "Launch Intern (f/m/d) at Upvest",
     "Customer Success Internship (f/m/d) at bunch",
@@ -1764,7 +1794,7 @@
   },
   {
    "skill": "German Language Proficiency",
-   "count": 45,
+   "count": 47,
    "examples": [
     "Interne Projekt- und Prozessanalyse (m/w/d) at S-Akquise GmbH",
     "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH",
@@ -1787,6 +1817,15 @@
     "Sales Operations Analyst at Ping Identity",
     "Marketing Operations Manager at Dropbox",
     "Retail Solutions Internal Wholesaler – Remote at Mutual Of Omaha"
+   ]
+  },
+  {
+   "skill": "Customer Service",
+   "count": 38,
+   "examples": [
+    "CPC Processor Customer Support- 8706 at Datavant",
+    "CPC Processor Customer Support I at Datavant",
+    "Logistics Management Trainee at EXPRESS Family of Companies"
    ]
   },
   {
@@ -1814,15 +1853,6 @@
     "Finance Research Expert at micro1",
     "Staff Accountant at Tenzing Partners LLC",
     "Staff Accountant at H1"
-   ]
-  },
-  {
-   "skill": "Customer Service",
-   "count": 37,
-   "examples": [
-    "CPC Processor Customer Support- 8706 at Datavant",
-    "CPC Processor Customer Support I at Datavant",
-    "Logistics Management Trainee at EXPRESS Family of Companies"
    ]
   }
  ],
@@ -3165,6 +3195,41 @@
    "recent": false
   },
   {
+   "score": 55,
+   "title": "Practicante en Product Management",
+   "company": "Sezzle",
+   "location": "Colombia",
+   "source": "Himalayas",
+   "reason": "The role is an entry-level product internship in fintech which aligns with the candidate's interest in fintech operations and digital product projects, though it lacks direct finance or accounting duties.",
+   "blockers": "",
+   "gaps": [
+    "SQL",
+    "Product Management",
+    "fintech payments experience"
+   ],
+   "url": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api",
+   "drafted": true,
+   "pdf": "sezzle-practicante-en-product-management-7c1e5050",
+   "recent": true
+  },
+  {
+   "score": 55,
+   "title": "Virtual Assistant",
+   "company": "Growix",
+   "location": "",
+   "source": "Dixcover Hub",
+   "reason": "The candidate has strong organizational and documentation skills that transfer well to administrative support, though the role is outside core accounting.",
+   "blockers": "",
+   "gaps": [
+    "Virtual Assistant experience",
+    "Executive Assistant experience"
+   ],
+   "url": "https://jobs.smartyacad.com/virtual-assistant-at-growix/",
+   "drafted": true,
+   "pdf": "growix-virtual-assistant-7eb25f67",
+   "recent": true
+  },
+  {
    "score": 50,
    "title": "Goonite Hygiene is Recruiting for Entry Level Roles | Apply Now",
    "company": "Dixcover Hub listing",
@@ -4397,6 +4462,23 @@
    "url": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager",
    "drafted": true,
    "pdf": "bybit-governance-intern-business-manager-250f33a6",
+   "recent": false
+  },
+  {
+   "score": 45,
+   "title": "Project Administrative Office Engineer",
+   "company": "Turner & Townsend",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role involves administrative, coordination, and reporting tasks that align with the candidate's organizational and documentation skills, but it leans heavily towards engineering and real estate project management rather than core finance or accounting.",
+   "blockers": "",
+   "gaps": [
+    "engineering project management experience",
+    "real estate construction processes"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
+   "drafted": true,
+   "pdf": "turner-townsend-project-administrative-o-ef8a4066",
    "recent": true
   },
   {
@@ -5992,6 +6074,25 @@
    "recent": false
   },
   {
+   "score": 25,
+   "title": "Marketing Success Associate : Sri Lanka",
+   "company": "Ekwa Marketing Inc.",
+   "location": "Sri Lanka",
+   "source": "Himalayas",
+   "reason": "The job is a marketing customer success and client coordination role based in Sri Lanka with non-negotiable night shifts and international client communication, which does not align with the candidate's finance and accounting career path.",
+   "blockers": "Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
+   "gaps": [
+    "Customer service",
+    "marketing communications",
+    "complaint management",
+    "Zoom"
+   ],
+   "url": "https://himalayas.app/companies/ekwa-marketing-inc/jobs/marketing-success-associate-sri-lanka?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
    "score": 20,
    "title": "Offline Customer Support Officer (Katsina)",
    "company": "Moniepoint",
@@ -6624,7 +6725,7 @@
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13651,7 +13752,7 @@
    "url": "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13670,7 +13771,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-cst-remote",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13687,6 +13788,135 @@
     "Argentine regulations"
    ],
    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "Digital Marketing Intern",
+   "company": "Panasonic Well",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The job is a digital marketing internship based in the United States, which does not align with the candidate's finance background, degree requirements, or geographical location.",
+   "blockers": "Requires US residency and a degree or current pursuit in Marketing, Business, Communications, Digital Media, or related field with a core focus on digital marketing.",
+   "gaps": [
+    "HubSpot",
+    "SEO",
+    "Google Analytics 4",
+    "Looker Studio",
+    "digital marketing"
+   ],
+   "url": "https://himalayas.app/companies/panasonic/jobs/digital-marketing-intern?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Consultant – Processes, Collaboration & AI",
+   "company": "XALT Business Consulting GmbH",
+   "location": "Munich",
+   "source": "Arbeitnow",
+   "reason": "The candidate lacks business-fluent German, professional experience in process/organisational consulting, and the required ability to demonstrate a self-built AI workflow live.",
+   "blockers": "Business-fluent German required; requires demonstrable hands-on experience building AI workflows and professional consulting experience.",
+   "gaps": [
+    "Business-fluent German",
+    "Atlassian ecosystem tools",
+    "professional consulting experience",
+    "AI workflow development"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/consultant-processes-collaboration-ai-munich-20923",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Werkstudent:in Compliance (m/w/d)",
+   "company": "ClariLab GmbH & Co.KG",
+   "location": "Frankfurt am Main",
+   "source": "Arbeitnow",
+   "reason": "The job requires fluent German language skills and physical presence in Frankfurt am Main as a student, neither of which the candidate possesses.",
+   "blockers": "Requires fluent German language skills and residence/student status in Germany.",
+   "gaps": [
+    "German language proficiency",
+    "legal/compliance expertise (AMLR, DSGVO, DORA)"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/clarilab-gmbh-cokg/werkstudentin-compliance-frankfurt-am-main-357055",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "(Junior) Export Sales Manager (m/w/d) - International Wholesale",
+   "company": "Delticom AG",
+   "location": "Sehnde",
+   "source": "Arbeitnow",
+   "reason": "The job is a sales and export management role focused on B2B wholesale, which does not utilize the candidate's core accounting, finance, and reporting skills.",
+   "blockers": "The candidate lacks prior experience in international sales, export, or business development required for this role.",
+   "gaps": [
+    "sales experience",
+    "negotiation skills",
+    "export management",
+    "international trade"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/delticom-ag/junior-export-sales-manager-international-wholesale-sehnde-168951",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Senior Accountant | Accounting Cleanup Specialist",
+   "company": "BrighterHire",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate is heavily mismatched for this role as it requires 5+ years of professional accounting experience and senior-level cleanup expertise, whereas the candidate is a junior accountant with under a year of experience.",
+   "blockers": "5+ years of professional accounting experience required (candidate has 11 months)",
+   "gaps": [
+    "U.S. GAAP",
+    "complex accounting cleanup project management",
+    "advanced QuickBooks Online troubleshooting"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Risk Manager - Aviation - Construction",
+   "company": "Turner & Townsend",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires an experienced risk professional for large-scale construction projects, which completely mismatches the candidate's junior accounting and finance profile.",
+   "blockers": "Senior role requiring extensive risk management experience in construction, far exceeding the candidate's junior 11-month accounting background.",
+   "gaps": [
+    "risk management",
+    "construction project risk",
+    "program risk leadership",
+    "quantitative risk analysis"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-risk-manager-aviation-construction",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Clinical Trial Assistant II",
+   "company": "Ergomed",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the mandatory prior clinical trial assistant experience required for this role.",
+   "blockers": "Must have at least 1 year of Clinical Trial Assistant experience.",
+   "gaps": [
+    "clinical trial assistant experience",
+    "clinical research experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-trial-assistant-ii",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -25110,7 +25340,7 @@
    "url": "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-german-speaker",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25128,7 +25358,7 @@
    "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25147,7 +25377,7 @@
    "url": "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-french-speaker",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25168,7 +25398,7 @@
    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-product-manager-databases",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25187,7 +25417,7 @@
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-major-account-executive-remote-netherlands",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25207,7 +25437,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-core-account-executive-france",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -25226,6 +25456,106 @@
     "senior compliance management experience"
    ],
    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "Sr. Data Center Controls Account Executive",
+   "company": "Johnson Controls",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the required senior sales and construction account executive experience and resides in Nigeria while the role requires a US-based candidate.",
+   "blockers": "Required to be resident in the United States; requires seasoned account executive / construction project executive experience.",
+   "gaps": [
+    "sales",
+    "data center controls",
+    "building automation systems",
+    "construction project leadership"
+   ],
+   "url": "https://himalayas.app/companies/johnson-controls/jobs/sr-data-center-controls-account-executive?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Process Manager (m/w/d)",
+   "company": "logistik-consultants.de | Baykolog GmbH",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "The role is a senior-level position requiring extensive experience in intralogistics and project management, which the junior candidate lacks.",
+   "blockers": "Senior role requiring years of experience in intralogistics and supply chain management; German and English fluency required; located in Germany.",
+   "gaps": [
+    "intralogistics expertise",
+    "WMS implementations",
+    "BPMN",
+    "MTM or REFA",
+    "German language"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-process-manager-hamburg-229057",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Bioprocess Data Engineer",
+   "company": "MicroHarvest",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "The job requires a specialized engineering degree and technical skills in bioprocess data engineering, Python, and SQL which do not align with the candidate's accounting background.",
+   "blockers": "Degree in Electrical, Mechanical, Data, Chemical, or Bioprocess Engineering required; candidate has B.Sc. Accounting.",
+   "gaps": [
+    "Python",
+    "SQL",
+    "GitHub",
+    "industrial sensors and instrumentation",
+    "OPC UA and Modbus",
+    "bioprocess engineering"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Technical Product Owner Matrix (m/f/d)",
+   "company": "Famedly GmbH",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The candidate lacks residency in Germany or the EU/EEA, does not speak German, and lacks the required technical product owner experience for this specialized software engineering role.",
+   "blockers": "Residency in Germany or EU/EEA required; German language required; proven experience as a Technical Product Owner required.",
+   "gaps": [
+    "Matrix protocol",
+    "backend services",
+    "API product management",
+    "German language skills",
+    "Jira",
+    "agile delivery management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/technical-product-owner-matrix-berlin-12108",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Product Manager Healthcare (m/w/d)",
+   "company": "Famedly GmbH",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The job requires senior product management experience in the German healthcare sector and Berlin residency, which the candidate lacks.",
+   "blockers": "Requires location in Berlin/Germany and product management experience in the healthcare sector.",
+   "gaps": [
+    "product management",
+    "healthcare IT experience",
+    "gematik regulations",
+    "German language proficiency"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -34103,7 +34433,7 @@
    "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-project-manager-can-be-based-anywhere-in-the-europe",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34122,7 +34452,7 @@
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34141,7 +34471,7 @@
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-major-account-executive-remote-germany",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34160,7 +34490,7 @@
    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-product-sales-specialist-unstructured-data-dach",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34180,7 +34510,7 @@
    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34201,7 +34531,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-ofe-sourcing-lead-data-center-power-cooling",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -34219,6 +34549,46 @@
     "advanced statistical modeling"
    ],
    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "Senior Director / VP, Enterprise Sales (Healthcare)",
+   "company": "John Snow Labs",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise sales leadership role requiring extensive executive-level healthcare sales experience and an existing US healthcare network, none of which match the candidate's entry-level accounting profile.",
+   "blockers": "Senior executive role requiring years of enterprise sales experience in the US healthcare market, which the candidate lacks.",
+   "gaps": [
+    "enterprise sales",
+    "US healthcare industry network",
+    "healthcare AI solutions",
+    "contract negotiation",
+    "executive management experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-senior-director-vp-enterprise-sales-healthcare",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Pharmacovigilance Project Director",
+   "company": "EVERSANA",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level Pharmacovigilance Project Director role requiring deep clinical safety and regulatory experience, which completely misaligns with an entry-level accounting and finance professional.",
+   "blockers": "Requires senior-level pharmacovigilance and healthcare industry leadership experience which the candidate lacks.",
+   "gaps": [
+    "pharmacovigilance operations",
+    "regulatory compliance",
+    "safety reporting",
+    "clinical project management",
+    "healthcare industry expertise"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/eversana-pharmacovigilance-project-director",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -39663,7 +40033,7 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-counsel-product-engineering-ai",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -39683,7 +40053,7 @@
    "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -39703,7 +40073,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-mechanical-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -39728,10 +40098,91 @@
    "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-solutions-architect-enterprise",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Clinical Lead Project Manager",
+   "company": "PSI CRO",
+   "location": "Greece",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the mandatory prior experience in clinical research project management and a life sciences degree.",
+   "blockers": "Recent clinical research experience as a project manager; BSc or MSc in Life Sciences",
+   "gaps": [
+    "clinical trial management",
+    "therapeutic area experience",
+    "project management"
+   ],
+   "url": "https://himalayas.app/companies/psi-cro/jobs/clinical-lead-project-manager?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Project Geologist",
+   "company": "J.S. Held LLC",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires a degree and professional background in geology, which completely misaligns with the candidate's accounting and finance profile.",
+   "blockers": "Required degree in Geology and technical geological/environmental work experience",
+   "gaps": [
+    "Geology",
+    "hydrogeology",
+    "environmental remediation",
+    "field sampling",
+    "geotechnical data interpretation"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-project-geologist",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-11-29T23:56+00:00",
+   "report": [
+    "Last run: 2026-11-29T23:56+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 217 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "20 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "3 cover letters were written.",
+    "No application emails were sent this run.",
+    "Overall, 95 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 5 passed filter",
+    "- workingnomads: 36 fetched, 11 passed filter",
+    "- jobicy: 50 fetched, 44 passed filter",
+    "- remoteok: 100 fetched, 40 passed filter",
+    "- greenhouse: 65 fetched, 34 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 44 fetched, 26 passed filter",
+    "- jooble: 0 fetched, 0 passed filter",
+    "- arbeitnow: 50 fetched, 7 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 48 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 65 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 10 linked pages",
+    "- 31 jobs older than 30 days skipped",
+    "- 20 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 55: Virtual Assistant at Growix. Blockers: none",
+    "  - 55: Practicante en Product Management at Sezzle. Blockers: none",
+    "  - 45: Project Administrative Office Engineer at Turner & Townsend. Blockers: none",
+    "  - 25: Marketing Success Associate : Sri Lanka at Ekwa Marketing Inc.. Blockers: Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
+    "  - 15: Werkstudent:in Compliance (m/w/d) at ClariLab GmbH & Co.KG. Blockers: Requires fluent German language skills and residence/student status in Germany."
+   ]
+  },
   {
    "last_run": "2026-11-29T18:48+00:00",
    "report": [

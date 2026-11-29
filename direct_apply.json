@@ -654,5 +654,29 @@
   "apply_url": "",
   "status": "no_direct_form",
   "checked": "2026-11-29T18:50+00:00"
+ },
+ "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api": {
+  "company": "Sezzle",
+  "title": "Practicante en Product Management",
+  "posting": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api",
+  "apply_url": "",
+  "status": "no_direct_form",
+  "checked": "2026-11-29T23:58+00:00"
+ },
+ "https://jobs.smartyacad.com/virtual-assistant-at-growix/": {
+  "company": "Growix",
+  "title": "Virtual Assistant",
+  "posting": "https://jobs.smartyacad.com/virtual-assistant-at-growix/",
+  "apply_url": "",
+  "status": "no_direct_form",
+  "checked": "2026-11-29T23:59+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer": {
+  "company": "Turner & Townsend",
+  "title": "Project Administrative Office Engineer",
+  "posting": "https://weworkremotely.com/remote-jobs/turner-townsend-project-administrative-office-engineer",
+  "apply_url": "",
+  "status": "no_direct_form",
+  "checked": "2026-11-29T23:59+00:00"
  }
 }
