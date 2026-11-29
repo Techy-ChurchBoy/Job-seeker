@@ -1,18 +1,18 @@
 {
- "last_run": "2026-11-28T23:32+00:00",
+ "last_run": "2026-11-29T06:13+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 7 passed filter",
+  "- himalayas: 20 fetched, 3 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
-  "- jobicy: 50 fetched, 44 passed filter",
-  "- remoteok: 100 fetched, 39 passed filter",
+  "- jobicy: 47 fetched, 42 passed filter",
+  "- remoteok: 100 fetched, 43 passed filter",
   "- greenhouse: 64 fetched, 33 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 44 fetched, 26 passed filter",
-  "- jooble: 0 fetched, 0 passed filter",
+  "- jooble: 505 fetched, 449 passed filter",
   "- arbeitnow: 50 fetched, 20 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
   "- weworkremotely: 100 fetched, 41 passed filter",
@@ -21,14 +21,14 @@
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 10 linked pages",
-  "- 26 jobs older than 30 days skipped",
-  "- 16 new jobs sent to scoring",
+  "- 56 jobs older than 30 days skipped",
+  "- 80 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 25: Senior Third Party Vendor Analyst at GR8 Global. Blockers: Senior-level position requiring 2-5 years of specialized third-party risk management experience and certifications.",
-  "  - 25: Customer Success Internship (f/m/d) at bunch. Blockers: Location requirement (Hamburg, Germany / EU residency) and ideally German language skills.",
-  "  - 15: Solutions Engineer: ERP Integrations Expert (d/f/m) at Luminovo GmbH. Blockers: Requires software engineering experience and programming skills (Python, REST APIs) which the candidate lacks.",
-  "  - 15: Praktikant*in Brand & Product Marketing (m/w/d) at Amperecloud GmbH. Blockers: Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
-  "  - 15: Payroll Tax Analyst at Cummins. Blockers: Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)"
+  "  - 85: Finance & Accounting Expert at micro1. Blockers: none",
+  "  - 75: Finance & Accounting Expert at micro1. Blockers: none",
+  "  - 75: Finance & Accounting Expert at micro1. Blockers: none",
+  "  - 75: Accounting Assistant at Builders Stair Supply, Inc. Blockers: Candidate is located in Nigeria and remote status is not confirmed for this US-based role.",
+  "  - 50: Staff Accountant at Tenzing Partners LLC. Blockers: Candidate is located in Nigeria and remote eligibility for US-based roles is not specified."
  ],
  "report": {
   "sources": [
@@ -42,7 +42,7 @@
     "name": "himalayas",
     "ok": true,
     "fetched": 20,
-    "passed": 7
+    "passed": 3
    },
    {
     "name": "workingnomads",
@@ -53,14 +53,14 @@
    {
     "name": "jobicy",
     "ok": true,
-    "fetched": 50,
-    "passed": 44
+    "fetched": 47,
+    "passed": 42
    },
    {
     "name": "remoteok",
     "ok": true,
     "fetched": 100,
-    "passed": 39
+    "passed": 43
    },
    {
     "name": "greenhouse",
@@ -101,8 +101,8 @@
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 0,
-    "passed": 0
+    "fetched": 505,
+    "passed": 449
    },
    {
     "name": "arbeitnow",
@@ -129,13 +129,18 @@
     "passed": 0
    }
   ],
-  "new_to_score": 16,
-  "scored": 16,
+  "new_to_score": 80,
+  "scored": 80,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
    "Greenhouse Andela: FAILED ('jobs')"
   ]
+ },
+ "drafts": {
+  "written": 10,
+  "failed": 0,
+  "waiting": 0
  },
  "emails": {
   "sent": 0,

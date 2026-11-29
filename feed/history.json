@@ -1885,5 +1885,48 @@
    "  - 15: Praktikant*in Brand & Product Marketing (m/w/d) at Amperecloud GmbH. Blockers: Requires physical presence in Berlin, Germany, and a marketing background rather than finance or accounting.",
    "  - 15: Payroll Tax Analyst at Cummins. Blockers: Geographical location mismatch (job is based in Mexico focusing on U.S. and Canadian payroll tax operations)"
   ]
+ },
+ {
+  "last_run": "2026-11-29T06:13+00:00",
+  "report": [
+   "Last run: 2026-11-29T06:13+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 670 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "10 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 81 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 3 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 47 fetched, 42 passed filter",
+   "- remoteok: 100 fetched, 43 passed filter",
+   "- greenhouse: 64 fetched, 33 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 505 fetched, 449 passed filter",
+   "- arbeitnow: 50 fetched, 20 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 41 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 64 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 10 linked pages",
+   "- 56 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 85: Finance & Accounting Expert at micro1. Blockers: none",
+   "  - 75: Finance & Accounting Expert at micro1. Blockers: none",
+   "  - 75: Finance & Accounting Expert at micro1. Blockers: none",
+   "  - 75: Accounting Assistant at Builders Stair Supply, Inc. Blockers: Candidate is located in Nigeria and remote status is not confirmed for this US-based role.",
+   "  - 50: Staff Accountant at Tenzing Partners LLC. Blockers: Candidate is located in Nigeria and remote eligibility for US-based roles is not specified."
+  ]
  }
 ]
