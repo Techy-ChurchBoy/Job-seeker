@@ -1,8 +1,8 @@
 {
- "last_run": "2026-11-29T15:30+00:00",
+ "last_run": "2026-11-29T18:03+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 7 passed filter",
+  "- himalayas: 20 fetched, 3 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
   "- jobicy: 50 fetched, 44 passed filter",
   "- remoteok: 100 fetched, 41 passed filter",
@@ -12,23 +12,23 @@
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 44 fetched, 26 passed filter",
-  "- jooble: 503 fetched, 440 passed filter",
-  "- arbeitnow: 50 fetched, 22 passed filter",
+  "- jooble: 0 fetched, 0 passed filter",
+  "- arbeitnow: 50 fetched, 17 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 49 passed filter",
+  "- weworkremotely: 100 fetched, 50 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 65 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 11 linked pages",
-  "- 63 jobs older than 30 days skipped",
-  "- 80 new jobs sent to scoring",
+  "- 32 jobs older than 30 days skipped",
+  "- 22 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Baobab Microfinance Bank x Mastercard Foundation Nationwide Internship Programme 2026 at Dixcover Hub listing. Blockers: none",
-  "  - 75: Incentives Coordinator at M3USA. Blockers: none",
-  "  - 45: Transaction Coordinator (Remote/WFH) at PLACE. Blockers: none",
-  "  - 45: Specialist, Trustee Operations at Altisource. Blockers: none",
-  "  - 45: Project Manager, Quantitative (Remote) at M3USA. Blockers: none"
+  "  - 45: Expert Network Project Assistant at M3USA. Blockers: none",
+  "  - 25: Data Entry Specialist (PDF to Excel) at Invicta Software. Blockers: none",
+  "  - 15: Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d) at Ewor. Blockers: Based in Europe or the Americas or open to relocate",
+  "  - 15: Sr Project Manager at EVERSANA. Blockers: Senior-level role requiring extensive project management experience that far exceeds the candidate's junior 11-month background.",
+  "  - 15: Senior Sales Operations Analyst at Canonical_Managed_Posts. Blockers: Senior-level experience required; candidate is an entry-level/junior professional."
  ],
  "report": {
   "sources": [
@@ -42,7 +42,7 @@
     "name": "himalayas",
     "ok": true,
     "fetched": 20,
-    "passed": 7
+    "passed": 3
    },
    {
     "name": "workingnomads",
@@ -101,14 +101,14 @@
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 503,
-    "passed": 440
+    "fetched": 0,
+    "passed": 0
    },
    {
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 22
+    "passed": 17
    },
    {
     "name": "themuse",
@@ -120,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 49
+    "passed": 50
    },
    {
     "name": "web_search_jobs",
@@ -129,8 +129,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 80,
-  "scored": 80,
+  "new_to_score": 22,
+  "scored": 22,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
@@ -138,7 +138,7 @@
   ]
  },
  "drafts": {
-  "written": 5,
+  "written": 1,
   "failed": 0,
   "waiting": 0
  },

@@ -33618,5 +33618,447 @@
   "company": "Intuit",
   "source": "Jooble",
   "updated": "2026-11-29T15:30:24+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant": {
+  "url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 45,
+  "reason": "The role is a remote project assistant position involving coordination and administrative tasks, which aligns with the candidate's stakeholder coordination and administrative skills, though it is outside core finance.",
+  "blockers": "",
+  "skill_gaps": "market research experience; vendor management",
+  "title": "Expert Network Project Assistant",
+  "company": "M3USA",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T18:03:49+00:00",
+  "drafted": true
+ },
+ "https://himalayas.app/companies/invicta-software/jobs/data-entry-specialist-pdf-to-excel": {
+  "url": "https://himalayas.app/companies/invicta-software/jobs/data-entry-specialist-pdf-to-excel?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "The job is a low-skill data entry role that heavily underutilizes the candidate's accounting degree and financial software expertise.",
+  "blockers": "",
+  "skill_gaps": "proven data entry experience",
+  "title": "Data Entry Specialist (PDF to Excel)",
+  "company": "Invicta Software",
+  "source": "Himalayas",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager": {
+  "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate is at an entry-level stage with about one year of junior accounting experience, whereas this role is a Senior Project Manager position requiring expert-level project management skills and extensive experience leading complex creative and marketing agency projects.",
+  "blockers": "Senior-level role requiring extensive project management experience that far exceeds the candidate's junior 11-month background.",
+  "skill_gaps": "Expert project management; agency life sciences experience; client financial forecasting; statement of work (SOW) management; team leadership in a marketing environment",
+  "title": "Sr Project Manager",
+  "company": "EVERSANA",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://himalayas.app/companies/unity/jobs/payroll-accountant": {
+  "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required 2-4 years of experience and is not located in India.",
+  "blockers": "Requires 2-4 years of payroll accounting experience; requires presence in India.",
+  "skill_gaps": "payroll tax regulations; payroll processing systems",
+  "title": "Payroll Accountant",
+  "company": "Unity",
+  "source": "Himalayas",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/senior-sales-operations-analyst-berlin-430365": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-sales-operations-analyst-berlin-430365",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The role is a senior-level position requiring extensive experience and leadership that exceeds the candidate's junior 11-month profile.",
+  "blockers": "Senior-level experience required; candidate is an entry-level/junior professional.",
+  "skill_gaps": "sales operations leadership; revenue operations management; team management; executive partnering",
+  "title": "Senior Sales Operations Analyst",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/graduate-talent-scientist-berlin-364937": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/graduate-talent-scientist-berlin-364937",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required psychology-based degree and technical programming skills like SQL or Python demanded by this talent science role.",
+  "blockers": "Requires a psychology-based degree which the candidate does not hold.",
+  "skill_gaps": "psychology degree; SQL; Python; talent acquisition experience",
+  "title": "Graduate Talent Scientist",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-483901": {
+  "url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-483901",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required location in Europe or the Americas and this is a senior co-founder/entrepreneurial role rather than an entry-level finance position.",
+  "blockers": "Based in Europe or the Americas or open to relocate",
+  "skill_gaps": "startup founding; venture scaling; entrepreneurial experience",
+  "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
+  "company": "Ewor",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://himalayas.app/companies/ge-vernova/jobs/senior-project-manager-defense-offshore-customer-projects": {
+  "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-project-manager-defense-offshore-customer-projects?utm_source=api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level role requiring 5+ years of project management experience in electrification industries, which far exceeds the candidate's junior profile.",
+  "blockers": "5+ years of hands-on experience as a Project Manager in electrification-focused industries required; senior-level role",
+  "skill_gaps": "project management experience; electrification industry experience; engineering background",
+  "title": "Senior Project Manager (Defense & Offshore – Customer Projects)",
+  "company": "GE Vernova",
+  "source": "Himalayas",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/senior-product-marketing-manager-berlin-97402": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-product-marketing-manager-berlin-97402",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The role requires senior-level product marketing experience, which completely misaligns with the candidate's junior accounting and finance profile.",
+  "blockers": "Senior-level product marketing experience required; candidate is a junior accountant.",
+  "skill_gaps": "Product marketing; GTM strategy; campaign management; brand stewardship; enterprise messaging",
+  "title": "Senior Product Marketing Manager",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/senior-jira-administrator-berlin-385835": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-jira-administrator-berlin-385835",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior engineering role requiring specialized Jira administration, Python, and Go experience that completely falls outside the candidate's accounting and finance background.",
+  "blockers": "Senior-level technical role requiring Jira administration, Python, and Go engineering experience.",
+  "skill_gaps": "Jira administration; Python; Go; Atlassian Cloud management",
+  "title": "Senior Jira Administrator",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-berlin-458656": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-berlin-458656",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level communications and analyst relations role that does not align with the candidate's background in junior accounting, finance, and operations.",
+  "blockers": "Senior-level position requiring extensive experience in communications and analyst relations.",
+  "skill_gaps": "Analyst relations; communications strategy; public relations; media management",
+  "title": "Senior Communications Manager - Analyst Relations",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-27231": {
+  "url": "https://www.arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-27231",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required geographic location in Europe or the Americas (or willingness to relocate) and is an entry-level junior accountant rather than an experienced serial entrepreneur ready to found a Space Tech startup.",
+  "blockers": "Based in Europe or the Americas or open to relocate",
+  "skill_gaps": "Startup co-founding; space tech industry experience; venture scaling",
+  "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+  "company": "Ewor",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:39+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-452692": {
+  "url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-452692",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate is a junior accountant seeking entry-level finance roles, whereas this job is an entrepreneurial co-founder/head of product incubator program aimed at building a €1B+ startup, which completely misaligns with their skills and experience.",
+  "blockers": "Candidate is based in Nigeria and not in Europe or the Americas as required by the role.",
+  "skill_gaps": "Startup founding; venture scaling; product management leadership",
+  "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
+  "company": "Ewor",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst-team-lead": {
+  "url": "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst-team-lead",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior threat intelligence team lead role in the security sector, which completely misaligns with the candidate's junior accounting and finance background.",
+  "blockers": "Requires senior experience in threat intelligence and security leadership, which the candidate lacks.",
+  "skill_gaps": "threat intelligence; security analysis; OSINT; leadership of security teams",
+  "title": "Embedded Threat Intelligence Analyst Team Lead",
+  "company": "Sibylline Ltd",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/cielo-senior-recruiter-supply-chain": {
+  "url": "https://weworkremotely.com/remote-jobs/cielo-senior-recruiter-supply-chain",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role is for a Senior Recruiter in supply chain recruitment, which requires significant corporate or agency HR and talent acquisition experience that the candidate completely lacks.",
+  "blockers": "Significant recruiting experience, with demonstrated successes in a corporate, RPO or agency setting",
+  "skill_gaps": "Recruitment; Applicant Tracking Systems; talent acquisition; HR principles and metrics; mentoring recruiters",
+  "title": "Senior Recruiter - Supply Chain",
+  "company": "Cielo",
+  "source": "We Work Remotely",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/telecom-account-executive-berlin-114854": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/telecom-account-executive-berlin-114854",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a sales and account executive role focused on the telecom market in specific international regions, which does not utilize the candidate's finance, accounting, or administrative skill set.",
+  "blockers": "The job requires tech sales/account executive experience and local language fluency for specific overseas regions, which the candidate lacks; the location is Berlin.",
+  "skill_gaps": "Telecom sales; account management; local language fluency for target markets; enterprise software sales",
+  "title": "Telecom Account Executive",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/enterprise-account-executive-berlin-147164": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/enterprise-account-executive-berlin-147164",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior revenue-generating sales role requiring enterprise technology sales experience, which completely misaligns with the candidate's finance, accounting, and junior-level profile.",
+  "blockers": "Requires enterprise sales/revenue generating experience in the technology industry which the candidate lacks",
+  "skill_gaps": "enterprise sales; B2B tech sales; revenue generation",
+  "title": "Enterprise Account Executive",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-support-projects-heidelberg-195094": {
+  "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-support-projects-heidelberg-195094",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior consultant role requiring years of SAP PLM experience, which does not match the candidate's profile.",
+  "blockers": "Requires multiple years of SAP PLM consulting experience and senior-level expertise.",
+  "skill_gaps": "SAP PLM; SAP support and implementation; SAP document and master data management; SAP migration; German language proficiency",
+  "title": "Senior Consultant (m/w/d) SAP PLM / Support & Projects",
+  "company": "cbs Corporate Business Solutions GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-finance-s-4hana-conversion-heidelberg-88565": {
+  "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-finance-s-4hana-conversion-heidelberg-88565",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires several years of experience as a senior SAP Finance Consultant with deep technical architecture and ABAP coding skills, which far exceeds the candidate's junior-level profile.",
+  "blockers": "Requires multi-year experience as a senior SAP Finance Consultant and technical expertise in SAP architecture and ABAP.",
+  "skill_gaps": "SAP S/4HANA; SAP FI; ABAP code analysis; debugging; CDS views",
+  "title": "Solution Architect (m/w/d) SAP Finance  S/4HANA Conversion",
+  "company": "cbs Corporate Business Solutions GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/weiler-consult-gmbh/chief-operating-officer-coo-berlin-78152": {
+  "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/chief-operating-officer-coo-berlin-78152",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior Chief Operating Officer role requiring demonstrable executive leadership and fluent German, which the candidate lacks.",
+  "blockers": "Requires senior operational leadership experience and very good German language skills which the candidate does not possess.",
+  "skill_gaps": "Nachweisbare operative Führungsverantwortung; Sehr gute Deutschkenntnisse; Erfahrung in einem projektgetriebenen Unternehmen",
+  "title": "Chief Operating Officer (COO) (m/w/d)",
+  "company": "Weiler Consult GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255": {
+  "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The job is a senior pharmaceutical sales and clinical account executive role located in the US, requiring specific oncology experience and US residency, none of which match the candidate's profile.",
+  "blockers": "Location: must live in the US (Charlotte, NC area); Experience: requires pharmaceutical/oncology sales experience which the candidate lacks.",
+  "skill_gaps": "clinical expertise; pharmaceutical sales; account management; oncology/hematology experience",
+  "title": "Clinical Account Executive, Oncology - Charlotte, NC",
+  "company": "AbbVie",
+  "source": "RemoteOK",
+  "updated": "2026-11-29T18:03:40+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/canonical-managed-posts/senior-security-operations-engineer-berlin-49704": {
+  "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-security-operations-engineer-berlin-49704",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires 10+ years of professional cybersecurity and engineering experience and a STEM degree, none of which match the candidate's accounting background and junior experience level.",
+  "blockers": "10+ years of professional experience required; professional cybersecurity experience required; undergraduate degree in Computer Science or STEM required.",
+  "skill_gaps": "cybersecurity; software engineering; site reliability engineering; threat hunting; security monitoring",
+  "title": "Senior Security Operations Engineer",
+  "company": "Canonical_Managed_Posts",
+  "source": "Arbeitnow",
+  "updated": "2026-11-29T18:03:40+00:00"
  }
 }
