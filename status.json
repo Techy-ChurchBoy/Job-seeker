@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-29T18:03+00:00",
+ "last_run": "2026-11-29T18:48+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 3 passed filter",
@@ -13,22 +13,22 @@
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 44 fetched, 26 passed filter",
   "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 17 passed filter",
+  "- arbeitnow: 50 fetched, 16 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 50 passed filter",
+  "- weworkremotely: 100 fetched, 48 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 65 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 11 linked pages",
-  "- 32 jobs older than 30 days skipped",
-  "- 22 new jobs sent to scoring",
+  "- 31 jobs older than 30 days skipped",
+  "- 23 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 45: Expert Network Project Assistant at M3USA. Blockers: none",
-  "  - 25: Data Entry Specialist (PDF to Excel) at Invicta Software. Blockers: none",
-  "  - 15: Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d) at Ewor. Blockers: Based in Europe or the Americas or open to relocate",
-  "  - 15: Sr Project Manager at EVERSANA. Blockers: Senior-level role requiring extensive project management experience that far exceeds the candidate's junior 11-month background.",
-  "  - 15: Senior Sales Operations Analyst at Canonical_Managed_Posts. Blockers: Senior-level experience required; candidate is an entry-level/junior professional."
+  "  - 45: Governance Intern / Business Manager at Bybit. Blockers: none",
+  "  - 20: Senior Provider Operations Manager at Maven Clinic. Blockers: Senior-level management experience required (the candidate is a junior accountant).",
+  "  - 15: Senior Compliance Analyst at OKX. Blockers: Requires 3+ years of experience in AML/CFT compliance.",
+  "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
+  "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
  ],
  "report": {
   "sources": [
@@ -108,7 +108,7 @@
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 17
+    "passed": 16
    },
    {
     "name": "themuse",
@@ -120,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 50
+    "passed": 48
    },
    {
     "name": "web_search_jobs",
@@ -129,8 +129,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 22,
-  "scored": 22,
+  "new_to_score": 23,
+  "scored": 23,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",

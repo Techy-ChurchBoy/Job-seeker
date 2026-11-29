@@ -2057,5 +2057,48 @@
    "  - 15: Sr Project Manager at EVERSANA. Blockers: Senior-level role requiring extensive project management experience that far exceeds the candidate's junior 11-month background.",
    "  - 15: Senior Sales Operations Analyst at Canonical_Managed_Posts. Blockers: Senior-level experience required; candidate is an entry-level/junior professional."
   ]
+ },
+ {
+  "last_run": "2026-11-29T18:48+00:00",
+  "report": [
+   "Last run: 2026-11-29T18:48+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 225 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "23 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "1 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 92 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 3 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 44 passed filter",
+   "- remoteok: 100 fetched, 41 passed filter",
+   "- greenhouse: 65 fetched, 34 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 0 fetched, 0 passed filter",
+   "- arbeitnow: 50 fetched, 16 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 48 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 65 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 11 linked pages",
+   "- 31 jobs older than 30 days skipped",
+   "- 23 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 45: Governance Intern / Business Manager at Bybit. Blockers: none",
+   "  - 20: Senior Provider Operations Manager at Maven Clinic. Blockers: Senior-level management experience required (the candidate is a junior accountant).",
+   "  - 15: Senior Compliance Analyst at OKX. Blockers: Requires 3+ years of experience in AML/CFT compliance.",
+   "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
+   "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
+  ]
  }
 ]

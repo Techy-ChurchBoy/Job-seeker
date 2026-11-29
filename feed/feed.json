@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29 18:05 UTC",
+ "generated": "2026-11-29 18:50 UTC",
  "report": [
-  "Last run: 2026-11-29T18:03+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 228 matched your skills.",
+  "Last run: 2026-11-29T18:48+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 225 matched your skills.",
   "These sources could not be reached: themuse.",
-  "22 postings were scored against your CV this run.",
+  "23 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
   "1 cover letters were written.",
   "No application emails were sent this run.",
-  "Overall, 91 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  "Overall, 92 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
  ],
  "batches": [],
  "tracker": [],
@@ -16,27 +16,27 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 268,
-    "week": 2029,
+    "today": 291,
+    "week": 2052,
     "limited": 5,
     "overloaded": 233,
-    "tokens_in": 2140786,
-    "tokens_out": 153841
+    "tokens_in": 2173448,
+    "tokens_out": 156074
    },
    {
     "process": "letters",
-    "today": 27,
-    "week": 200,
+    "today": 28,
+    "week": 201,
     "limited": 1,
     "overloaded": 67,
-    "tokens_in": 237019,
-    "tokens_out": 111447
+    "tokens_in": 239049,
+    "tokens_out": 112380
    },
    {
     "process": "web_search",
-    "today": 16,
-    "week": 148,
-    "limited": 148,
+    "today": 20,
+    "week": 152,
+    "limited": 152,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -1178,6 +1178,16 @@
    "requirements": []
   },
   {
+   "title": "Governance Intern / Business Manager",
+   "company": "Bybit",
+   "score": 45,
+   "url": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager",
+   "letter": "Dear Hiring Manager,\n\nSupporting the governance, coordination and performance analysis of global fiat and payments operations at Bybit presents an exciting opportunity to apply my financial administration background. The focus on turning business priorities into clear plans aligns closely with my experience managing financial records and internal controls.\n\nDuring my recent role in the Bursary Department at the Nigerian College of Aviation Technology, I maintained and reconciled payment records across multiple revenue streams while helping the finance team meet reporting deadlines. I investigated account variances, prepared journal postings, and supported month-end close activities using various accounting software such as Microsoft Dynamics 365 Business Central and QuickBooks. My background in accounting from Obafemi Awolowo University has also provided me with a strong foundation in financial controls, process documentation and structured problem-solving.\n\nWhile my primary background is in accounting rather than crypto compliance, my experience maintaining audit trails, tracking discrepancies to resolution, and coordinating administrative activities as a general secretary has equipped me to manage operational tasks and maintain clear decision logs.\n\nI would welcome the opportunity to discuss how my organisational skills and financial background can support your fiat and payments team. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit because the candidate brings strong financial coordination, record-keeping, and reconciliation experience, though direct fiat/crypto industry governance experience is limited.\nGap: Direct experience in cryptocurrency or digital asset fiat governance and regulated entity management in Europe.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Finance Administrator",
    "company": "Cushman & Wakefield",
    "score": 45,
@@ -1641,7 +1651,7 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-11-29T18:03+00:00",
+ "last_run": "2026-11-29T18:48+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 3 passed filter",
@@ -1655,34 +1665,34 @@
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 44 fetched, 26 passed filter",
   "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 17 passed filter",
+  "- arbeitnow: 50 fetched, 16 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 50 passed filter",
+  "- weworkremotely: 100 fetched, 48 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 65 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 11 linked pages",
-  "- 32 jobs older than 30 days skipped",
-  "- 22 new jobs sent to scoring",
+  "- 31 jobs older than 30 days skipped",
+  "- 23 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 45: Expert Network Project Assistant at M3USA. Blockers: none",
-  "  - 25: Data Entry Specialist (PDF to Excel) at Invicta Software. Blockers: none",
-  "  - 15: Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d) at Ewor. Blockers: Based in Europe or the Americas or open to relocate",
-  "  - 15: Sr Project Manager at EVERSANA. Blockers: Senior-level role requiring extensive project management experience that far exceeds the candidate's junior 11-month background.",
-  "  - 15: Senior Sales Operations Analyst at Canonical_Managed_Posts. Blockers: Senior-level experience required; candidate is an entry-level/junior professional."
+  "  - 45: Governance Intern / Business Manager at Bybit. Blockers: none",
+  "  - 20: Senior Provider Operations Manager at Maven Clinic. Blockers: Senior-level management experience required (the candidate is a junior accountant).",
+  "  - 15: Senior Compliance Analyst at OKX. Blockers: Requires 3+ years of experience in AML/CFT compliance.",
+  "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
+  "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
  ],
  "stats": {
-  "jobs_scored": 2031,
-  "strong": 158,
-  "drafts": 153,
+  "jobs_scored": 2054,
+  "strong": 159,
+  "drafts": 154,
   "sent_today": 0,
   "sent_total": 12
  },
  "skills": [
   {
    "skill": "Python",
-   "count": 85,
+   "count": 86,
    "examples": [
     "Financial Analyst at CertiK",
     "Data Science Intern at Corporate Web Solutions",
@@ -1718,11 +1728,20 @@
   },
   {
    "skill": "Sql",
-   "count": 55,
+   "count": 56,
    "examples": [
     "Practicante en Product Management at Sezzle",
     "Financial Analyst at CertiK",
     "Revenue Operations Analyst at Augment"
+   ]
+  },
+  {
+   "skill": "Enterprise Sales",
+   "count": 56,
+   "examples": [
+    "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
+    "Strategic Account Executive 7 at Wrike",
+    "Strategic Account Executive - Spain at GitLab"
    ]
   },
   {
@@ -1735,17 +1754,8 @@
    ]
   },
   {
-   "skill": "Enterprise Sales",
-   "count": 53,
-   "examples": [
-    "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
-    "Strategic Account Executive 7 at Wrike",
-    "Strategic Account Executive - Spain at GitLab"
-   ]
-  },
-  {
    "skill": "German Language",
-   "count": 48,
+   "count": 49,
    "examples": [
     "Launch Intern (f/m/d) at Upvest",
     "Customer Success Internship (f/m/d) at bunch",
@@ -1772,7 +1782,7 @@
   },
   {
    "skill": "Salesforce",
-   "count": 39,
+   "count": 41,
    "examples": [
     "Sales Operations Analyst at Ping Identity",
     "Marketing Operations Manager at Dropbox",
@@ -4369,6 +4379,24 @@
    "url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant",
    "drafted": true,
    "pdf": "m3usa-expert-network-project-assistant-811a3f7e",
+   "recent": false
+  },
+  {
+   "score": 45,
+   "title": "Governance Intern / Business Manager",
+   "company": "Bybit",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role involves business management, project coordination, and risk control in fintech/crypto payments, which aligns with the candidate's interest in fintech operations and administrative skills, though it leans more towards business management than core accounting.",
+   "blockers": "",
+   "gaps": [
+    "fiat governance experience",
+    "payments business management",
+    "regulatory compliance knowledge"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager",
+   "drafted": true,
+   "pdf": "bybit-governance-intern-business-manager-250f33a6",
    "recent": true
   },
   {
@@ -5961,7 +5989,7 @@
    "url": "https://himalayas.app/companies/invicta-software/jobs/data-entry-specialist-pdf-to-excel?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -6579,6 +6607,24 @@
    "drafted": false,
    "pdf": "",
    "recent": false
+  },
+  {
+   "score": 20,
+   "title": "Senior Provider Operations Manager",
+   "company": "Maven Clinic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the required senior-level experience for this Senior Manager role.",
+   "blockers": "Senior-level management experience required (the candidate is a junior accountant).",
+   "gaps": [
+    "Salesforce Health Cloud",
+    "Looker",
+    "extensive operations management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
   },
   {
    "score": 15,
@@ -13513,7 +13559,7 @@
    "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13530,7 +13576,7 @@
    "url": "https://himalayas.app/companies/unity/jobs/payroll-accountant?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13549,7 +13595,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-sales-operations-analyst-berlin-430365",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13568,7 +13614,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/graduate-talent-scientist-berlin-364937",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -13584,6 +13630,63 @@
     "entrepreneurial experience"
    ],
    "url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-483901",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "P2P Regional Operations - Africa",
+   "company": "Bybit",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level regional operations manager role requiring significant leadership and business development experience, which far exceeds the candidate's junior profile.",
+   "blockers": "Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
+   "gaps": [
+    "regional growth strategy",
+    "merchant ecosystem development",
+    "team leadership",
+    "P2P operations"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Core Enterprise Account Executive CST - Remote",
+   "company": "Samsara",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level B2B sales and account executive role requiring US residency and cold-prospecting experience, which does not match the candidate's finance, accounting, and remote-from-Nigeria profile.",
+   "blockers": "Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks.",
+   "gaps": [
+    "B2B sales",
+    "outbound prospecting",
+    "enterprise account executive experience",
+    "pricing negotiations"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-cst-remote",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Senior Compliance Analyst",
+   "company": "OKX",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires 3+ years of specific AML/CFT compliance experience in crypto/fintech, making it too senior for an entry-level candidate.",
+   "blockers": "Requires 3+ years of experience in AML/CFT compliance.",
+   "gaps": [
+    "AML/CFT compliance",
+    "transaction monitoring",
+    "KYC/EDD",
+    "Argentine regulations"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -24875,7 +24978,7 @@
    "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-project-manager-defense-offshore-customer-projects?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24895,7 +24998,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-product-marketing-manager-berlin-97402",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24914,7 +25017,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-jira-administrator-berlin-385835",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24933,7 +25036,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-berlin-458656",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24951,7 +25054,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-27231",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24969,7 +25072,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-452692",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -24986,6 +25089,143 @@
     "leadership of security teams"
    ],
    "url": "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst-team-lead",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "New Business Account Executive (German speaker)",
+   "company": "Twilio",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the required 6+ years of Enterprise Sales experience and German language proficiency for this sales role.",
+   "blockers": "Requires 6+ years of Enterprise Sales experience and German language skills, which the candidate does not have.",
+   "gaps": [
+    "Enterprise sales",
+    "DACH market knowledge",
+    "German language",
+    "B2B software closing experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-german-speaker",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Fraud Operations Manager",
+   "company": "Stripe",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate is vastly underqualified for a senior management position requiring 10+ years of experience and direct team leadership.",
+   "blockers": "Requires 10+ years of experience in fraud, risk, or management roles, including 2+ years of leadership experience, which the candidate lacks.",
+   "gaps": [
+    "fraud operations management",
+    "strategic vision setting",
+    "vendor performance oversight"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "New Business Account Executive (French speaker)",
+   "company": "Twilio",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires 8+ years of enterprise sales experience and French fluency, neither of which the candidate possesses.",
+   "blockers": "Requires 8+ years of Enterprise Sales experience and French language proficiency, both of which are missing.",
+   "gaps": [
+    "enterprise sales",
+    "French language",
+    "B2B account management",
+    "cloud communications software sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-french-speaker",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Staff Product Manager, Databases",
+   "company": "Rubrik Job Board",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior technical product management role focused on database security and recovery for enterprise systems like Oracle, which is entirely outside the candidate's finance, accounting, and junior-level background.",
+   "blockers": "Requires extensive product management experience in enterprise databases (Oracle, RAC, Exadata) and a Staff-level technical role, which the candidate lacks.",
+   "gaps": [
+    "Staff product management",
+    "database architecture",
+    "Oracle RAC",
+    "Exadata",
+    "data recovery engineering",
+    "technical product strategy"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-product-manager-databases",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Major Account Executive | Remote | Netherlands",
+   "company": "Grafana Labs",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires 6+ years of infrastructure technology sales experience, which the candidate lacks as an entry-level accountant.",
+   "blockers": "6+ years of infrastructure technology sales experience required",
+   "gaps": [
+    "infrastructure technology sales",
+    "Salesforce",
+    "consultative sales",
+    "technical product demonstrations"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-major-account-executive-remote-netherlands",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Core Account Executive - France",
+   "company": "Samsara",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise sales role requiring proactive prospecting and quota-carrying sales experience across France, whereas the candidate is a junior accountant seeking finance, operations, or reporting roles.",
+   "blockers": "Requires a dedicated sales professional with B2B/enterprise sales experience for the French market, which does not align with the candidate's finance background.",
+   "gaps": [
+    "enterprise sales",
+    "outbound prospecting",
+    "quota attainment",
+    "French language proficiency",
+    "B2B software sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/samsara-core-account-executive-france",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Compliance Manager, Derivatives Trade Reporting",
+   "company": "OKX",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level compliance management role requiring extensive experience in global derivatives trade reporting, which far exceeds the candidate's entry-level profile.",
+   "blockers": "Senior-level role requiring extensive compliance management and derivatives trade reporting experience which the candidate lacks.",
+   "gaps": [
+    "global derivatives trade reporting",
+    "CFTC Part 45",
+    "MiFIR",
+    "EMIR",
+    "ASIC",
+    "senior compliance management experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -33730,7 +33970,7 @@
    "url": "https://weworkremotely.com/remote-jobs/cielo-senior-recruiter-supply-chain",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33749,7 +33989,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/telecom-account-executive-berlin-114854",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33767,7 +34007,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/enterprise-account-executive-berlin-147164",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33787,7 +34027,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-support-projects-heidelberg-195094",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33807,7 +34047,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-finance-s-4hana-conversion-heidelberg-88565",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33825,7 +34065,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/chief-operating-officer-coo-berlin-78152",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -33842,6 +34082,143 @@
     "oncology/hematology experience"
    ],
    "url": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "Clinical Project Manager (can be based anywhere in the Europe)",
+   "company": "Ergomed",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires demonstrated experience as a Clinical Project Manager in a CRO environment and a science-related degree, which do not match the candidate's finance background.",
+   "blockers": "Demonstrated experience serving as a Project Manager of international clinical trials in a CRO environment; Bachelors’ Degree in a science related discipline.",
+   "gaps": [
+    "clinical trial management",
+    "CRO experience",
+    "oncology and rare disease knowledge",
+    "medical/scientific liaison"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/ergomed-clinical-project-manager-can-be-based-anywhere-in-the-europe",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Product Manager, Growth",
+   "company": "Maven Clinic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level product management role requiring extensive experience, whereas the candidate is a junior accountant seeking entry-level to junior roles.",
+   "blockers": "Senior-level experience required; product management background required",
+   "gaps": [
+    "Product management",
+    "growth strategy",
+    "healthcare technology",
+    "software engineering collaboration"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Major Account Executive | Remote | Germany",
+   "company": "Grafana Labs",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise sales role requiring 6+ years of infrastructure technology sales, which completely misaligns with the candidate's entry-level financial background.",
+   "blockers": "Requires 6+ years of infrastructure technology sales and based in Germany.",
+   "gaps": [
+    "infrastructure technology sales",
+    "enterprise account management",
+    "Salesforce",
+    "technical product demos"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-major-account-executive-remote-germany",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
+   "company": "Rubrik Job Board",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the required 5+ years of field technology sales experience, technical tech sales skills, and professional fluency in German for the DACH region.",
+   "blockers": "5+ years of field technology sales experience required; professional fluency in German required.",
+   "gaps": [
+    "tech sales",
+    "pipeline generation",
+    "DACH market knowledge",
+    "German language fluency"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-product-sales-specialist-unstructured-data-dach",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Staff Software Engineer, Payments (AirCover Insurance Platform)",
+   "company": "Airbnb",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level software engineering role requiring 9+ years of software development experience, which completely mismatches the candidate's junior accounting and finance profile.",
+   "blockers": "Requires 9+ years of relevant software development experience and a senior software engineering background.",
+   "gaps": [
+    "Distributed backend services",
+    "software architecture",
+    "coding",
+    "system design",
+    "9+ years software development experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Data Center OFE - Sourcing Lead, Data Center Power & Cooling",
+   "company": "Anthropic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior engineering and supply chain role for data center power and cooling infrastructure requiring deep technical hardware expertise that does not align with the candidate's finance and accounting profile.",
+   "blockers": "Requires deep specialized engineering experience in data center power and cooling infrastructure (BESS, inverters, switchgear, liquid-cooling) which the candidate lacks.",
+   "gaps": [
+    "NPI program management",
+    "electrical engineering",
+    "DFM/DFT/DFx reviews",
+    "supplier factory auditing",
+    "hardware testing (HALT/HASS, EMC)",
+    "data center infrastructure"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-ofe-sourcing-lead-data-center-power-cooling",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Data Scientist",
+   "company": "Clover Health",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires an advanced degree in a quantitative field with several years of data science and machine learning experience, which does not match the candidate's profile.",
+   "blockers": "Advanced degree in a quantitative field; Master's or Ph.D. with years of data science experience required",
+   "gaps": [
+    "Data science",
+    "machine learning",
+    "Python",
+    "SQL",
+    "advanced statistical modeling"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -39267,10 +39644,137 @@
    "url": "https://www.arbeitnow.com/jobs/companies/canonical-managed-posts/senior-security-operations-engineer-berlin-49704",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Sr. Counsel - Product, Engineering & AI",
+   "company": "Pinterest",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior legal counsel role requiring a law degree and legal experience, which completely misaligns with the candidate's accounting and finance profile.",
+   "blockers": "Requires a law degree and legal qualification/experience, which the candidate does not have.",
+   "gaps": [
+    "law degree",
+    "legal counsel experience",
+    "product law",
+    "regulatory compliance for legal matters"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-counsel-product-engineering-ai",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Staff Software Engineer, Product/AI",
+   "company": "Customer.io",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior software engineering role requiring extensive coding experience in languages like Go and React, which completely misaligns with the candidate's background in management accounting and finance.",
+   "blockers": "Requires Staff Software Engineer experience, technical stack expertise in Go and React, and software development background.",
+   "gaps": [
+    "Go",
+    "React",
+    "software architecture",
+    "backend development",
+    "distributed systems"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Data Center Mechanical Engineer",
+   "company": "Anthropic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior engineering role requiring specialized data center mechanical engineering expertise, which completely misaligns with the candidate's finance and accounting background.",
+   "blockers": "Senior role; requires degree and professional experience in mechanical engineering",
+   "gaps": [
+    "data center design",
+    "mechanical engineering",
+    "HVAC",
+    "cooling systems",
+    "plumbing and fire protection codes"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-mechanical-engineer",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Senior Solutions Architect, Enterprise",
+   "company": "Fivetran",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires senior-level enterprise solutions architecture experience and technical data engineering skills which do not match the candidate's junior accounting background.",
+   "blockers": "Senior-level technical role requiring extensive enterprise solutions architecture and data engineering experience.",
+   "gaps": [
+    "Solutions architecture",
+    "enterprise software sales",
+    "dbt",
+    "cloud data warehouses",
+    "Snowflake",
+    "Databricks",
+    "BigQuery",
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-solutions-architect-enterprise",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-11-29T18:48+00:00",
+   "report": [
+    "Last run: 2026-11-29T18:48+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 481 postings in total, and 225 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "23 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "1 cover letters were written.",
+    "No application emails were sent this run.",
+    "Overall, 92 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 3 passed filter",
+    "- workingnomads: 36 fetched, 11 passed filter",
+    "- jobicy: 50 fetched, 44 passed filter",
+    "- remoteok: 100 fetched, 41 passed filter",
+    "- greenhouse: 65 fetched, 34 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 44 fetched, 26 passed filter",
+    "- jooble: 0 fetched, 0 passed filter",
+    "- arbeitnow: 50 fetched, 16 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 48 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 65 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 11 linked pages",
+    "- 31 jobs older than 30 days skipped",
+    "- 23 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 45: Governance Intern / Business Manager at Bybit. Blockers: none",
+    "  - 20: Senior Provider Operations Manager at Maven Clinic. Blockers: Senior-level management experience required (the candidate is a junior accountant).",
+    "  - 15: Senior Compliance Analyst at OKX. Blockers: Requires 3+ years of experience in AML/CFT compliance.",
+    "  - 15: P2P Regional Operations - Africa at Bybit. Blockers: Senior-level management role requiring regional team leadership and growth strategy experience beyond an entry-level candidate",
+    "  - 15: Core Enterprise Account Executive CST - Remote at Samsara. Blockers: Candidate must reside in the US (Remote - IL, TX, US); Role requires complex outbound B2B sales and prospecting experience which the candidate lacks."
+   ]
+  },
   {
    "last_run": "2026-11-29T18:03+00:00",
    "report": [
