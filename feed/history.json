@@ -1971,5 +1971,48 @@
    "  - 50: Tax Associate at Keystone Agency Partners LLC. Blockers: none",
    "  - 50: Finance Research Expert at micro1. Blockers: none"
   ]
+ },
+ {
+  "last_run": "2026-11-29T15:30+00:00",
+  "report": [
+   "Last run: 2026-11-29T15:30+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 984 postings in total, and 676 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "5 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 90 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 7 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 44 passed filter",
+   "- remoteok: 100 fetched, 41 passed filter",
+   "- greenhouse: 65 fetched, 34 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 503 fetched, 440 passed filter",
+   "- arbeitnow: 50 fetched, 22 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 49 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 65 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 11 linked pages",
+   "- 63 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 85: Baobab Microfinance Bank x Mastercard Foundation Nationwide Internship Programme 2026 at Dixcover Hub listing. Blockers: none",
+   "  - 75: Incentives Coordinator at M3USA. Blockers: none",
+   "  - 45: Transaction Coordinator (Remote/WFH) at PLACE. Blockers: none",
+   "  - 45: Specialist, Trustee Operations at Altisource. Blockers: none",
+   "  - 45: Project Manager, Quantitative (Remote) at M3USA. Blockers: none"
+  ]
  }
 ]
