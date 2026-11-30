@@ -39598,5 +39598,447 @@
   "company": "Intuit",
   "source": "Jooble",
   "updated": "2026-11-30T18:10:45+00:00"
+ },
+ "https://jobs.smartyacad.com/baker-hughes-internship-opportunities-2027-for-students-and-graduates": {
+  "url": "https://jobs.smartyacad.com/baker-hughes-internship-opportunities-2027-for-students-and-graduates/",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 75,
+  "reason": "The internship matches the candidate's recent graduate status and business-related degree eligibility, offering relevant corporate exposure.",
+  "blockers": "",
+  "skill_gaps": "engineering or STEM knowledge",
+  "title": "Baker Hughes Internship Opportunities 2027 For Students and Graduates",
+  "company": "Dixcover Hub listing",
+  "source": "Dixcover Hub",
+  "updated": "2026-11-30T18:48:53+00:00",
+  "drafted": true
+ },
+ "https://weworkremotely.com/remote-jobs/twilio-onboarding-operations-specialist-1": {
+  "url": "https://weworkremotely.com/remote-jobs/twilio-onboarding-operations-specialist-1",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 35,
+  "reason": "The role focuses on customer-facing onboarding and telecommunications operations support, which offers limited alignment with the candidate's core accounting, reporting, and finance skill set.",
+  "blockers": "",
+  "skill_gaps": "customer support operations; telecommunications domain knowledge; ticket triage and tagging",
+  "title": "Onboarding Operations Specialist 1",
+  "company": "Twilio",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/xdeck-gmbh/visiting-analyst-summer-2027-cologne-180587": {
+  "url": "https://www.arbeitnow.com/jobs/companies/xdeck-gmbh/visiting-analyst-summer-2027-cologne-180587",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 35,
+  "reason": "The candidate has strong analytical and process skills that transfer well to a startup venture capital internship, but the role requires relocation to Germany and fluency in German, neither of which are met.",
+  "blockers": "Required location/residency in Germany; German language fluency required.",
+  "skill_gaps": "German language; venture capital sourcing; deal flow management",
+  "title": "Visiting Analyst (F/M/D) - Summer 2027",
+  "company": "xdeck GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/vonage-customer-success-manager-api": {
+  "url": "https://weworkremotely.com/remote-jobs/vonage-customer-success-manager-api",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 20,
+  "reason": "The role requires 3+ years of experience in Customer Success or Account Management within a SaaS/CPaaS environment, which the candidate lacks.",
+  "blockers": "3+ years of experience in Customer Success or Account Management required",
+  "skill_gaps": "Customer Success; Account Management; SaaS/CPaaS industry experience; API technical acumen",
+  "title": "Customer Success Manager (API)",
+  "company": "Vonage",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-east": {
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-east",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a senior technical customer success architect role requiring software development, Git, and DevSecOps expertise which does not align with the candidate's finance and accounting background.",
+  "blockers": "Requires deep technical expertise in software development lifecycles, Git, CI/CD, and DevSecOps practices which the candidate lacks.",
+  "skill_gaps": "Git; CI/CD; DevSecOps practices; software development lifecycle; technical customer success management",
+  "title": "Customer Success Architect - East",
+  "company": "GitLab",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/tailscale-enterprise-account-executive": {
+  "url": "https://weworkremotely.com/remote-jobs/tailscale-enterprise-account-executive",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level Enterprise Account Executive sales role requiring direct software sales and pipeline generation experience, which does not align with the candidate's background in accounting and finance.",
+  "blockers": "Requires enterprise software sales and account executive experience which the candidate lacks.",
+  "skill_gaps": "enterprise sales; cold outreach; outbound prospecting; territory management",
+  "title": "Enterprise Account Executive",
+  "company": "Tailscale",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/upsun-senior-account-executive": {
+  "url": "https://weworkremotely.com/remote-jobs/upsun-senior-account-executive",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required senior B2B sales and account executive experience for a quota-carrying sales role in North America.",
+  "blockers": "Senior B2B SaaS sales experience required; North America market coverage required.",
+  "skill_gaps": "quota ownership; enterprise software sales; prospecting; outbound sales; pipeline management",
+  "title": "Senior Account Executive",
+  "company": "Upsun",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/mercury-senior-credit-analyst": {
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-credit-analyst",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required years of experience for a senior role and is located in Nigeria while the role requires remote work within Canada or the US.",
+  "blockers": "Senior role requiring extensive experience; location restricted to Canada or the US.",
+  "skill_gaps": "Credit analysis experience; SQL; Python; fintech or bank regulatory experience",
+  "title": "Senior Credit Analyst",
+  "company": "Mercury",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance": {
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate is heavily underqualified for this senior-level role, lacking the required 5+ years of internal audit experience and professional certifications.",
+  "blockers": "Requires 5+ years of experience in internal audit, external audit, compliance testing, or risk management; candidate has only 11 months of experience.",
+  "skill_gaps": "end-to-end audit execution; regulatory compliance frameworks; AML/CFT; sanctions",
+  "title": "Internal Audit Senior Associate, Operations & Compliance",
+  "company": "Coinbase",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/sumo-logic-principal-product-manager": {
+  "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-product-manager",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The role requires a Principal Product Manager with extensive senior experience in AI and security agents, which completely misaligns with an entry-level junior accountant.",
+  "blockers": "Principal-level role requiring years of product management and AI/security agent experience.",
+  "skill_gaps": "product management; AI/ML strategy; security agents; Cloud SIEM; LLM cost optimization; enterprise software pricing",
+  "title": "Principal Product Manager",
+  "company": "Sumo Logic",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-hebrew-speaker": {
+  "url": "https://weworkremotely.com/remote-jobs/twilio-new-business-account-executive-hebrew-speaker",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required 8+ years of enterprise sales experience and Hebrew language fluency necessary for this sales role.",
+  "blockers": "Requires 8+ years of Enterprise Sales experience and Hebrew language proficiency, both of which the candidate lacks.",
+  "skill_gaps": "Enterprise sales; Hebrew language; complex B2B solution selling; account management",
+  "title": "New Business Account Executive (Hebrew speaker)",
+  "company": "Twilio",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead": {
+  "url": "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level model risk management lead role requiring 4-6 years of experience in quantitative finance and model validation, which far exceeds the candidate's junior accounting profile.",
+  "blockers": "Requires 4-6 years of professional experience in model development, validation, or quantitative finance; requires deep expertise in quantitative modeling, Python, and SQL which the candidate lacks.",
+  "skill_gaps": "Model validation; quantitative finance; Python; SQL; ALM; statistical forecasting; machine learning",
+  "title": "Financial Model Risk Management Lead",
+  "company": "Affirm",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant": {
+  "url": "https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior SAP FICO consulting role requiring 10+ years of experience and deep expertise in SAP implementations, which drastically exceeds the candidate's junior experience level.",
+  "blockers": "10+ years of experience required; 5+ years of hands-on SAP FICO experience",
+  "skill_gaps": "SAP FICO; SAP Funds Management; SAP Grants Management; full-lifecycle ERP implementations",
+  "title": "Associate Principal Engineer - SAP FICO Consultant",
+  "company": "Nagarro",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/getolo-gmbh/head-of-finance-all-genders-berlin-253100": {
+  "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/head-of-finance-all-genders-berlin-253100",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate is an entry-level junior accountant, whereas this role is a senior executive leadership position (Head of Finance) requiring extensive management experience.",
+  "blockers": "Senior executive role requiring extensive leadership and management experience beyond the candidate's junior 11-month background",
+  "skill_gaps": "strategic financial leadership; team management; executive business partnering; corporate finance; tax and treasury management",
+  "title": "Head of Finance (all genders)",
+  "company": "getolo GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/getolo-gmbh/working-student-product-project-management-all-genders-berlin-286430": {
+  "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/working-student-product-project-management-all-genders-berlin-286430",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires university enrollment for a working student role in Berlin, German language proficiency, and physical presence in Germany, none of which the candidate meets.",
+  "blockers": "Must be enrolled at a university as a working student; German at B2 level or higher; Based in Berlin / eligible to work in Germany",
+  "skill_gaps": "German language proficiency; Jira; Confluence; SQL; Product Management experience",
+  "title": "Working Student - Product & Project Management (all genders)",
+  "company": "getolo GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/getolo-gmbh/vice-president-finance-all-genders-berlin-337645": {
+  "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/vice-president-finance-all-genders-berlin-337645",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior executive role requiring extensive leadership experience and strategic finance ownership that far exceeds the candidate's junior profile.",
+  "blockers": "Requires Vice President level experience which the candidate lacks.",
+  "skill_gaps": "executive leadership; global finance transformation; strategic financial planning; treasury management; tax compliance",
+  "title": "Vice President Finance (all genders)",
+  "company": "getolo GmbH",
+  "source": "Arbeitnow",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/glean-strategic-federal-account-executive-sled": {
+  "url": "https://weworkremotely.com/remote-jobs/glean-strategic-federal-account-executive-sled",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior sales and account executive role focused on the US public sector, which completely misaligns with the candidate's background in junior accounting, finance, and operations.",
+  "blockers": "Requires proven track record in public sector sales and US location/eligibility, which the candidate lacks.",
+  "skill_gaps": "public sector sales; account executive experience; SLED market knowledge",
+  "title": "Strategic Federal Account Executive, SLED",
+  "company": "Glean",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/okx-senior-product-director-local-growth": {
+  "url": "https://weworkremotely.com/remote-jobs/okx-senior-product-director-local-growth",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior product leadership role requiring extensive prior experience leading 0-to-1 product development in emerging crypto markets, which vastly exceeds the candidate's junior profile.",
+  "blockers": "Senior leadership level requiring extensive prior product director experience in crypto markets",
+  "skill_gaps": "product leadership; 0-to-1 product strategy; regional crypto market scaling",
+  "title": "(Senior) Product Director, Local Growth",
+  "company": "OKX",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas": {
+  "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior-level compliance management role requiring extensive regulatory and broker-dealer experience that far exceeds the candidate's junior profile.",
+  "blockers": "Senior-level role requiring years of specialized regulatory compliance and FINRA experience.",
+  "skill_gaps": "FINRA compliance; SEC regulatory frameworks; broker-dealer operations; AML and sanctions management",
+  "title": "Senior Compliance Manager, Tokenized Securities Venue (Americas)",
+  "company": "OKX",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/okta-director-of-strategic-projects-global-revenue-strategy-operations": {
+  "url": "https://weworkremotely.com/remote-jobs/okta-director-of-strategic-projects-global-revenue-strategy-operations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior executive leadership role (Director level) requiring extensive strategic and operational experience, which is completely misaligned with an entry-level candidate.",
+  "blockers": "Director level position requiring extensive senior experience that the candidate lacks",
+  "skill_gaps": "executive leadership; global revenue strategy; Go-To-Market (GTM) architecture; corporate development; inorganic growth execution",
+  "title": "Director of Strategic Projects – Global Revenue Strategy & Operations",
+  "company": "Okta",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases": {
+  "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role is for a senior product manager with 5+ years of database engineering product experience, which completely mismatches an entry-level accountant's background.",
+  "blockers": "5+ years product management experience required, technical database product experience required",
+  "skill_gaps": "product management; database architecture; CDC; SQL; Python; enterprise software product ownership",
+  "title": "Staff Product Manager, Databases",
+  "company": "Fivetran",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc": {
+  "url": "https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is an executive-level Director role requiring deep subject matter expertise in HELOC credit policy and capital markets, which does not match an entry-level candidate.",
+  "blockers": "Requires deep HELOC or home equity expertise and senior leadership experience as a Director.",
+  "skill_gaps": "HELOC credit policy ownership; capital markets expertise; home equity underwriting experience",
+  "title": "Director, Credit Risk, HELOC",
+  "company": "Upgrade",
+  "source": "We Work Remotely",
+  "updated": "2026-11-30T18:48:44+00:00"
  }
 }

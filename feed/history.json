@@ -2272,5 +2272,48 @@
    "  - 85: Resident Internal Control Officer - Enugu at Moniepoint. Blockers: none",
    "  - 85: Resident Internal Control Officer - Abuja at Moniepoint. Blockers: none"
   ]
+ },
+ {
+  "last_run": "2026-11-30T18:48+00:00",
+  "report": [
+   "Last run: 2026-11-30T18:48+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 489 postings in total, and 227 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "24 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "1 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 104 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 15 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 7 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 45 passed filter",
+   "- remoteok: 100 fetched, 42 passed filter",
+   "- greenhouse: 73 fetched, 36 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 45 fetched, 25 passed filter",
+   "- jooble: 0 fetched, 0 passed filter",
+   "- arbeitnow: 50 fetched, 15 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 44 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 73 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 10 linked pages",
+   "- 29 jobs older than 30 days skipped",
+   "- 24 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 75: Baker Hughes Internship Opportunities 2027 For Students and Graduates at Dixcover Hub listing. Blockers: none",
+   "  - 35: Visiting Analyst (F/M/D) - Summer 2027 at xdeck GmbH. Blockers: Required location/residency in Germany; German language fluency required.",
+   "  - 35: Onboarding Operations Specialist 1 at Twilio. Blockers: none",
+   "  - 20: Customer Success Manager (API) at Vonage. Blockers: 3+ years of experience in Customer Success or Account Management required",
+   "  - 15: Senior Credit Analyst at Mercury. Blockers: Senior role requiring extensive experience; location restricted to Canada or the US."
+  ]
  }
 ]
