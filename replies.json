@@ -1,5 +1,29 @@
 [
  {
+  "message_id": "<1390557038.29950290.1796062042206@lor1-app163429.prod.linkedin.com>",
+  "received": "2026-11-30T18:07+00:00",
+  "from": "notifications-noreply@linkedin.com",
+  "subject": "Diego Magalhães commented on Ralph Holm’s post: What a privilege working with…",
+  "company": "linkedin.com",
+  "application": "your application"
+ },
+ {
+  "message_id": "<330243721.38374181.1796053040057@ltx1-app86222.prod.linkedin.com>",
+  "received": "2026-11-30T15:37+00:00",
+  "from": "messages-noreply@linkedin.com",
+  "subject": "Mr. Peter Obi is popular in your network",
+  "company": "linkedin.com",
+  "application": "your application"
+ },
+ {
+  "message_id": "<1707645595.29039314.1796024240224@ltx1-app2924.prod.linkedin.com>",
+  "received": "2026-11-30T07:37+00:00",
+  "from": "jobalerts-noreply@linkedin.com",
+  "subject": "Accountant at I-SENSEVILLE CONSULT",
+  "company": "linkedin.com",
+  "application": "your application"
+ },
+ {
   "message_id": "<1097875690.43080309.1795952239125@ltx1-app93848.prod.linkedin.com>",
   "received": "2026-11-29T11:37+00:00",
   "from": "jobalerts-noreply@linkedin.com",
