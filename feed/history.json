@@ -2143,5 +2143,48 @@
    "  - 25: Marketing Success Associate : Sri Lanka at Ekwa Marketing Inc.. Blockers: Location requirement (Sri Lanka residency/EPF/ETF compliance); non-finance customer success and marketing role.",
    "  - 15: Werkstudent:in Compliance (m/w/d) at ClariLab GmbH & Co.KG. Blockers: Requires fluent German language skills and residence/student status in Germany."
   ]
+ },
+ {
+  "last_run": "2026-11-30T06:10+00:00",
+  "report": [
+   "Last run: 2026-11-30T06:10+00:00 UTC.",
+   "The search checked 16 job sources and 14 responded. It found 884 postings in total, and 615 matched your skills.",
+   "These sources could not be reached: themuse, weworkremotely.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "3 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 97 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 8 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 46 passed filter",
+   "- remoteok: 100 fetched, 40 passed filter",
+   "- greenhouse: 65 fetched, 34 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 44 fetched, 26 passed filter",
+   "- jooble: 503 fetched, 438 passed filter",
+   "- arbeitnow: 50 fetched, 10 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: FAILED (HTTPSConnectionPool(host='weworkremotely.com', port=443): Read timed out. (read timeout=30))",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 65 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 12 linked pages",
+   "- 61 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 75: Praktikant / Werkstudent Founder's Associate (m/w/d) – München / Berlin / Remote at Walter360 GmbH. Blockers: none",
+   "  - 75: Accounting Assistant at Builders Stair Supply, Inc. Blockers: none",
+   "  - 45: Accounting Assistant at Aquarius Home Services. Blockers: Candidate is located in Nigeria and the job requires physical presence in Saint Paul, MN without explicit remote option.",
+   "  - 25: Virtual Assistant at 5 Star Global Recruitment Partners. Blockers: none",
+   "  - 25: Payroll Specialist at Invisible Technologies. Blockers: Must be able to work US-East Coast/New York Time Zone"
+  ]
  }
 ]
