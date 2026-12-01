@@ -2315,5 +2315,48 @@
    "  - 20: Customer Success Manager (API) at Vonage. Blockers: 3+ years of experience in Customer Success or Account Management required",
    "  - 15: Senior Credit Analyst at Mercury. Blockers: Senior role requiring extensive experience; location restricted to Canada or the US."
   ]
+ },
+ {
+  "last_run": "2026-12-01T06:12+00:00",
+  "report": [
+   "Last run: 2026-12-01T06:12+00:00 UTC.",
+   "The search checked 16 job sources and 14 responded. It found 878 postings in total, and 608 matched your skills.",
+   "These sources could not be reached: themuse, weworkremotely.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "1 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 104 postings meet the score rules (40 or more, no blockers). 9 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 15 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 6 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 45 passed filter",
+   "- remoteok: 100 fetched, 45 passed filter",
+   "- greenhouse: 73 fetched, 36 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 47 fetched, 25 passed filter",
+   "- jooble: 487 fetched, 416 passed filter",
+   "- arbeitnow: 50 fetched, 22 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: FAILED (HTTPSConnectionPool(host='weworkremotely.com', port=443): Read timed out. (read timeout=30))",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 73 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 11 linked pages",
+   "- 59 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 45: Cost Accountant Analyst at SL Tennessee. Blockers: Geographic location in Clinton, TN (candidate is in Nigeria seeking Nigeria or remote)",
+   "  - 35: SYNC is Hiring Remote Administrative and Customer Support Professionals at Dixcover Hub listing. Blockers: none",
+   "  - 35: Project Manager at Codekeeper. Blockers: Candidate is in Nigeria and the job location is South Africa; requires mid-to-senior project management experience.",
+   "  - 25: Product Manager (m/f/d) at leasingmarkt. Blockers: Requires relocation to Düsseldorf, Germany; requires mid-to-senior Product Management experience beyond an entry-level candidate.",
+   "  - 25: Product Manager (m/f/d) at autoscout24. Blockers: Requires a Product Manager with full ownership experience and physical presence/relocation to Düsseldorf, Germany, which does not match the candidate's entry-level accounting profile in Nigeria."
+  ]
  }
 ]
