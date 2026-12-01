@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-01T18:10+00:00",
+ "last_run": "2026-12-01T18:49+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 10 passed filter",
@@ -12,23 +12,23 @@
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 47 fetched, 21 passed filter",
-  "- jooble: 491 fetched, 419 passed filter",
-  "- arbeitnow: 50 fetched, 9 passed filter",
+  "- jooble: 0 fetched, 0 passed filter",
+  "- arbeitnow: 50 fetched, 11 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 38 passed filter",
+  "- weworkremotely: 100 fetched, 42 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 75 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- 59 jobs older than 30 days skipped",
-  "- 80 new jobs sent to scoring",
+  "- 26 jobs older than 30 days skipped",
+  "- 28 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Bookkeeper / Accounting Assistant at Stuto Urban LLC. Blockers: none",
-  "  - 75: State Inventory Officer (Rivers) at Moniepoint. Blockers: none",
-  "  - 75: Internship Opportunities at SLB. Blockers: none",
-  "  - 75: Global Finance Officer - Xero & Payroll Specialist (Remote) at Twoconnect. Blockers: none",
-  "  - 50: F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing. Blockers: none"
+  "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
+  "  - 75: Product Management Intern at Sezzle. Blockers: none",
+  "  - 70: Product Management Intern at Sezzle. Blockers: none",
+  "  - 15: Junior Influencer Manager (m/w/d) \u2013 AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
+  "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
  ],
  "report": {
   "sources": [
@@ -101,14 +101,14 @@
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 491,
-    "passed": 419
+    "fetched": 0,
+    "passed": 0
    },
    {
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 9
+    "passed": 11
    },
    {
     "name": "themuse",
@@ -120,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 38
+    "passed": 42
    },
    {
     "name": "web_search_jobs",
@@ -129,8 +129,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 80,
-  "scored": 80,
+  "new_to_score": 28,
+  "scored": 28,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
@@ -138,16 +138,13 @@
   ]
  },
  "drafts": {
-  "written": 8,
+  "written": 3,
   "failed": 0,
   "waiting": 0
  },
  "emails": {
-  "sent": 2,
-  "eligible": 2,
-  "names": [
-   "Internship Opportunities at SLB",
-   "F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing"
-  ]
+  "sent": 0,
+  "eligible": 0,
+  "names": []
  }
 }

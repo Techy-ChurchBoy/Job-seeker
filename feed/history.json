@@ -1,36 +1,5 @@
 [
  {
-  "last_run": "2026-11-22T06:46+00:00",
-  "report": [
-   "Last run: 2026-11-22T06:46+00:00 UTC.",
-   "The search checked 10 job sources and 10 responded. It found 333 postings in total, and 169 matched your skills.",
-   "0 postings were scored against your CV this run.",
-   "1 postings could not be scored because the AI service was busy. They will be tried again next run.",
-   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-   "No application emails were sent this run.",
-   "Overall, 2 postings currently qualify for an email (score 40 or more, no blockers)."
-  ],
-  "summary": [
-   "- remotive: 16 fetched, 2 passed filter",
-   "- himalayas: 20 fetched, 6 passed filter",
-   "- workingnomads: 35 fetched, 10 passed filter",
-   "- jobicy: 50 fetched, 43 passed filter",
-   "- remoteok: 100 fetched, 49 passed filter",
-   "- greenhouse: 67 fetched, 38 passed filter",
-   "- lever: 0 fetched, 0 passed filter",
-   "- ashby: 0 fetched, 0 passed filter",
-   "- smartyacad: 45 fetched, 21 passed filter",
-   "- jooble: 0 fetched, 0 passed filter",
-   "  - Greenhouse Moniepoint: 67 jobs",
-   "  - Greenhouse Flutterwave: FAILED ('jobs')",
-   "  - Greenhouse Andela: FAILED ('jobs')",
-   "  - Dixcover Hub: opened 9 linked pages",
-   "- 21 jobs older than 30 days skipped",
-   "- 80 new jobs sent to scoring",
-   "- 1 jobs FAILED scoring. First error: Gemini quota or rate limit hit (429). Daily free quota may be used up."
-  ]
- },
- {
   "last_run": "2026-11-22T14:41+00:00",
   "report": [
    "Last run: 2026-11-22T14:41+00:00 UTC.",
@@ -2443,6 +2412,49 @@
    "  - 75: Internship Opportunities at SLB. Blockers: none",
    "  - 75: Global Finance Officer - Xero & Payroll Specialist (Remote) at Twoconnect. Blockers: none",
    "  - 50: F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing. Blockers: none"
+  ]
+ },
+ {
+  "last_run": "2026-12-01T18:49+00:00",
+  "report": [
+   "Last run: 2026-12-01T18:49+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 494 postings in total, and 225 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "28 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "3 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 117 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 10 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 45 passed filter",
+   "- remoteok: 100 fetched, 45 passed filter",
+   "- greenhouse: 75 fetched, 38 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 47 fetched, 21 passed filter",
+   "- jooble: 0 fetched, 0 passed filter",
+   "- arbeitnow: 50 fetched, 11 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 42 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 75 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 12 linked pages",
+   "- 26 jobs older than 30 days skipped",
+   "- 28 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
+   "  - 75: Product Management Intern at Sezzle. Blockers: none",
+   "  - 70: Product Management Intern at Sezzle. Blockers: none",
+   "  - 15: Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
+   "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
   ]
  }
 ]

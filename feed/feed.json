@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-01 18:13 UTC",
+ "generated": "2026-12-01 18:51 UTC",
  "report": [
-  "Last run: 2026-12-01T18:10+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 985 postings in total, and 638 matched your skills.",
+  "Last run: 2026-12-01T18:49+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 494 postings in total, and 225 matched your skills.",
   "These sources could not be reached: themuse.",
-  "80 postings were scored against your CV this run.",
+  "28 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-  "8 cover letters were written.",
-  "2 application emails were sent: Internship Opportunities at SLB; F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing.",
-  "Overall, 114 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  "3 cover letters were written.",
+  "No application emails were sent this run.",
+  "Overall, 117 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
  ],
  "batches": [],
  "tracker": [],
@@ -16,25 +16,25 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 244,
-    "week": 2219,
+    "today": 272,
+    "week": 2222,
     "limited": 5,
-    "overloaded": 130,
-    "tokens_in": 2456323,
-    "tokens_out": 177867
+    "overloaded": 115,
+    "tokens_in": 2482088,
+    "tokens_out": 179605
    },
    {
     "process": "letters",
-    "today": 15,
-    "week": 196,
+    "today": 18,
+    "week": 199,
     "limited": 1,
     "overloaded": 42,
-    "tokens_in": 276612,
-    "tokens_out": 130044
+    "tokens_in": 282777,
+    "tokens_out": 132803
    },
    {
     "process": "web_search",
-    "today": 12,
+    "today": 16,
     "week": 164,
     "limited": 164,
     "overloaded": 0,
@@ -200,6 +200,16 @@
    "url": "https://careers.sap.com/job/Cairo-SAP-Young-Professionals-Program-Egypt-2027-11865/1451571733/",
    "letter": "Dear Hiring Manager,\n\nThe opportunity to join the SAP Young Professionals Program Egypt 2027 provides a structured path to build deep expertise in enterprise software and business processes. Developing globally recognised associate-level certifications directly supports my goal of helping organisations run better through advanced technology.\n\nMy background in accounting from Obafemi Awolowo University and practical finance experience at the Nigerian College of Aviation Technology form a strong base for this training. During my NYSC placement, I managed general ledger reconciliations, processed revenue records, and supported month-end close activities. I am also comfortable navigating enterprise tools like Microsoft Dynamics 365 Business Central, QuickBooks, and Sage, which helps me grasp complex financial workflows quickly.\n\nI look forward to discussing how my grounding in financial systems and analytical problem-solving can contribute to the programme. My complete curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit is strong because the candidate has a solid accounting foundation, enterprise software familiarity, and a drive to learn complex business systems.\nGap: The job listing is titled for Egypt 2027, so international mobility or remote eligibility for this specific regional intake must be verified.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Staff Accountant (30 hours/week)",
+   "company": "Galileo",
+   "score": 85,
+   "url": "https://weworkremotely.com/remote-jobs/galileo-staff-accountant-30-hours-week",
+   "letter": "Dear Hiring Manager,\n\nKeeping a fast-moving medical practice financially healthy requires meticulous attention to accounts payable, reconciliations, and audit readiness, which makes the Staff Accountant role at Galileo a compelling fit for my background. My practical grounding in financial reporting and general ledger management aligns directly with your need for precision in month-end close and transaction processing.\n\nDuring my recent tenure in the Bursary Department at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I prepared journal postings, supported month-end close activities, and investigated inter-departmental variances to ensure reliable accounting records and audit trails. Furthermore, my proficiency in QuickBooks, Microsoft Dynamics 365 Business Central, Zoho Books, and Sage enables me to navigate financial workflows and manage ledger activity with confidence.\n\nWhile my experience has focused primarily on general ledger, revenue transactions, and audit preparation within an institutional setting, I bring strong foundational training in double-entry bookkeeping and advanced Excel skills that adapt easily to corporate accounting cycles. My background in investigating discrepancies and compiling supporting schedules ensures I can quickly master the specific compliance and accounts payable requirements of your finance team.\n\nI would welcome the opportunity to discuss how my background in transaction processing and financial controls can support your organisation. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate, because the candidate brings strong general ledger, reconciliation, and month-end support experience using standard accounting software, but lacks direct experience managing full-cycle accounts payable, US tax forms like 1099s, and state report filings as specified in the role.\nGap: No direct experience managing full-cycle accounts payable, corporate card reconciliation (T&E), or issuing 1099s.\nGap: No experience tracking and managing annual state report filings for legal entities.",
    "handled": false,
    "requirements": []
   },
@@ -604,6 +614,16 @@
    "requirements": []
   },
   {
+   "title": "Product Management Intern",
+   "company": "Sezzle",
+   "score": 75,
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern",
+   "letter": "Dear Hiring Manager,\n\nWorking at the intersection of technology, data and business in the fintech space makes the Product Management Intern role at Sezzle an ideal next step. The opportunity to sit where decisions are made and support product delivery closely matches my interest in structured workflows and process improvement. Helping to keep backlogs organised and digging into data to understand product performance appeals strongly to my background in finance operations.\n\nDuring my time in the Bursary Department at the Nigerian College of Aviation Technology, I regularly investigated account variances and traced discrepancies to ensure records were accurate and properly supported. I also compiled supporting schedules and documentation while using tools like Microsoft Dynamics 365 Business Central and QuickBooks, which required careful attention to detail and clear communication across departments. Furthermore, my independent digital product projects involve workflow design, technical documentation and organising requirements to identify process risks and improve operational outcomes.\n\nWhile my practical experience is rooted in accounting and finance rather than traditional software product management, my strong foundation in documentation, cross-functional coordination and structured problem-solving translates well to backlog management and product support tasks.\n\nI would welcome the chance to discuss how my organisational skills and operational background can support your product team. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, as the candidate brings strong documentation, data reconciliation, and process organisation skills from an accounting and independent project background, though lacking direct software product management experience.\nGap: No prior formal work experience specifically in software product management or ticket management tools like Jira or Linear.\nGap: Remote work experience is limited to independent projects rather than a formal remote product team setting.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Internship Opportunities",
    "company": "SLB",
    "score": 75,
@@ -760,6 +780,16 @@
    "url": "https://weworkremotely.com/remote-jobs/upsun-general-accountant-accounts-payable",
    "letter": "Dear Hiring Manager,\n\nManaging vendor payments and maintaining operational rigour across multiple global entities at Upsun calls for a meticulous approach to the procure-to-pay cycle. This General Accountant - Accounts Payable role offers an opportunity to contribute directly to accurate financial reporting and strong internal controls within a growing finance team.\n\nDuring my recent accounting experience in the bursary department at the Nigerian College of Aviation Technology, I managed receipt and payment records across multiple revenue streams and processed financial transactions with careful attention to documentation. I regularly prepared journal postings, supported month-end close activities, and investigated account discrepancies to ensure reliable audit trails. My familiarity with software such as Microsoft Dynamics 365 Business Central, QuickBooks, and Sage allows me to navigate financial workflows, review ledger activity, and maintain structured accounting records efficiently.\n\nWhile my experience is rooted in single-entity transaction processing and reporting rather than managing accounts payable across eight international entities, my foundation in double-entry bookkeeping and rigorous reconciliation practices prepares me to adapt quickly to multi-entity environments. I am eager to bring my background in financial controls and transaction processing to support your team.\n\nI welcome the opportunity to discuss how my accounting background aligns with the needs of Upsun. My CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Moderate fit, because the candidate brings solid transactional accounting and reconciliation experience but lacks direct multi-entity global accounts payable experience.\nGap: Experience managing accounts payable across multiple international entities and currencies.\nGap: Professional accounting certification such as ACCA or ACA, if specifically required for senior entity consolidation.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Product Management Intern",
+   "company": "Sezzle",
+   "score": 70,
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern-1",
+   "letter": "Dear Hiring Manager,\n\nWorking at the intersection of technology, data, and business to help shape the future of fintech makes the Product Management Intern role at Sezzle an exciting opportunity. Understanding how fintech works from the inside requires the kind of structured problem-solving and cross-functional coordination highlighted in your description.\n\nMy background in accounting and finance at the Nigerian College of Aviation Technology involved managing financial workflows, investigating discrepancies, and maintaining clear documentation across multiple systems. Collaborating with colleagues to resolve variances and compile supporting schedules taught me how to keep complex processes organised and transparent. Additionally, my independent work on digital product projects has involved workflow design, technical documentation, and translating requirements into structured plans.\n\nWhile my formal experience is rooted in financial reporting and general ledger management rather than product software teams, the core competencies of meticulous documentation, backlog organisation, and clear communication transfer directly. Handling inter-departmental queries and supporting month-end deadlines has given me a practical appreciation for operational efficiency and user needs.\n\nI would welcome the chance to discuss how my analytical background and organisational skills can support your product team. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate fit, as the candidate brings strong analytical, documentation, and cross-functional coordination skills from an accounting and independent project background, though formal software product management experience is limited.\nGap: Lacks direct experience in a software product management team working with engineering and design backlogs.",
    "handled": false,
    "requirements": []
   },
@@ -1977,7 +2007,7 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-12-01T18:10+00:00",
+ "last_run": "2026-12-01T18:49+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 10 passed filter",
@@ -1990,28 +2020,28 @@
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 47 fetched, 21 passed filter",
-  "- jooble: 491 fetched, 419 passed filter",
-  "- arbeitnow: 50 fetched, 9 passed filter",
+  "- jooble: 0 fetched, 0 passed filter",
+  "- arbeitnow: 50 fetched, 11 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 38 passed filter",
+  "- weworkremotely: 100 fetched, 42 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 75 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- 59 jobs older than 30 days skipped",
-  "- 80 new jobs sent to scoring",
+  "- 26 jobs older than 30 days skipped",
+  "- 28 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Bookkeeper / Accounting Assistant at Stuto Urban LLC. Blockers: none",
-  "  - 75: State Inventory Officer (Rivers) at Moniepoint. Blockers: none",
-  "  - 75: Internship Opportunities at SLB. Blockers: none",
-  "  - 75: Global Finance Officer - Xero & Payroll Specialist (Remote) at Twoconnect. Blockers: none",
-  "  - 50: F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing. Blockers: none"
+  "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
+  "  - 75: Product Management Intern at Sezzle. Blockers: none",
+  "  - 70: Product Management Intern at Sezzle. Blockers: none",
+  "  - 15: Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
+  "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
  ],
  "stats": {
-  "jobs_scored": 2578,
-  "strong": 192,
-  "drafts": 186,
+  "jobs_scored": 2606,
+  "strong": 195,
+  "drafts": 189,
   "sent_today": 2,
   "sent_total": 14
  },
@@ -2036,7 +2066,7 @@
   },
   {
    "skill": "Python",
-   "count": 109,
+   "count": 110,
    "examples": [
     "Financial Analyst at CertiK",
     "Product Data Intern at Sezzle",
@@ -2054,20 +2084,29 @@
   },
   {
    "skill": "Sql",
-   "count": 73,
+   "count": 77,
    "examples": [
     "Practicante en Product Management at Sezzle",
-    "Practicante en Product Management at Sezzle",
-    "Financial Analyst at CertiK"
+    "Product Management Intern at Sezzle",
+    "Product Management Intern at Sezzle"
    ]
   },
   {
    "skill": "Enterprise Sales",
-   "count": 67,
+   "count": 73,
    "examples": [
     "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
     "Strategic Account Executive 7 at Wrike",
     "Enterprise Account Executive at Abnormal"
+   ]
+  },
+  {
+   "skill": "German Language",
+   "count": 60,
+   "examples": [
+    "Launch Intern (f/m/d) at Upvest",
+    "Mandatory Internship: Business Strategy & Investor Relations (m/f/d) at ecopals",
+    "Visiting Analyst (F/M/D) - Summer 2027 at xdeck GmbH"
    ]
   },
   {
@@ -2077,15 +2116,6 @@
     "Chief of Staff Director, Product at Affirm",
     "Director Technology & Data Intelligence (w/m/d) at enua Pharma GmbH",
     "Director, Revenue Accounting at 6sense"
-   ]
-  },
-  {
-   "skill": "German Language",
-   "count": 57,
-   "examples": [
-    "Launch Intern (f/m/d) at Upvest",
-    "Mandatory Internship: Business Strategy & Investor Relations (m/f/d) at ecopals",
-    "Visiting Analyst (F/M/D) - Summer 2027 at xdeck GmbH"
    ]
   },
   {
@@ -2117,7 +2147,7 @@
   },
   {
    "skill": "Us Gaap",
-   "count": 49,
+   "count": 50,
    "examples": [
     "Finance Research Expert at micro1",
     "Staff Accountant at Tenzing Partners LLC",
@@ -2126,7 +2156,7 @@
   },
   {
    "skill": "Salesforce",
-   "count": 48,
+   "count": 49,
    "examples": [
     "Sales Operations Analyst at Ping Identity",
     "Marketing Operations Manager at Dropbox",
@@ -2143,12 +2173,12 @@
    ]
   },
   {
-   "skill": "Software Engineering",
-   "count": 46,
+   "skill": "Cpa Certification",
+   "count": 47,
    "examples": [
-    "General Application for Product, Engineering and Technology at Talkspace",
-    "Technical Product Manager at Sanovio",
-    "Junior Software Engineer with Accounting Experience (LATAM) at Sezzle"
+    "Tax Expert at Intuit",
+    "Tax Expert at Intuit",
+    "Tax Expert (m/w/d) - Vor Ort at Intuit"
    ]
   }
  ],
@@ -2702,6 +2732,24 @@
    "url": "https://jooble.org/jdp/-6831352241594083024",
    "drafted": true,
    "pdf": "stuto-urban-llc-bookkeeper-accounting-as-034dbdc8",
+   "recent": false
+  },
+  {
+   "score": 85,
+   "title": "Staff Accountant (30 hours/week)",
+   "company": "Galileo",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The Staff Accountant role is a strong match for the candidate's core background in junior accounting, month-end close support, and general ledger work, though U.S. compliance requirements like 1099 processes present minor gaps.",
+   "blockers": "",
+   "gaps": [
+    "1099 compliance process",
+    "U.S. state report filings",
+    "capitalized software accounting"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/galileo-staff-accountant-30-hours-week",
+   "drafted": true,
+   "pdf": "galileo-staff-accountant-30-hours-week-e7c97aea",
    "recent": true
   },
   {
@@ -3418,7 +3466,7 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4957397101",
    "drafted": true,
    "pdf": "moniepoint-state-inventory-officer-river-db2ce471",
-   "recent": true
+   "recent": false
   },
   {
    "score": 75,
@@ -3435,7 +3483,7 @@
    "url": "https://careers.slb.com/jobdescription.aspx?id=87832&amp;",
    "drafted": true,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 75,
@@ -3453,6 +3501,38 @@
    "url": "https://jooble.org/jdp/-7246585063021473535",
    "drafted": true,
    "pdf": "twoconnect-global-finance-officer-xero-p-fdd50fb3",
+   "recent": false
+  },
+  {
+   "score": 75,
+   "title": "Product Management Intern",
+   "company": "Sezzle",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The remote product management internship aligns well with the candidate's interest in fintech operations, workflow design, and independent product projects.",
+   "blockers": "",
+   "gaps": [
+    "SQL"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern",
+   "drafted": true,
+   "pdf": "sezzle-product-management-intern-39039932",
+   "recent": true
+  },
+  {
+   "score": 70,
+   "title": "Product Management Intern",
+   "company": "Sezzle",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The remote product internship aligns well with the candidate's interest in fintech operations and independent digital product projects involving requirements organization and workflow design.",
+   "blockers": "",
+   "gaps": [
+    "SQL"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern-1",
+   "drafted": true,
+   "pdf": "sezzle-product-management-intern-e7d17656",
    "recent": true
   },
   {
@@ -4316,7 +4396,7 @@
    "url": "https://fit.africa/fit-analyst-programme",
    "drafted": true,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 45,
@@ -5244,7 +5324,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/ecopals/mandatory-internship-business-strategy-investor-relations-berlin-8579",
    "drafted": true,
    "pdf": "ecopals-mandatory-internship-business-st-ce1400d5",
-   "recent": true
+   "recent": false
   },
   {
    "score": 45,
@@ -5260,7 +5340,7 @@
    "url": "https://jooble.org/jdp/51889262264039681",
    "drafted": true,
    "pdf": "studio-w-architects-accounting-assistant-45d1337f",
-   "recent": true
+   "recent": false
   },
   {
    "score": 45,
@@ -5277,7 +5357,7 @@
    "url": "https://jooble.org/jdp/-5270406623668966200",
    "drafted": true,
    "pdf": "nalafem-nalafem-is-hiring-a-part-time-fi-3a6dda83",
-   "recent": true
+   "recent": false
   },
   {
    "score": 40,
@@ -7938,7 +8018,7 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -7956,7 +8036,7 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -7974,7 +8054,7 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -7990,7 +8070,7 @@
    "url": "https://jooble.org/jdp/-5270406623668966200",
    "drafted": true,
    "pdf": "nalafem-nalafem-is-hiring-a-part-time-fi-3a6dda83",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -8007,7 +8087,7 @@
    "url": "https://jooble.org/jdp/-8309134168868077243",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16493,7 +16573,7 @@
    "url": "https://himalayas.app/companies/attain-partners/jobs/salesforce-project-manager?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16513,7 +16593,7 @@
    "url": "https://himalayas.app/companies/printful/jobs/data-analyst?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16531,7 +16611,7 @@
    "url": "https://himalayas.app/companies/sysco/jobs/national-sales-analyst?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16548,7 +16628,7 @@
    "url": "https://himalayas.app/companies/datavant/jobs/cpc-processor-i-customer-support?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16565,7 +16645,7 @@
    "url": "https://himalayas.app/companies/datavant/jobs/cpc-processor-customer-support-i?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16581,7 +16661,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/azureagency-gmbh/finance-accounting-associate-cologne-163573",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16600,7 +16680,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/aubex-gmbh/ai-solutions-consultant-software-rollout-customer-success-hockenheim-161641",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16618,7 +16698,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/telli/internship-gtm-berlin-47336",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16636,7 +16716,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/junior-growth-marketing-manager-munich-484873",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16655,7 +16735,7 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16673,7 +16753,7 @@
    "url": "https://jobicy.com/jobs/165312-senior-payroll-specialist",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16690,7 +16770,7 @@
    "url": "https://jooble.org/jdp/6001635210330633073",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16708,7 +16788,7 @@
    "url": "https://jooble.org/jdp/4668695158792300131",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16725,7 +16805,7 @@
    "url": "https://jooble.org/jdp/-3968797192362285663",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16741,6 +16821,62 @@
     "executive oversight"
    ],
    "url": "https://jooble.org/jdp/-8727977496470786318",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "Account Executive",
+   "company": "BeyondTrust",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a B2B software sales role requiring 2-4+ years of customer-facing sales experience, which completely misaligns with the candidate's finance and accounting background.",
+   "blockers": "2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required",
+   "gaps": [
+    "sales experience",
+    "CRM management",
+    "prospecting",
+    "cold calling",
+    "quota delivery"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-account-executive",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
+   "company": "SKINBRO GmbH",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "The role focuses on influencer marketing and AI-native e-commerce operations, which does not align with the candidate's accounting, finance, or transferable operations background.",
+   "blockers": "German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
+   "gaps": [
+    "Influencer marketing",
+    "German language",
+    "AI workflow creation for marketing",
+    "e-commerce creator management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "(Junior) Implementation Specialist (m/w/d)",
+   "company": "samedi GmbH",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The job requires fluent German language skills and physical presence in Berlin, which the candidate lacks.",
+   "blockers": "Very good German language skills required; based in Berlin, Germany with required travel within Germany",
+   "gaps": [
+    "German language",
+    "SaaS or Healthcare customer success experience"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-8110",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -30709,7 +30845,7 @@
    "url": "https://himalayas.app/companies/datavant/jobs/outpatient-audit-specialist-prn-1-000-sign-on-bonus-9922098794?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30730,7 +30866,7 @@
    "url": "https://himalayas.app/companies/datavant/jobs/inpatient-audit-specialist-ft-2-500-sign-on-bonus?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30751,7 +30887,7 @@
    "url": "https://weworkremotely.com/remote-jobs/eversana-cloud-data-architect",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30772,7 +30908,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30793,7 +30929,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-leipzig-59606",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30810,7 +30946,7 @@
    "url": "https://jobicy.com/jobs/165233-manager-payments-reconciliation",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30827,7 +30963,7 @@
    "url": "https://www.ipam.ucla.edu/programs/student-research-programs/research-in-industrial-projects-for-students-rips-2027-los-angeles/",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30845,7 +30981,7 @@
    "url": "https://jobicy.com/jobs/165156-corporate-finance-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30862,7 +30998,7 @@
    "url": "https://jooble.org/jdp/-5231802500398650148",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30879,7 +31015,7 @@
    "url": "https://jobicy.com/jobs/165096-billing-operations-manager-2",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -30895,6 +31031,217 @@
     "US healthcare accounting experience"
    ],
    "url": "https://jooble.org/jdp/3562231555542584464",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "Account Executive, Enterprise (Atlanta)",
+   "company": "Everpure",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior Enterprise Sales / Account Executive role requiring complex B2B technology sales experience, which completely misaligns with the candidate's finance and junior accounting profile.",
+   "blockers": "Mandatory prior experience in enterprise software sales required, which the candidate lacks.",
+   "gaps": [
+    "enterprise sales",
+    "territory management",
+    "C-level prospecting",
+    "pipeline forecasting",
+    "value-selling"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-enterprise-atlanta",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Enterprise Account Executive - Financial Services",
+   "company": "Gong.io",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise sales role requiring extensive B2B closing experience, which does not match the candidate's background in junior accounting and finance.",
+   "blockers": "Requires extensive enterprise sales and account executive experience in software/tech sales, which the candidate lacks.",
+   "gaps": [
+    "enterprise sales",
+    "prospecting",
+    "B2B closing",
+    "quota carrying",
+    "SaaS sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/gong-io-enterprise-account-executive-financial-services",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Customer Success Engineer, West",
+   "company": "Cribl",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This role is a senior customer success engineering position requiring 5+ years of relevant experience and residency in the US West region, none of which match the candidate's profile.",
+   "blockers": "Minimum of 5 years in a related function; resident in United States (California, Nevada, Arizona, Utah, Oregon, or Washington)",
+   "gaps": [
+    "customer success engineering",
+    "technical telemetry infrastructure",
+    "post-sales customer advocacy"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-west",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Strategic Partnerships Lead, POS/LOS and Data Supply",
+   "company": "Checkr",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires 10+ years of experience in strategic partnerships and business development, which vastly exceeds the candidate's junior-level background.",
+   "blockers": "Requires 10+ years of experience in partnerships, business development, or strategic alliances.",
+   "gaps": [
+    "Strategic partnerships",
+    "executive-level relationship management",
+    "mortgage technology (LOS and POS platforms)"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/checkr-strategic-partnerships-lead-pos-los-and-data-supply",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Customer Success Architect, Japan",
+   "company": "GitLab",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior technical customer success architect role requiring deep expertise in DevSecOps platforms for Japanese enterprises, which completely misaligns with the candidate's finance, accounting, and entry-level profile.",
+   "blockers": "Requires extensive senior experience in pre/post-sales technical customer engagements, DevSecOps platform architecture, and targeting accounts in Japan.",
+   "gaps": [
+    "DevSecOps platform architecture",
+    "customer success management",
+    "Japanese language and market knowledge",
+    "enterprise software sales engineering"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Core Enterprise Account Executive TOLA",
+   "company": "Samsara",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job is a senior enterprise sales executive role requiring residency in specific US states, which completely mismatches the candidate's profile in accounting, finance, and Nigerian location.",
+   "blockers": "Candidate must reside in the US in Texas, Oklahoma, Louisiana, or Arkansas; role requires B2B sales experience rather than finance/accounting.",
+   "gaps": [
+    "enterprise sales",
+    "prospecting",
+    "B2B negotiation",
+    "pipeline management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-tola",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Enterprise Account Executive, Growth | Remote | Netherlands",
+   "company": "Grafana Labs",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior sales role requiring 5+ years of infrastructure technology sales experience, which completely mismatches the candidate's junior accounting and finance background.",
+   "blockers": "5+ years of experience in infrastructure technology sales required",
+   "gaps": [
+    "tech sales",
+    "Salesforce",
+    "outbound prospecting",
+    "account executive experience",
+    "infrastructure technology sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-enterprise-account-executive-growth-remote-netherlands",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Core Enterprise Account Executive South East",
+   "company": "Samsara",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior sales and account executive role requiring US residency and B2B software sales experience, which completely misaligns with the candidate's profile in accounting, finance, and operations.",
+   "blockers": "Candidate must reside in the US in specified states; requires enterprise sales experience rather than finance/accounting background.",
+   "gaps": [
+    "enterprise sales",
+    "outbound prospecting",
+    "quota carrying",
+    "B2B software sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-south-east",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Data Scientist - Risk ML",
+   "company": "Mercury",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires 5+ years of experience and specialized machine learning engineering skills that the junior candidate lacks.",
+   "blockers": "5+ years of experience with ML engineering and data science required.",
+   "gaps": [
+    "Python",
+    "machine learning models in production",
+    "SQL",
+    "data pipelines and ETL",
+    "risk experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-risk-ml",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Data Scientist - Growth",
+   "company": "Mercury",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires 6+ years of experience in data science and advanced statistical programming languages, which far exceeds the candidate's junior experience level and technical skill set.",
+   "blockers": "6+ years of experience in data science, product analytics or growth analytics required; advanced statistical programming language proficiency missing",
+   "gaps": [
+    "SQL",
+    "statistical programming language (Python/R)",
+    "experiment design and analysis",
+    "growth analytics"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Head of Finance (m/w/d)",
+   "company": "Reos GmbH",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "The role is a senior Head of Finance position requiring multi-year leadership experience, HGB knowledge, fluent German, and location in Hamburg, all of which the junior candidate lacks.",
+   "blockers": "Requires senior-level experience, German language proficiency, and HGB expertise.",
+   "gaps": [
+    "leadership experience",
+    "HGB accounting",
+    "German language",
+    "tax compliance for Germany"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/reos-gmbh/head-of-finance-hamburg-186723",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -42166,7 +42513,7 @@
    "url": "https://himalayas.app/companies/databricks/jobs/named-enterprise-account-executive-7788519517?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42187,7 +42534,7 @@
    "url": "https://himalayas.app/companies/fivetran/jobs/sales-engineer-enterprise-3000835146?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42206,7 +42553,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/junior-digital-marketing-manager-munich-184892",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42225,7 +42572,7 @@
    "url": "https://jooble.org/jdp/4400197487917535102",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42245,7 +42592,7 @@
    "url": "https://jobicy.com/jobs/165163-finance-manager-e-commerce",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42262,7 +42609,7 @@
    "url": "https://jooble.org/jdp/-8207134242667198945",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42279,7 +42626,7 @@
    "url": "https://jooble.org/jdp/-1383116839429539862",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42296,7 +42643,7 @@
    "url": "https://jooble.org/jdp/-5253510331265952370",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42313,7 +42660,7 @@
    "url": "https://jooble.org/jdp/-623650111422360271",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42330,7 +42677,7 @@
    "url": "https://jooble.org/jdp/-8238312537747399441",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42347,7 +42694,7 @@
    "url": "https://jooble.org/jdp/364604946320035435",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42364,7 +42711,7 @@
    "url": "https://jooble.org/jdp/-6003447586265403403",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42381,7 +42728,7 @@
    "url": "https://jooble.org/jdp/-3206908337040069703",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42398,7 +42745,7 @@
    "url": "https://jooble.org/jdp/-911597984493696505",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42415,7 +42762,7 @@
    "url": "https://jooble.org/jdp/-6997127290325737450",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42432,7 +42779,7 @@
    "url": "https://jooble.org/jdp/6286283074730829106",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42450,7 +42797,7 @@
    "url": "https://jooble.org/jdp/1580619028309858498",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42468,7 +42815,7 @@
    "url": "https://jooble.org/jdp/4668695158792300131",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42485,7 +42832,7 @@
    "url": "https://jooble.org/jdp/1027573936878507442",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42502,7 +42849,7 @@
    "url": "https://jooble.org/jdp/1027573936878507442",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42520,7 +42867,7 @@
    "url": "https://jooble.org/jdp/-6555723838096966096",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42538,6 +42885,182 @@
     "Salesforce"
    ],
    "url": "https://remoteOK.com/remote-jobs/remote-pipeline-account-executive-commercial-northwest-france-lille-everpure-1138362",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "Enterprise Account Executive - Chicago",
+   "company": "Abnormal",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role is a senior software sales position requiring extensive B2B enterprise account executive experience, which completely misaligns with the candidate's finance and junior accounting profile.",
+   "blockers": "3+ years of direct enterprise software sales experience required",
+   "gaps": [
+    "enterprise sales",
+    "prospecting",
+    "cyber-security sales",
+    "quota carrying sales experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-chicago",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Account Executive, Commercial, North France (Lille)",
+   "company": "Everpure",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This job is a quota-carrying enterprise tech sales role based in France requiring fluent French and years of commercial sales experience, which completely misaligns with the candidate's finance and accounting background.",
+   "blockers": "Requires business fluency in French and a proven track record in technology sales.",
+   "gaps": [
+    "tech sales",
+    "pipeline management",
+    "French language proficiency",
+    "enterprise software sales"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-north-france-lille",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Enterprise Account Executive - Healthcare",
+   "company": "Gong.io",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise sales role for the US market requiring heavy outbound prospecting and healthcare industry closing experience, which does not match the candidate's accounting and finance background.",
+   "blockers": "Requires extensive enterprise sales experience in the US market, whereas the candidate is a junior accountant in Nigeria.",
+   "gaps": [
+    "enterprise sales",
+    "outbound prospecting",
+    "healthcare industry expertise",
+    "B2B closing"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/gong-io-enterprise-account-executive-healthcare",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Principal Data Scientist, Ads",
+   "company": "Reddit",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior principal-level data science leadership role requiring advanced machine learning and econometric modeling, which completely mismatches the candidate's junior accounting profile.",
+   "blockers": "Principal-level experience required; extensive advanced data science and machine learning expertise required.",
+   "gaps": [
+    "econometrics",
+    "machine learning",
+    "causal inference",
+    "A/B experimentation",
+    "large-scale statistical modeling"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-ads",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Product Designer",
+   "company": "Dropbox",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior product design role requiring 9+ years of design experience and a portfolio, which does not match the candidate's finance and junior profile.",
+   "blockers": "9+ years of product design experience required; candidate has no design background.",
+   "gaps": [
+    "product design",
+    "UI/UX",
+    "Figma",
+    "user research",
+    "visual communication",
+    "prototyping"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Product Designer",
+   "company": "Dropbox",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This role requires 9+ years of experience in product design, which completely mismatches the candidate's junior profile and lack of design qualifications.",
+   "blockers": "9+ years of experience in product design required",
+   "gaps": [
+    "product design portfolio",
+    "UI/UX design tools",
+    "generative AI prototyping",
+    "user research"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Head of Strategic Accounts, Solutions Architecture",
+   "company": "Stripe",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior executive leadership role requiring extensive experience managing teams of senior solutions architects, which completely mismatches an entry-level candidate.",
+   "blockers": "Senior leadership role requiring extensive industry and technical management experience, far exceeding the candidate's junior 11-month background.",
+   "gaps": [
+    "solutions architecture",
+    "engineering leadership",
+    "executive client management",
+    "technical product strategy"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/stripe-head-of-strategic-accounts-solutions-architecture",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Manager, SEC Reporting",
+   "company": "Coinbase",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires a CPA and 9+ years of SEC reporting experience, both of which the candidate lacks.",
+   "blockers": "Requires CPA or equivalent and 9+ years of relevant experience in SEC reporting.",
+   "gaps": [
+    "SEC reporting",
+    "US GAAP",
+    "SOX controls",
+    "Workiva",
+    "NetSuite",
+    "CPA certification"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Field Engineer, Data Center Design and Engineering",
+   "company": "Anthropic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior-level technical engineering role requiring on-site presence at data centers and experience in industrial project delivery, which completely misaligns with the candidate's finance, accounting, and business background.",
+   "blockers": "Senior role; requires background in complex industrial projects/engineering from the field; requires frequent on-site presence at global data center construction sites.",
+   "gaps": [
+    "Data center design and engineering",
+    "electrical/mechanical systems",
+    "construction management",
+    "field engineering"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-field-engineer-data-center-design-and-engineering",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -49288,7 +49811,7 @@
    "url": "https://himalayas.app/companies/datavant/jobs/outpatient-audit-specialist-prn-1-000-sign-on-bonus?utm_source=api",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49309,7 +49832,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/rd-intern-humanoid-robotics-physical-ai-stuttgart-422029",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49327,7 +49850,7 @@
    "url": "https://jooble.org/jdp/-2599834052236985693",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49341,7 +49864,7 @@
    "url": "https://jooble.org/away/-2818296167722165041",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49358,7 +49881,7 @@
    "url": "https://jooble.org/away/-2068245369062717285",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49375,7 +49898,7 @@
    "url": "https://jooble.org/jdp/5343567926221439569",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49392,7 +49915,7 @@
    "url": "https://jooble.org/jdp/-1975472625400918977",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49409,7 +49932,7 @@
    "url": "https://jooble.org/jdp/2740611691146795811",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49427,7 +49950,7 @@
    "url": "https://jooble.org/jdp/5038999343071963980",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49445,7 +49968,7 @@
    "url": "https://jooble.org/jdp/-8453192773081505699",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49462,7 +49985,7 @@
    "url": "https://jooble.org/jdp/7267684158187815984",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49479,7 +50002,7 @@
    "url": "https://jooble.org/jdp/8741253483638356558",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49496,7 +50019,7 @@
    "url": "https://jooble.org/jdp/-4445563943340459981",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49513,7 +50036,7 @@
    "url": "https://jooble.org/jdp/1412808635311090661",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49531,7 +50054,7 @@
    "url": "https://jooble.org/jdp/-9001100796728197928",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49547,7 +50070,7 @@
    "url": "https://jooble.org/jdp/4246878705302550038",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49566,7 +50089,7 @@
    "url": "https://jooble.org/jdp/-8840175588540771994",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49588,7 +50111,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-voltus-1138364",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -49606,10 +50129,96 @@
    "url": "https://remoteOK.com/remote-jobs/remote-international-audio-video-remote-mandarin-cantonese-interpreter-lsaweb-1138363",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Staff Software Engineer - Product Security",
+   "company": "Maven Clinic",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role is a senior software engineering position requiring advanced software security and coding expertise, which does not align with the candidate's accounting and finance background.",
+   "blockers": "Requires Staff Software Engineer experience and technical security engineering skills which the candidate lacks.",
+   "gaps": [
+    "security platform engineering",
+    "HIPAA/SOC 2 compliance infrastructure",
+    "identity and access management",
+    "GitLab CI/CD",
+    "Terraform",
+    "threat modeling",
+    "application security"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Principal Data Scientist, User Ecosystem",
+   "company": "Reddit",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a very senior Principal Data Scientist role requiring deep expertise in machine learning, recommender systems, and ecosystem modeling, which does not match the candidate's junior accounting and finance profile.",
+   "blockers": "Requires a Principal-level Data Scientist with extensive advanced technical experience, which the candidate lacks.",
+   "gaps": [
+    "machine learning",
+    "recommender systems",
+    "statistical modeling",
+    "causal inference",
+    "Python or R programming",
+    "data science leadership"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-user-ecosystem",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-12-01T18:49+00:00",
+   "report": [
+    "Last run: 2026-12-01T18:49+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 494 postings in total, and 225 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "28 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "3 cover letters were written.",
+    "No application emails were sent this run.",
+    "Overall, 117 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 10 passed filter",
+    "- workingnomads: 36 fetched, 11 passed filter",
+    "- jobicy: 50 fetched, 45 passed filter",
+    "- remoteok: 100 fetched, 45 passed filter",
+    "- greenhouse: 75 fetched, 38 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 47 fetched, 21 passed filter",
+    "- jooble: 0 fetched, 0 passed filter",
+    "- arbeitnow: 50 fetched, 11 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 42 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 75 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 12 linked pages",
+    "- 26 jobs older than 30 days skipped",
+    "- 28 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
+    "  - 75: Product Management Intern at Sezzle. Blockers: none",
+    "  - 70: Product Management Intern at Sezzle. Blockers: none",
+    "  - 15: Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
+    "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
+   ]
+  },
   {
    "last_run": "2026-12-01T18:10+00:00",
    "report": [
@@ -52023,37 +52632,6 @@
     "  - 85: Access Bank Entry Level Training Programme 2026 at Dixcover Hub listing. Blockers: none",
     "  - 75: Inventory Support Officer (Lagos)  at Moniepoint. Blockers: none",
     "- 1 jobs FAILED scoring. First error: no usable answer after 3 tries: 503 from Gemini"
-   ]
-  },
-  {
-   "last_run": "2026-11-22T06:46+00:00",
-   "report": [
-    "Last run: 2026-11-22T06:46+00:00 UTC.",
-    "The search checked 10 job sources and 10 responded. It found 333 postings in total, and 169 matched your skills.",
-    "0 postings were scored against your CV this run.",
-    "1 postings could not be scored because the AI service was busy. They will be tried again next run.",
-    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-    "No application emails were sent this run.",
-    "Overall, 2 postings currently qualify for an email (score 40 or more, no blockers)."
-   ],
-   "summary": [
-    "- remotive: 16 fetched, 2 passed filter",
-    "- himalayas: 20 fetched, 6 passed filter",
-    "- workingnomads: 35 fetched, 10 passed filter",
-    "- jobicy: 50 fetched, 43 passed filter",
-    "- remoteok: 100 fetched, 49 passed filter",
-    "- greenhouse: 67 fetched, 38 passed filter",
-    "- lever: 0 fetched, 0 passed filter",
-    "- ashby: 0 fetched, 0 passed filter",
-    "- smartyacad: 45 fetched, 21 passed filter",
-    "- jooble: 0 fetched, 0 passed filter",
-    "  - Greenhouse Moniepoint: 67 jobs",
-    "  - Greenhouse Flutterwave: FAILED ('jobs')",
-    "  - Greenhouse Andela: FAILED ('jobs')",
-    "  - Dixcover Hub: opened 9 linked pages",
-    "- 21 jobs older than 30 days skipped",
-    "- 80 new jobs sent to scoring",
-    "- 1 jobs FAILED scoring. First error: Gemini quota or rate limit hit (429). Daily free quota may be used up."
    ]
   }
  ]
