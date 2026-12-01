@@ -1,48 +1,48 @@
 {
- "last_run": "2026-12-01T06:55+00:00",
+ "last_run": "2026-12-01T18:10+00:00",
  "summary": [
-  "- remotive: 15 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 7 passed filter",
+  "- remotive: 16 fetched, 2 passed filter",
+  "- himalayas: 20 fetched, 10 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
   "- jobicy: 50 fetched, 45 passed filter",
   "- remoteok: 100 fetched, 45 passed filter",
-  "- greenhouse: 73 fetched, 36 passed filter",
+  "- greenhouse: 75 fetched, 38 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
-  "- smartyacad: 48 fetched, 26 passed filter",
-  "- jooble: 487 fetched, 411 passed filter",
-  "- arbeitnow: 50 fetched, 22 passed filter",
+  "- smartyacad: 47 fetched, 21 passed filter",
+  "- jooble: 491 fetched, 419 passed filter",
+  "- arbeitnow: 50 fetched, 9 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 39 passed filter",
+  "- weworkremotely: 100 fetched, 38 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
-  "  - Greenhouse Moniepoint: 73 jobs",
+  "  - Greenhouse Moniepoint: 75 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- 58 jobs older than 30 days skipped",
+  "- 59 jobs older than 30 days skipped",
   "- 80 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Loan Accounting Financial Analyst at Credit Acceptance. Blockers: none",
-  "  - 85: Loan Accounting Financial Analyst at Credit Acceptance. Blockers: none",
-  "  - 75: Accounting Assistant at Builders Stair Supply, Inc. Blockers: none",
-  "  - 45: Product Data Intern at Sezzle. Blockers: none",
-  "  - 40: Junior Accountant at Headlands Research. Blockers: Minimum of 3 years' experience in Accounting required (candidate has less than 1 year)."
+  "  - 85: Bookkeeper / Accounting Assistant at Stuto Urban LLC. Blockers: none",
+  "  - 75: State Inventory Officer (Rivers) at Moniepoint. Blockers: none",
+  "  - 75: Internship Opportunities at SLB. Blockers: none",
+  "  - 75: Global Finance Officer - Xero & Payroll Specialist (Remote) at Twoconnect. Blockers: none",
+  "  - 50: F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing. Blockers: none"
  ],
  "report": {
   "sources": [
    {
     "name": "remotive",
     "ok": true,
-    "fetched": 15,
+    "fetched": 16,
     "passed": 2
    },
    {
     "name": "himalayas",
     "ok": true,
     "fetched": 20,
-    "passed": 7
+    "passed": 10
    },
    {
     "name": "workingnomads",
@@ -65,8 +65,8 @@
    {
     "name": "greenhouse",
     "ok": true,
-    "fetched": 73,
-    "passed": 36
+    "fetched": 75,
+    "passed": 38
    },
    {
     "name": "lever",
@@ -95,20 +95,20 @@
    {
     "name": "smartyacad",
     "ok": true,
-    "fetched": 48,
-    "passed": 26
+    "fetched": 47,
+    "passed": 21
    },
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 487,
-    "passed": 411
+    "fetched": 491,
+    "passed": 419
    },
    {
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 22
+    "passed": 9
    },
    {
     "name": "themuse",
@@ -120,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 39
+    "passed": 38
    },
    {
     "name": "web_search_jobs",
@@ -138,13 +138,16 @@
   ]
  },
  "drafts": {
-  "written": 5,
+  "written": 8,
   "failed": 0,
   "waiting": 0
  },
  "emails": {
-  "sent": 0,
-  "eligible": 0,
-  "names": []
+  "sent": 2,
+  "eligible": 2,
+  "names": [
+   "Internship Opportunities at SLB",
+   "F.I.T Analyst Program 2026 for Young Graduates at Dixcover Hub listing"
+  ]
  }
 }
