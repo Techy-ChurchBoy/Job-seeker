@@ -830,5 +830,21 @@
   "apply_url": "",
   "status": "no_direct_form",
   "checked": "2026-12-01T18:51+00:00"
+ },
+ "https://www.arbeitnow.com/jobs/companies/future-demand/associate-product-manager-delivery-berlin-243200": {
+  "company": "Future Demand",
+  "title": "Associate Product Manager, Delivery (m/f/d)",
+  "posting": "https://www.arbeitnow.com/jobs/companies/future-demand/associate-product-manager-delivery-berlin-243200",
+  "apply_url": "https://www.arbeitnow.com/jobs/companies/future-demand/associate-product-manager-delivery-berlin-243200",
+  "status": "generic_form",
+  "checked": "2026-12-02T02:01+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations": {
+  "company": "Warner Music Group",
+  "title": "Product Manager, Financial Operations",
+  "posting": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations",
+  "apply_url": "",
+  "status": "no_direct_form",
+  "checked": "2026-12-02T02:01+00:00"
  }
 }

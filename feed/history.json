@@ -1,43 +1,5 @@
 [
  {
-  "last_run": "2026-11-22T14:41+00:00",
-  "report": [
-   "Last run: 2026-11-22T14:41+00:00 UTC.",
-   "The search checked 10 job sources and 10 responded. It found 330 postings in total, and 171 matched your skills.",
-   "79 postings were scored against your CV this run.",
-   "1 postings could not be scored because the AI service was busy. They will be tried again next run.",
-   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-   "11 cover letters were written.",
-   "No application emails were sent this run.",
-   "Overall, 12 postings currently qualify for an email (score 40 or more, no blockers)."
-  ],
-  "summary": [
-   "- remotive: 16 fetched, 2 passed filter",
-   "- himalayas: 20 fetched, 7 passed filter",
-   "- workingnomads: 35 fetched, 10 passed filter",
-   "- jobicy: 47 fetched, 41 passed filter",
-   "- remoteok: 100 fetched, 52 passed filter",
-   "- greenhouse: 67 fetched, 38 passed filter",
-   "- lever: 0 fetched, 0 passed filter",
-   "- ashby: 0 fetched, 0 passed filter",
-   "- smartyacad: 45 fetched, 21 passed filter",
-   "- jooble: 0 fetched, 0 passed filter",
-   "  - Greenhouse Moniepoint: 67 jobs",
-   "  - Greenhouse Flutterwave: FAILED ('jobs')",
-   "  - Greenhouse Andela: FAILED ('jobs')",
-   "  - Dixcover Hub: opened 9 linked pages",
-   "- 22 jobs older than 30 days skipped",
-   "- 80 new jobs sent to scoring",
-   "- Top scores (threshold is 55):",
-   "  - 90: Kleenol Nigeria Limited Graduate Trainee Programme 2026 at Dixcover Hub listing. Blockers: none",
-   "  - 85: Kleenol Nigeria Limited Graduate Trainee Programme 2026 | Apply Now at Dixcover Hub listing. Blockers: none",
-   "  - 85: Central Poultry Graduate Trainee Program 2026 at Dixcover Hub listing. Blockers: none",
-   "  - 85: Access Bank Entry Level Training Programme 2026 at Dixcover Hub listing. Blockers: none",
-   "  - 75: Inventory Support Officer (Lagos)  at Moniepoint. Blockers: none",
-   "- 1 jobs FAILED scoring. First error: no usable answer after 3 tries: 503 from Gemini"
-  ]
- },
- {
   "last_run": "2026-11-22T18:06+00:00",
   "report": [
    "Last run: 2026-11-22T18:06+00:00 UTC.",
@@ -2455,6 +2417,49 @@
    "  - 70: Product Management Intern at Sezzle. Blockers: none",
    "  - 15: Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
    "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
+  ]
+ },
+ {
+  "last_run": "2026-12-02T01:58+00:00",
+  "report": [
+   "Last run: 2026-12-02T01:58+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 983 postings in total, and 648 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "8 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 119 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 7 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 45 passed filter",
+   "- remoteok: 100 fetched, 42 passed filter",
+   "- greenhouse: 75 fetched, 38 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 47 fetched, 21 passed filter",
+   "- jooble: 489 fetched, 422 passed filter",
+   "- arbeitnow: 50 fetched, 15 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 45 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 75 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 12 linked pages",
+   "- 65 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 75: Tour Accounting Assistant at Global Merchandising Services. Blockers: Location: West Hollywood, CA (candidate is in Nigeria and remote status is not confirmed for this international posting)",
+   "  - 75: Accounting Assistant at Jillamy. Blockers: requires presence in Chalfont, PA (USA) while the candidate is in Nigeria",
+   "  - 55: Financial Analyst Accountant at Mason. Blockers: Location requirement is Sylmar, CA, whereas candidate is in Nigeria and the listing does not explicitly offer remote work.",
+   "  - 45: Project Coordinator at Anovia. Blockers: Minimum 4 years of experience required (candidate has less than 1 year of professional experience).",
+   "  - 45: Product Manager, Financial Operations at Warner Music Group. Blockers: none"
   ]
  }
 ]

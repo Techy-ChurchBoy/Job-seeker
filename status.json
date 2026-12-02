@@ -1,34 +1,34 @@
 {
- "last_run": "2026-12-01T18:49+00:00",
+ "last_run": "2026-12-02T01:58+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 10 passed filter",
+  "- himalayas: 20 fetched, 7 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
   "- jobicy: 50 fetched, 45 passed filter",
-  "- remoteok: 100 fetched, 45 passed filter",
+  "- remoteok: 100 fetched, 42 passed filter",
   "- greenhouse: 75 fetched, 38 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 47 fetched, 21 passed filter",
-  "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 11 passed filter",
+  "- jooble: 489 fetched, 422 passed filter",
+  "- arbeitnow: 50 fetched, 15 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 42 passed filter",
+  "- weworkremotely: 100 fetched, 45 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 75 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- 26 jobs older than 30 days skipped",
-  "- 28 new jobs sent to scoring",
+  "- 65 jobs older than 30 days skipped",
+  "- 80 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
-  "  - 75: Product Management Intern at Sezzle. Blockers: none",
-  "  - 70: Product Management Intern at Sezzle. Blockers: none",
-  "  - 15: Junior Influencer Manager (m/w/d) \u2013 AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
-  "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
+  "  - 75: Tour Accounting Assistant at Global Merchandising Services. Blockers: Location: West Hollywood, CA (candidate is in Nigeria and remote status is not confirmed for this international posting)",
+  "  - 75: Accounting Assistant at Jillamy. Blockers: requires presence in Chalfont, PA (USA) while the candidate is in Nigeria",
+  "  - 55: Financial Analyst Accountant at Mason. Blockers: Location requirement is Sylmar, CA, whereas candidate is in Nigeria and the listing does not explicitly offer remote work.",
+  "  - 45: Project Coordinator at Anovia. Blockers: Minimum 4 years of experience required (candidate has less than 1 year of professional experience).",
+  "  - 45: Product Manager, Financial Operations at Warner Music Group. Blockers: none"
  ],
  "report": {
   "sources": [
@@ -42,7 +42,7 @@
     "name": "himalayas",
     "ok": true,
     "fetched": 20,
-    "passed": 10
+    "passed": 7
    },
    {
     "name": "workingnomads",
@@ -60,7 +60,7 @@
     "name": "remoteok",
     "ok": true,
     "fetched": 100,
-    "passed": 45
+    "passed": 42
    },
    {
     "name": "greenhouse",
@@ -101,14 +101,14 @@
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 0,
-    "passed": 0
+    "fetched": 489,
+    "passed": 422
    },
    {
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 11
+    "passed": 15
    },
    {
     "name": "themuse",
@@ -120,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 42
+    "passed": 45
    },
    {
     "name": "web_search_jobs",
@@ -129,8 +129,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 28,
-  "scored": 28,
+  "new_to_score": 80,
+  "scored": 80,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
@@ -138,7 +138,7 @@
   ]
  },
  "drafts": {
-  "written": 3,
+  "written": 8,
   "failed": 0,
   "waiting": 0
  },

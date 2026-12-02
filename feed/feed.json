@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-01 18:51 UTC",
+ "generated": "2026-12-02 02:01 UTC",
  "report": [
-  "Last run: 2026-12-01T18:49+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 494 postings in total, and 225 matched your skills.",
+  "Last run: 2026-12-02T01:58+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 983 postings in total, and 648 matched your skills.",
   "These sources could not be reached: themuse.",
-  "28 postings were scored against your CV this run.",
+  "80 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-  "3 cover letters were written.",
+  "8 cover letters were written.",
   "No application emails were sent this run.",
-  "Overall, 117 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  "Overall, 119 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
  ],
  "batches": [],
  "tracker": [],
@@ -16,27 +16,27 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 272,
-    "week": 2222,
+    "today": 80,
+    "week": 2285,
     "limited": 5,
-    "overloaded": 115,
-    "tokens_in": 2482088,
-    "tokens_out": 179605
+    "overloaded": 106,
+    "tokens_in": 2559513,
+    "tokens_out": 185161
    },
    {
     "process": "letters",
-    "today": 18,
-    "week": 199,
+    "today": 9,
+    "week": 200,
     "limited": 1,
-    "overloaded": 42,
-    "tokens_in": 282777,
-    "tokens_out": 132803
+    "overloaded": 36,
+    "tokens_in": 294747,
+    "tokens_out": 139113
    },
    {
     "process": "web_search",
-    "today": 16,
-    "week": 164,
-    "limited": 164,
+    "today": 4,
+    "week": 168,
+    "limited": 168,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -100,7 +100,8 @@
   "Score differs for Senior Accountant / Financial Analyst: 15 in matches, 10 in records",
   "Score differs for Enterprise Account Executive: 15 in matches, 10 in records",
   "Score differs for Nalafem Is Hiring a Part-Time Finance Officer (Remote): Apply for a 6-Month Contract Opportunity Bas: 45 in matches, 20 in records",
-  "Score differs for Actuarial Analyst Intern: 15 in matches, 5 in records"
+  "Score differs for Actuarial Analyst Intern: 15 in matches, 5 in records",
+  "Score differs for Accounting Assistant: 75 in matches, 0 in records"
  ],
  "drafts": [
   {
@@ -604,6 +605,16 @@
    "requirements": []
   },
   {
+   "title": "Tour Accounting Assistant",
+   "company": "Global Merchandising Services",
+   "score": 75,
+   "url": "https://jooble.org/jdp/5873688303840477215",
+   "letter": "Dear Hiring Manager,\n\nSupporting touring and accounting operations at your organisation aligns well with my background in financial reporting and general ledger maintenance. The opportunity to manage tour sales records directly within Microsoft Dynamics 365 Business Central suits my practical software experience. I am eager to contribute to your team by keeping financial data accurate and well organised.\n\nDuring my recent service year at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I regularly prepared journal postings, supported month-end close activities, and investigated inter-departmental account variances to ensure reliable financial documentation. Furthermore, I bring hands-on proficiency in Microsoft Dynamics 365 Business Central, QuickBooks, Zoho Books and Sage, which enables me to navigate accounting workflows and record transactions with minimal supervision.\n\nI look forward to discussing how my attention to detail and practical accounting background can support your touring operations. My complete curriculum vitae is attached for your review.\n\nYours sincerely,\n\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Strong fit because the candidate has direct experience with Microsoft Dynamics 365 Business Central and general ledger maintenance.\nGap: No specific mention of touring industry operations in the candidate history.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Data Entry Officer (Delta)",
    "company": "Moniepoint",
    "score": 75,
@@ -734,6 +745,16 @@
    "requirements": []
   },
   {
+   "title": "Accounting Assistant",
+   "company": "Jillamy",
+   "score": 75,
+   "url": "https://jooble.org/jdp/-8420042823063992149",
+   "letter": "Dear Hiring Manager,\n\nYour need for an Accounting Assistant to compile accurate billing and handle account reconciliation aligns closely with my recent training and practice in finance. Ensuring timely records and supporting month-end tasks are areas where I can contribute immediately to your team at Jillamy.\n\nDuring my recent role at the Nigerian College of Aviation Technology, I maintained and reconciled payment records across multiple revenue streams. I regularly investigated account variances, traced discrepancies to supporting documents, and prepared journal postings for month-end close activities. I am also comfortable using QuickBooks, Sage, and Microsoft Dynamics 365 Business Central to manage ledgers and review transaction details accurately.\n\nWhile the job description mentions temporary support of up to six months, my background in accounting from Obafemi Awolowo University has prepared me to adapt quickly to new financial environments. I bring strong skills in double-entry bookkeeping and advanced Excel to support your billing and collection workflows.\n\nI welcome the chance to discuss how my reconciliation and transaction processing experience fits your team. My detailed curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Strong fit because the candidate has direct experience with account reconciliation, transaction processing, and month-end support matching the Jillamy role.\nGap: Experience with direct customer collections and past-due account follow-up is limited based on the provided CV, though general debtor and revenue record management was performed.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Admin Support Officer",
    "company": "TeamAce Limited",
    "score": 75,
@@ -860,6 +881,16 @@
    "url": "https://jooble.org/jdp/8459619365968649655",
    "letter": "Dear Hiring Manager,\n\nThe Accounting Assistant role at Pearl Law Group offers an exceptional environment supported by continuous professional development investments. Bringing a solid grounding in financial reporting and general ledger maintenance, I am keen to contribute reliable accounting support to your team.\n\nDuring my recent service at the Nigerian College of Aviation Technology, I maintained and reconciled financial records across multiple revenue streams. I regularly prepared journal postings, supported month-end close activities, and investigated account variances to resolve discrepancies. In addition, my proficiency in QuickBooks, Microsoft Dynamics 365 Business Central, and advanced Excel enables me to manage day-to-day accounts payable and ledger accounting tasks with precision and care.\n\nI welcome the opportunity to discuss how my hands-on background in bookkeeping and account reconciliations can add value to your finance operations. Please find my CV attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Strong fit because your core accounting experience in reconciliations, journal entries, and ledger maintenance aligns directly with the duties of an Accounting Assistant.\nGap: The job description mentions credit processing experience, which is not explicitly detailed in your CV.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Financial Analyst Accountant",
+   "company": "Mason",
+   "score": 55,
+   "url": "https://jooble.org/jdp/-5226450465678727721",
+   "letter": "Dear Hiring Manager,\n\nContributing to the highly engineered products and systems at Mason requires financial accuracy and high standards, which drew me to the Financial Analyst Accountant position at your organisation. Your focus on precision and structured engineering matches my background in maintaining reliable financial records and supporting rigorous accounting operations. Bringing clarity to financial data is a challenge I enjoy.\n\nDuring my recent time at the Nigerian College of Aviation Technology, I managed receipt and payment reconciliations and supported month-end close activities to help meet reporting deadlines. I investigated inter-departmental variances, tracked down discrepancies and prepared supporting documentation for internal and external reviews. My work involved using QuickBooks, Sage, Zoho Books and Microsoft Dynamics 365 Business Central alongside advanced Excel to keep financial records organised and transparent.\n\nWhile my professional experience is focused on general accounting and reporting rather than corporate financial analysis, my B.Sc. in Accounting from Obafemi Awolowo University provided solid grounding in corporate finance and management accounting. My final-year dissertation on blockchain technology required careful data gathering and analytical thinking, which translates well to analysing financial information. I am quick to learn new systems and eager to apply my skills to your financial team.\n\nI would welcome the chance to discuss how my background supports your financial operations. My CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, because the candidate has strong accounting foundations and reconciliation experience but limited explicit financial analysis experience in an engineering environment.\nGap: The candidate lacks direct corporate financial analysis experience, though they have strong foundational coursework in corporate finance and management accounting.",
    "handled": false,
    "requirements": []
   },
@@ -1424,6 +1455,16 @@
    "requirements": []
   },
   {
+   "title": "Project Coordinator",
+   "company": "Anovia",
+   "score": 45,
+   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+   "letter": "Dear Hiring Manager,\n\nRemote coordination roles that demand meticulous tracking, schedule adherence, and structured documentation closely align with my administrative and financial background. Contributing to Anovia as a Project Coordinator offers an exciting opportunity to apply my organisational skills in a global technology environment.\n\nDuring my recent tenure at the Nigerian College of Aviation Technology, I managed complex multi-stream transaction records and tracked project milestones to meet strict reporting deadlines. I regularly investigated variances, reconciled accounts, and maintained clear documentation to ensure transparency and accountability. My experience using advanced Microsoft Excel alongside enterprise software has honed my ability to handle large datasets and maintain accurate trackers.\n\nAlthough the role specifies four years of experience, my solid foundation in process documentation, workflow design, and cross-functional communication allows me to adapt quickly and manage project deliverables effectively. I have independently developed digital products, applying structured problem-solving to map out technical workflows and organise project requirements.\n\nI would welcome the opportunity to discuss how my administrative rigour can support your project management office.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, as the candidate brings strong administrative, tracking, and process documentation skills but has less than the requested four years of experience.\nGap: Does not meet the requirement for 4 years of experience in a similar project coordination role.\nGap: Lacks specific experience using tools like Smartsheet, MS Project, or JIRA as listed in the job description.\nGap: Lacks formal project management certifications such as PMP or CAPM.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Fraud Operations Analyst (Turkey)",
    "company": "Sezzle",
    "score": 45,
@@ -1450,6 +1491,16 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4827872101",
    "letter": "Dear Hiring Manager,\n\nSupporting retail customers to successfully adopt Moniebook POS into daily store operations through a structured onboarding experience is an exciting opportunity at Moniepoint. This role appeals to me because it bridges finance operations and customer support, matching my background in accounting and record-keeping. Joining your team in Lagos means I can help businesses use financial tools with confidence.\n\nDuring my recent service year in the Bursary Department at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I also investigated inter-departmental account variances and responded directly to staff and student payment enquiries by checking records and coordinating follow-up. Furthermore, my proficiency in accounting software like QuickBooks, Microsoft Dynamics 365 Business Central, Zoho Books and Sage demonstrates my strong grasp of financial systems and workflows.\n\nAlthough my direct experience has been within a bursary environment rather than commercial retail software implementation, my background in transaction processing, audit documentation and user enquiries has prepared me well. I am comfortable guiding individuals through financial records and resolving discrepancies with patience and clarity.\n\nI welcome the opportunity to discuss how my record-keeping skills and customer support experience can contribute to your team. My full CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit: Moderate, because your background is in institutional accounting and bursary operations rather than direct commercial POS implementation or sales.\nGap: Direct field experience in retail merchant onboarding, POS deployment or merchant acquisition.\nGap: Experience working within a commercial fintech or merchant-focused operational team.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Cost Accountant Analyst",
+   "company": "SL Tennessee",
+   "score": 45,
+   "url": "https://jooble.org/jdp/-5504226146012435422",
+   "letter": "Dear Hiring Manager,\n\nDeveloping accurate cost models and conducting detailed cost analysis to determine optimal manufacturing costs requires precise data handling and careful ledger management. The Cost Accountant Analyst role at SL Tennessee offers an opportunity to apply rigorous financial review methods to production components and assemblies. My background in accounting and financial reporting provides a solid foundation for evaluating transaction data and supporting structured financial controls.\n\nDuring my recent eleven-month tenure at the Nigerian College of Aviation Technology, I maintained and reconciled payment records across multiple revenue streams and investigated inter-departmental account variances. I also prepared journal postings, supported month-end close activities, and compiled supporting schedules for audit documentation. These responsibilities sharpened my ability to analyse ledgers and ensure reporting accuracy, using tools such as Microsoft Dynamics 365 Business Central, QuickBooks, and advanced Excel.\n\nWhile my practical experience focuses primarily on general ledger maintenance, month-end support, and revenue accounting rather than direct factory cost modelling, my degree in accounting from Obafemi Awolowo University covered corporate finance and management accounting principles. My background in double-entry bookkeeping, variance investigation, and process documentation positions me to adapt quickly to your cost analysis methodologies and support your finance team effectively.\n\nI welcome the opportunity to discuss how my record management and analytical skills can benefit your organisation, and my detailed CV is attached.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit: the candidate has strong general ledger, reconciliation, and analytical skills, though direct industrial cost accounting experience is absent.\nGap: The candidate's experience is in general ledger accounting and revenue processing rather than direct manufacturing cost modelling and analysis.\nBlocker: The job posting does not explicitly require professional certification such as ACA or ACCA, so no blocker is noted.",
    "handled": false,
    "requirements": []
   },
@@ -1684,6 +1735,16 @@
    "requirements": []
   },
   {
+   "title": "Product Manager, Financial Operations",
+   "company": "Warner Music Group",
+   "score": 45,
+   "url": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations",
+   "letter": "Dear Hiring Manager,\n\nModernising critical financial systems through cutting-edge data and technology sits at the heart of the Product Manager, Financial Operations role at Warner Music Group. Bringing a foundation in accounting workflows and software implementation, I am eager to help your team turn finance processes into automated solutions.\n\nDuring my time at the Nigerian College of Aviation Technology, I handled general ledger records, bank reconciliations, and month-end closing procedures while navigating platforms such as Microsoft Dynamics 365 Business Central, QuickBooks, and Sage. My B.Sc. in Accounting from Obafemi Awolowo University equipped me with a strong grasp of financial controls and reporting structures. Furthermore, my independent digital product projects have allowed me to build workflow designs, technical documentation, and structured process reviews.\n\nWhile my professional background is rooted in accounting rather than software product management, my hands-on work with financial systems and independent product planning has prepared me to bridge the gap between finance teams and technical requirements.\n\nI welcome the chance to discuss how my financial operations background can support your goals, and my CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate, because the candidate has strong foundational knowledge of financial systems and digital product workflows, but lacks direct senior experience as a dedicated product manager in a tech or music industry environment.\nGap: No direct prior job title of Product Manager.\nGap: Limited years of full-time professional experience.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Transaction Coordinator (Remote/WFH)",
    "company": "PLACE",
    "score": 45,
@@ -1730,6 +1791,16 @@
    "url": "https://jooble.org/jdp/5932991817400566391",
    "letter": "Dear Hiring Manager,\n\nFinding an Accounting Assistant role at Express Commercial Cleaning Inc that values a detail-oriented and positive approach to teamwork feels like a natural step. Your focus on raising the bar through numbers and collaboration matches my background in maintaining accurate financial records. I am eager to bring my hands-on financial training and software proficiency to your team.\n\nDuring my recent accounting experience at the Nigerian College of Aviation Technology, I handled bank reconciliations, tracked revenue transactions, and supported month-end close activities to meet strict reporting deadlines. My work involved investigating inter-departmental variances, organizing audit documentation, and ensuring our double-entry bookkeeping remained precise. I am also comfortable navigating various accounting systems, including QuickBooks, Sage, and Microsoft Dynamics 365 Business Central, which helps me adapt quickly to new financial workflows.\n\nI have structured my academic training in accounting and my practical bursary experience around accuracy and clear documentation. I am ready to apply these habits to support your daily accounting operations and help your team maintain reliable financial records.\n\nI would welcome the opportunity to discuss how my background aligns with your needs. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit: Strong, because the candidate has direct accounting assistant experience, software proficiency, and reconciliation skills that match the job requirements.\nGap: None.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Associate Product Manager, Delivery (m/f/d)",
+   "company": "Future Demand",
+   "score": 45,
+   "url": "https://www.arbeitnow.com/jobs/companies/future-demand/associate-product-manager-delivery-berlin-243200",
+   "letter": "Dear Hiring Manager,\n\nTurning complex discussions and ideas into clear written requirements is the core focus of the Associate Product Manager, Delivery role at Future Demand. This position suits my background in structured documentation, process coordination, and cross-functional communication within financial systems.\n\nDuring my time at the Nigerian College of Aviation Technology, I bridged the gap between different departments by investigating variances, tracing discrepancies to source documents, and tracking issues through to resolution. I also managed administrative correspondence and leadership handover documentation as General Secretary for NCCF Zaria Zone, ensuring clear records and schedules for all stakeholders. Furthermore, my independent digital product projects involve workflow design, technical documentation, and organizing requirements to improve operational processes.\n\nWhile my formal experience is rooted in accounting operations rather than software product management, the underlying skills of organizing requirements, managing dependencies, and documenting decisions directly transfer to sprint planning and backlog maintenance. I am eager to bring this structured approach to your engineering and design teams.\n\nI welcome the opportunity to discuss how my organizational skills can support your product delivery goals, and my CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate fit, because the candidate possesses strong structured documentation, process coordination, and problem-solving skills, but lacks direct software product management experience.\nGap: 1-3 years of relevant experience specifically in product management, project coordination, software delivery, design, or QA (candidate has 11 months of accounting experience and independent project work).",
    "handled": false,
    "requirements": []
   },
@@ -1810,6 +1881,16 @@
    "url": "https://jobs.smartyacad.com/executive-assistant-at-vogue-citi/",
    "letter": "Dear Hiring Manager,\n\nSupporting a founder across daily operations, customer coordination, and digital platforms at Vogue Citi requires structured organisation and careful attention to detail. Having managed financial records, schedules, and stakeholder communication in my previous roles, I am well-prepared to keep your business ventures running smoothly.\n\nDuring my time at the Nigerian College of Aviation Technology, I handled revenue documentation, tracked receipt records, and coordinated follow-up responses for staff and student enquiries. As General Secretary for my NCCF zone, I managed administrative correspondence, executive documentation, and schedule tracking to ensure clear communication with external partners. These responsibilities taught me how to maintain accurate records, handle multiple tasks independently, and respond to queries with precision.\n\nWhile my primary background is in accounting rather than direct e-commerce management, my experience with digital software platforms, structured process documentation, and data organisation makes me comfortable adopting new tools quickly. I am eager to apply my execution skills and resourcefulness to support your administrative, operational, and creative needs.\n\nI welcome the opportunity to discuss how my organisational skills can contribute to Vogue Citi. My detailed curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit: Moderate fit, as the candidate brings strong administrative organisation, communication, and digital tool proficiency, though direct e-commerce and Shopify management experience is limited.\nGap: Direct experience managing Shopify e-commerce stores, influencer campaigns, and social media content calendars is limited.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Accounting Assistant",
+   "company": "ACO, Inc.",
+   "score": 40,
+   "url": "https://jooble.org/jdp/-7248438044346366025",
+   "letter": "Dear Hiring Manager,\n\nAccurate financial records and dependable administrative support are essential for keeping an accounting department running smoothly. The Accounting Assistant role at ACO, Inc. caught my attention because it focuses directly on maintaining complete and precise financial documentation.\n\nDuring my recent service year at the Nigerian College of Aviation Technology, I handled general ledger tasks, reconciled accounts, and supported month-end close processes. I processed revenue transactions carefully and prepared supporting schedules for audit reviews. My degree in accounting from Obafemi Awolowo University provided a solid foundation in double-entry bookkeeping and financial reporting, which I apply daily using tools like QuickBooks, Microsoft Dynamics 365 Business Central, Sage, and Excel.\n\nI look forward to discussing how my practical bookkeeping background and attention to detail can support your finance team. My complete curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Strong fit because your recent Bursary Department experience directly aligns with the data entry, record maintenance, and financial support duties outlined in the position description.\nGap: None identified from the listed requirements.",
    "handled": false,
    "requirements": []
   },
@@ -2007,48 +2088,48 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-12-01T18:49+00:00",
+ "last_run": "2026-12-02T01:58+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 10 passed filter",
+  "- himalayas: 20 fetched, 7 passed filter",
   "- workingnomads: 36 fetched, 11 passed filter",
   "- jobicy: 50 fetched, 45 passed filter",
-  "- remoteok: 100 fetched, 45 passed filter",
+  "- remoteok: 100 fetched, 42 passed filter",
   "- greenhouse: 75 fetched, 38 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 47 fetched, 21 passed filter",
-  "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 11 passed filter",
+  "- jooble: 489 fetched, 422 passed filter",
+  "- arbeitnow: 50 fetched, 15 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 42 passed filter",
+  "- weworkremotely: 100 fetched, 45 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 75 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- 26 jobs older than 30 days skipped",
-  "- 28 new jobs sent to scoring",
+  "- 65 jobs older than 30 days skipped",
+  "- 80 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Staff Accountant (30 hours/week) at Galileo. Blockers: none",
-  "  - 75: Product Management Intern at Sezzle. Blockers: none",
-  "  - 70: Product Management Intern at Sezzle. Blockers: none",
-  "  - 15: Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote at SKINBRO GmbH. Blockers: German language proficiency likely required for German market influencer outreach; completely outside finance/accounting/operations domain.",
-  "  - 15: Account Executive at BeyondTrust. Blockers: 2-4+ years customer-facing sales experience with security, PAM, Identity Management, or IT related software required"
+  "  - 75: Tour Accounting Assistant at Global Merchandising Services. Blockers: Location: West Hollywood, CA (candidate is in Nigeria and remote status is not confirmed for this international posting)",
+  "  - 75: Accounting Assistant at Jillamy. Blockers: requires presence in Chalfont, PA (USA) while the candidate is in Nigeria",
+  "  - 55: Financial Analyst Accountant at Mason. Blockers: Location requirement is Sylmar, CA, whereas candidate is in Nigeria and the listing does not explicitly offer remote work.",
+  "  - 45: Project Coordinator at Anovia. Blockers: Minimum 4 years of experience required (candidate has less than 1 year of professional experience).",
+  "  - 45: Product Manager, Financial Operations at Warner Music Group. Blockers: none"
  ],
  "stats": {
-  "jobs_scored": 2606,
-  "strong": 195,
-  "drafts": 189,
-  "sent_today": 2,
+  "jobs_scored": 2686,
+  "strong": 203,
+  "drafts": 197,
+  "sent_today": 0,
   "sent_total": 14
  },
  "skills": [
   {
    "skill": "Us Tax Law Knowledge",
-   "count": 134,
+   "count": 145,
    "examples": [
     "Business Tax Expert - Remote at Intuit",
     "Remote Tax Accountant at Nexus Leads Services",
@@ -2075,7 +2156,7 @@
   },
   {
    "skill": "Tax Preparation",
-   "count": 98,
+   "count": 106,
    "examples": [
     "Remote Tax Advisor (m/w/d) at Intuit",
     "Tax Expert - Remote at Intuit",
@@ -2093,11 +2174,20 @@
   },
   {
    "skill": "Enterprise Sales",
-   "count": 73,
+   "count": 74,
    "examples": [
     "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
     "Strategic Account Executive 7 at Wrike",
     "Enterprise Account Executive at Abnormal"
+   ]
+  },
+  {
+   "skill": "Tax Preparation Experience",
+   "count": 61,
+   "examples": [
+    "Tax Expert at Intuit",
+    "Tax Expert (m/w/d) - Ortsamt at Intuit",
+    "Tax Expert at Intuit"
    ]
   },
   {
@@ -2120,20 +2210,11 @@
   },
   {
    "skill": "German Language Proficiency",
-   "count": 56,
+   "count": 57,
    "examples": [
     "Interne Projekt- und Prozessanalyse (m/w/d) at S-Akquise GmbH",
     "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH",
     "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH"
-   ]
-  },
-  {
-   "skill": "Tax Preparation Experience",
-   "count": 54,
-   "examples": [
-    "Tax Expert at Intuit",
-    "Tax Expert (m/w/d) - Ortsamt at Intuit",
-    "Tax Expert at Intuit"
    ]
   },
   {
@@ -2147,11 +2228,20 @@
   },
   {
    "skill": "Us Gaap",
-   "count": 50,
+   "count": 51,
    "examples": [
     "Finance Research Expert at micro1",
     "Staff Accountant at Tenzing Partners LLC",
     "Staff Accountant at H1"
+   ]
+  },
+  {
+   "skill": "Us Tax Law",
+   "count": 50,
+   "examples": [
+    "Remote Business Tax Expert at Intuit",
+    "Tax Accountant at CFS",
+    "Remote Tax Advisor (m/w/d) at Intuit"
    ]
   },
   {
@@ -2164,21 +2254,12 @@
    ]
   },
   {
-   "skill": "Us Tax Law",
-   "count": 48,
-   "examples": [
-    "Remote Business Tax Expert at Intuit",
-    "Tax Accountant at CFS",
-    "Remote Tax Advisor (m/w/d) at Intuit"
-   ]
-  },
-  {
-   "skill": "Cpa Certification",
+   "skill": "Software Engineering",
    "count": 47,
    "examples": [
-    "Tax Expert at Intuit",
-    "Tax Expert at Intuit",
-    "Tax Expert (m/w/d) - Vor Ort at Intuit"
+    "General Application for Product, Engineering and Technology at Talkspace",
+    "Technical Product Manager at Sanovio",
+    "Junior Software Engineer with Accounting Experience (LATAM) at Sezzle"
    ]
   }
  ],
@@ -2750,7 +2831,7 @@
    "url": "https://weworkremotely.com/remote-jobs/galileo-staff-accountant-30-hours-week",
    "drafted": true,
    "pdf": "galileo-staff-accountant-30-hours-week-e7c97aea",
-   "recent": true
+   "recent": false
   },
   {
    "score": 75,
@@ -3517,6 +3598,38 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern",
    "drafted": true,
    "pdf": "sezzle-product-management-intern-39039932",
+   "recent": false
+  },
+  {
+   "score": 75,
+   "title": "Accounting Assistant",
+   "company": "Jillamy",
+   "location": "Chalfont, PA",
+   "source": "Jooble",
+   "reason": "The candidate has direct experience with billing, account reconciliation, and month-end transactions, making this a strong match despite the location.",
+   "blockers": "requires presence in Chalfont, PA (USA) while the candidate is in Nigeria",
+   "gaps": [
+    "customer collections experience"
+   ],
+   "url": "https://jooble.org/jdp/-8420042823063992149",
+   "drafted": true,
+   "pdf": "jillamy-accounting-assistant-9c5c1b6c",
+   "recent": true
+  },
+  {
+   "score": 75,
+   "title": "Tour Accounting Assistant",
+   "company": "Global Merchandising Services",
+   "location": "West Hollywood, CA",
+   "source": "Jooble",
+   "reason": "The role requires Business Central and general accounting support, which directly aligns with the candidate's skills and experience, though the US location presents a geographical constraint.",
+   "blockers": "Location: West Hollywood, CA (candidate is in Nigeria and remote status is not confirmed for this international posting)",
+   "gaps": [
+    "touring operations accounting"
+   ],
+   "url": "https://jooble.org/jdp/5873688303840477215",
+   "drafted": true,
+   "pdf": "global-merchandising-services-tour-accou-fe8c100f",
    "recent": true
   },
   {
@@ -3533,7 +3646,7 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern-1",
    "drafted": true,
    "pdf": "sezzle-product-management-intern-e7d17656",
-   "recent": true
+   "recent": false
   },
   {
    "score": 65,
@@ -3939,6 +4052,23 @@
    "drafted": true,
    "pdf": "aston-carter-accounting-assistant-9f134be8",
    "recent": false
+  },
+  {
+   "score": 55,
+   "title": "Financial Analyst Accountant",
+   "company": "Mason",
+   "location": "Sylmar, CA",
+   "source": "Jooble",
+   "reason": "The job is a relevant entry-to-mid level accounting and finance role, but the location in Sylmar, CA without specified remote option conflicts with the candidate's location in Nigeria.",
+   "blockers": "Location requirement is Sylmar, CA, whereas candidate is in Nigeria and the listing does not explicitly offer remote work.",
+   "gaps": [
+    "manufacturing industry experience",
+    "financial modeling"
+   ],
+   "url": "https://jooble.org/jdp/-5226450465678727721",
+   "drafted": true,
+   "pdf": "mason-financial-analyst-accountant-7a4c0f68",
+   "recent": true
   },
   {
    "score": 50,
@@ -5360,6 +5490,76 @@
    "recent": false
   },
   {
+   "score": 45,
+   "title": "Associate Product Manager, Delivery (m/f/d)",
+   "company": "Future Demand",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The candidate has transferable skills in workflow design, technical documentation, and process reviews from independent projects, but lacks direct product management experience in an engineering team.",
+   "blockers": "",
+   "gaps": [
+    "product management experience",
+    "Agile tools like Jira, Linear, Notion, or Confluence",
+    "writing user stories"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/future-demand/associate-product-manager-delivery-berlin-243200",
+   "drafted": true,
+   "pdf": "future-demand-associate-product-manager--05479026",
+   "recent": true
+  },
+  {
+   "score": 45,
+   "title": "Product Manager, Financial Operations",
+   "company": "Warner Music Group",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate has a background in accounting, process workflows, and digital product projects, but a Product Manager role for financial operations typically requires dedicated product management experience which the candidate lacks.",
+   "blockers": "",
+   "gaps": [
+    "product management experience",
+    "financial operations software systems",
+    "roadmap planning"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations",
+   "drafted": true,
+   "pdf": "warner-music-group-product-manager-finan-5d67ba89",
+   "recent": true
+  },
+  {
+   "score": 45,
+   "title": "Project Coordinator",
+   "company": "Anovia",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate has strong transferable administrative, workflow design, and documentation skills that fit project coordination, but falls short of the experience requirement.",
+   "blockers": "Minimum 4 years of experience required (candidate has less than 1 year of professional experience).",
+   "gaps": [
+    "project management tools (Smartsheet, MS Project, JIRA)",
+    "PMP or CAPM certification"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+   "drafted": true,
+   "pdf": "anovia-project-coordinator-ac3e08f4",
+   "recent": true
+  },
+  {
+   "score": 45,
+   "title": "Cost Accountant Analyst",
+   "company": "SL Tennessee",
+   "location": "Clinton, TN",
+   "source": "Jooble",
+   "reason": "The role matches the candidate's cost accounting and analytical skills, but the US location and lack of manufacturing cost experience limit the fit.",
+   "blockers": "Location: Clinton, TN (candidate is in Nigeria and seeking Nigeria or remote)",
+   "gaps": [
+    "manufacturing cost analysis",
+    "cost modeling"
+   ],
+   "url": "https://jooble.org/jdp/-5504226146012435422",
+   "drafted": true,
+   "pdf": "sl-tennessee-cost-accountant-analyst-13698486",
+   "recent": true
+  },
+  {
    "score": 40,
    "title": "Bookkeeper",
    "company": "Triquetra Health",
@@ -5576,6 +5776,23 @@
    "drafted": true,
    "pdf": "headlands-research-junior-accountant-385e9a30",
    "recent": false
+  },
+  {
+   "score": 40,
+   "title": "Accounting Assistant",
+   "company": "ACO, Inc.",
+   "location": "Mentor, OH",
+   "source": "Jooble",
+   "reason": "The job is an entry-level accounting assistant role that matches the candidate's skills, but the location is in Mentor, OH, USA, which presents a geographical and visa barrier since the candidate is based in Nigeria and seeks Nigeria or remote work.",
+   "blockers": "Onsite requirement in the USA (Mentor, OH) while the candidate is based in Nigeria",
+   "gaps": [
+    "local US GAAP knowledge",
+    "local tax filing"
+   ],
+   "url": "https://jooble.org/jdp/-7248438044346366025",
+   "drafted": true,
+   "pdf": "aco-inc-accounting-assistant-6ebf659d",
+   "recent": true
   },
   {
    "score": 35,
@@ -7246,6 +7463,26 @@
    "recent": false
   },
   {
+   "score": 25,
+   "title": "Junior IT Helpdesk Specialist",
+   "company": "Bullfinch Recruitment",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job is for a Junior IT Helpdesk Specialist focusing on technical support, hardware troubleshooting, and IT infrastructure, which does not align well with the candidate's accounting, finance, and administrative skill set.",
+   "blockers": "",
+   "gaps": [
+    "IT helpdesk experience",
+    "hardware troubleshooting",
+    "OS administration",
+    "Jira",
+    "IT support"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/bullfinch-recruitment-junior-it-helpdesk-specialist",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
    "score": 20,
    "title": "Offline Customer Support Officer (Katsina)",
    "company": "Moniepoint",
@@ -8088,6 +8325,22 @@
    "drafted": false,
    "pdf": "",
    "recent": false
+  },
+  {
+   "score": 20,
+   "title": "Accounting Assistant",
+   "company": "Marand Builders",
+   "location": "Charlotte, NC",
+   "source": "Jooble",
+   "reason": "The job requires the candidate to be based in Charlotte, NC, but the candidate is located in Nigeria and remote work is not offered.",
+   "blockers": "Candidate is not resident in the required location (Charlotte, NC).",
+   "gaps": [
+    "local US accounting standards"
+   ],
+   "url": "https://jooble.org/jdp/-4213932676620463788",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
   },
   {
    "score": 15,
@@ -16843,7 +17096,7 @@
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-account-executive",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16862,7 +17115,7 @@
    "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -16877,6 +17130,161 @@
     "SaaS or Healthcare customer success experience"
    ],
    "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-8110",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "Sr. Business Operations Analyst",
+   "company": "Yubico",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The role is a senior-level position based in the United States, which conflicts with the candidate's junior experience level and location.",
+   "blockers": "Senior-level role requiring experience beyond the candidate's level; US location requirement.",
+   "gaps": [
+    "Senior business operations leadership experience"
+   ],
+   "url": "https://himalayas.app/companies/yubico/jobs/sr-business-operations-analyst?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Program Manager, Credit Mobility",
+   "company": "ITHAKA",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The job is located in the United States while the candidate is in Nigeria, and it requires specialized program management experience in higher education credit mobility that does not align with the candidate's finance and accounting background.",
+   "blockers": "Location requirement (United States); specialized program management experience in higher education policy",
+   "gaps": [
+    "program management",
+    "education policy research",
+    "higher education systems advisory"
+   ],
+   "url": "https://himalayas.app/companies/ithaka/jobs/program-manager-credit-mobility?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Manager, Customer Success - Innovation Practice",
+   "company": "NielsenIQ",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires US residency and management-level experience, whereas the candidate is based in Nigeria and seeking entry-level to junior roles.",
+   "blockers": "Role is restricted to US-based candidates; requires management experience which exceeds the candidate's junior level.",
+   "gaps": [
+    "customer success management",
+    "client leadership",
+    "commercial strategy",
+    "market research consulting"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/nielseniq-manager-customer-success-innovation-practice",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Technical Project Manager – Technical Support, Eastern Time Zone (USA Remote)",
+   "company": "Turnitin, LLC",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires a technical project manager with specialized experience in technical support operations and incident response, which does not match the candidate's junior accounting and finance profile.",
+   "blockers": "The role requires specific technical project management experience in a technical support environment, which the candidate lacks.",
+   "gaps": [
+    "technical project management",
+    "incident response management",
+    "technical support operations"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Recruiting Coordinator (Contract)",
+   "company": "TRM Labs",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate is disqualified because the job requires residency in India, whereas the candidate is located in Nigeria.",
+   "blockers": "Candidate is not located in India as required by the job posting.",
+   "gaps": [
+    "3+ years of experience in a recruiting coordinator role",
+    "Ashby ATS",
+    "scheduling tools for TA"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-recruiting-coordinator-contract",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Accountant III",
+   "company": "Dextera Corporation",
+   "location": "Indianapolis, IN",
+   "source": "Jooble",
+   "reason": "This role requires senior-level experience (Accountant III) which far exceeds the candidate's junior experience level.",
+   "blockers": "Senior-level experience required",
+   "gaps": [
+    "advanced accounting",
+    "government financial reporting"
+   ],
+   "url": "https://jooble.org/jdp/4825788837719498420",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Remote Finance Officer - NGO Grants (Part-Time)",
+   "company": "Nalafem",
+   "location": "New York, NY",
+   "source": "Jooble",
+   "reason": "The role explicitly seeks an experienced accounting professional for a six-month contract targeting Nairobi-based applicants, whereas the candidate is an entry-level junior accountant based in Nigeria.",
+   "blockers": "Requires an experienced accounting professional and targets Nairobi-based applicants.",
+   "gaps": [
+    "grant management",
+    "NGO finance experience"
+   ],
+   "url": "https://jooble.org/jdp/7802144288132496580",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Remote Finance Officer - NGO Grants (Part-Time)",
+   "company": "Nalafem",
+   "location": "New York, NY",
+   "source": "Jooble",
+   "reason": "The job requires an experienced accounting professional for a six-month contract and specifically targets Nairobi-based applicants, making it an ineligible fit.",
+   "blockers": "Experienced professional required; Nairobi-based applicants targeted",
+   "gaps": [
+    "NGO grants experience"
+   ],
+   "url": "https://jooble.org/jdp/7802144288132496580",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Accounting Assistant/Bookkeeper",
+   "company": "The Kraus Organization",
+   "location": "Astoria, NY",
+   "source": "Jooble",
+   "reason": "The job is located in Astoria, NY, and the candidate is resident in Nigeria without mention of US work authorization or remote eligibility for this specific role.",
+   "blockers": "Candidate is resident in Nigeria, but the job is onsite in Astoria, NY.",
+   "gaps": [
+    "real estate accounting"
+   ],
+   "url": "https://jooble.org/jdp/5888813604413834477",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -31053,7 +31461,7 @@
    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-enterprise-atlanta",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31073,7 +31481,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gong-io-enterprise-account-executive-financial-services",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31091,7 +31499,7 @@
    "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-west",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31109,7 +31517,7 @@
    "url": "https://weworkremotely.com/remote-jobs/checkr-strategic-partnerships-lead-pos-los-and-data-supply",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31128,7 +31536,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-japan",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31147,7 +31555,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-tola",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31167,7 +31575,7 @@
    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-enterprise-account-executive-growth-remote-netherlands",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31186,7 +31594,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-core-enterprise-account-executive-south-east",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31206,7 +31614,7 @@
    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-risk-ml",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31225,7 +31633,7 @@
    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -31242,6 +31650,454 @@
     "tax compliance for Germany"
    ],
    "url": "https://www.arbeitnow.com/jobs/companies/reos-gmbh/head-of-finance-hamburg-186723",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "HR Recruitment Assistant Manager | Work from Home",
+   "company": "Vector Outsourcing Solutions Phils. Inc.",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior HR management role requiring 3-5 years of recruitment experience and a management background, which does not align with the candidate's junior accounting and finance profile.",
+   "blockers": "3-5 years of recruitment experience, with at least 2 years in a managerial/supervisory role required.",
+   "gaps": [
+    "recruitment operations",
+    "HR management",
+    "volume hiring",
+    "employee relations",
+    "talent acquisition"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/vector-outsourcing-solutions-phils-inc-hr-recruitment-assistant-manager-work-from-home",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "[Job-32865] Consultor Tax Oracle",
+   "company": "CI&T",
+   "location": "Brazil",
+   "source": "Himalayas",
+   "reason": "The job requires physical presence in Brazil, mastery of Brazilian tax legislation, and solid experience with Oracle ERP tax modules, none of which match the candidate's profile.",
+   "blockers": "Requirement to be resident in Brazil; mandatory experience in Brazilian tax legislation and Oracle ERP tax modules",
+   "gaps": [
+    "Oracle ERP",
+    "Oracle Fusion Tax",
+    "Brazilian tax legislation (ICMS, PIS, COFINS, etc.)",
+    "SPED compliance",
+    "Portuguese language fluency"
+   ],
+   "url": "https://himalayas.app/companies/ci-t/jobs/job-32865-consultor-tax-oracle?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Lead Data Scientist | Upto $100/hr",
+   "company": "Mercor",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the required 3+ years of professional or research experience in data science, statistical modeling, or machine learning.",
+   "blockers": "3+ years of professional or research experience in data science, statistical modeling, or applied machine learning required",
+   "gaps": [
+    "data science methodology",
+    "statistical inference",
+    "machine learning pipelines",
+    "LLMs",
+    "AI agentic frameworks"
+   ],
+   "url": "https://himalayas.app/companies/mercor/jobs/lead-data-scientist-upto-100-hr?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Data Scientist – Forecasting Intelligence",
+   "company": "Fusemachines",
+   "location": "India",
+   "source": "Himalayas",
+   "reason": "This is a senior-level data science and machine learning leadership role requiring advanced predictive modeling and technical architecture experience that far exceeds the candidate's junior accounting background.",
+   "blockers": "Senior-level experience required",
+   "gaps": [
+    "machine learning architecture",
+    "predictive modeling",
+    "deep learning",
+    "statistical forecasting",
+    "MLOps",
+    "data science leadership"
+   ],
+   "url": "https://himalayas.app/companies/fusemachines/jobs/senior-data-scientist-forecasting-intelligence?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Sales Executive, DACH",
+   "company": "Andercore",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "This is a sales role focused on client acquisition in the DACH region, which does not align with the candidate's accounting, finance, and operations background.",
+   "blockers": "",
+   "gaps": [
+    "sales execution",
+    "outbound calling",
+    "client acquisition",
+    "DACH market experience"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/sales-executive-dach-berlin-155183",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Business Development Associate",
+   "company": "X/Celerant",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the required citizenship (US or Canada) and mandatory direct experience in setting meetings with C-suite executives for a professional services consulting firm.",
+   "blockers": "Must be Canadian or US citizen; Direct recent experience in setting meetings with C-suite executives for a professional services consulting firm required",
+   "gaps": [
+    "cold-calling",
+    "B2B sales",
+    "C-suite outreach",
+    "CRM management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/x-celerant-business-development-associate",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Account Executive - EMEA",
+   "company": "Optisigns Inc",
+   "location": "Schwabing-West, Germany",
+   "source": "Arbeitnow",
+   "reason": "This is a senior enterprise sales role requiring extensive regional experience in the DACH market, which does not match the candidate's entry-level finance and accounting profile.",
+   "blockers": "Senior level role requiring DACH market sales experience and location in Germany.",
+   "gaps": [
+    "enterprise sales",
+    "DACH market knowledge",
+    "VAT and GDPR compliance in sales",
+    "account executive experience"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/optisigns-inc/senior-account-executive-emea-schwabing-west-371161",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Software Engineer,  Financial Operations Engineering",
+   "company": "Warner Music Group",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior software engineering role requiring extensive technical software development capabilities, which does not align with the candidate's accounting and finance background.",
+   "blockers": "Senior-level software engineering role requiring advanced programming and engineering experience that the candidate lacks.",
+   "gaps": [
+    "software engineering",
+    "coding",
+    "system architecture",
+    "full lifecycle software development"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Strategic Account Executive - Bay Area",
+   "company": "Saviynt",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior enterprise software sales role requiring a proven track record in closing complex tech deals and deep cybersecurity knowledge, which does not align with the candidate's background in accounting and finance.",
+   "blockers": "Requires proven track record of selling complex enterprise software solutions and deep understanding of the identity and access management (IAM) landscape, which the candidate lacks.",
+   "gaps": [
+    "enterprise software sales",
+    "IAM landscape",
+    "cloud security concepts",
+    "CRM systems",
+    "cybersecurity expertise"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/saviynt-strategic-account-executive-bay-area",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Sales Director, Payments (DACH)",
+   "company": "Fireblocks",
+   "location": "Berlin, Berlin",
+   "source": "Arbeitnow",
+   "reason": "This is a senior sales director role in the DACH region, which requires extensive enterprise sales experience that does not align with the candidate's entry-level accounting and finance profile.",
+   "blockers": "Senior leadership level and sales experience required; location mismatch (Berlin, Germany).",
+   "gaps": [
+    "B2B sales",
+    "DACH market experience",
+    "quota management",
+    "enterprise software sales"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/fireblocks/sales-director-payments-dach-berlin-berlin-159405",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Manager, Support Operations (UK Remote)",
+   "company": "Turnitin, LLC",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior management role requiring extensive leadership experience in technical support operations, which far exceeds the candidate's entry-level profile and junior experience.",
+   "blockers": "Senior management level with required prior experience in leading technical support operations.",
+   "gaps": [
+    "people management",
+    "SaaS support operations",
+    "Zendesk",
+    "AWS",
+    "AI automation",
+    "incident management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-uk-remote",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Project Manager (Oncology/Neurology)",
+   "company": "Ergomed",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior project management role in clinical research requiring specific experience as a Project Manager in a CRO environment and a science-related degree, none of which the candidate possesses.",
+   "blockers": "Experience serving as a Project Manager of international clinical trials in a CRO environment required; Bachelor's Degree in a science related discipline required",
+   "gaps": [
+    "clinical trial management",
+    "oncology and rare disease therapeutic areas knowledge",
+    "CRO environment experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Executive Recruiter",
+   "company": "Getyourguide",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "This is a senior executive recruitment role requiring extensive headhunting experience, which completely misaligns with the candidate's entry-level financial accounting profile.",
+   "blockers": "Senior-level role requiring extensive executive search and recruitment experience.",
+   "gaps": [
+    "Executive recruitment",
+    "talent acquisition",
+    "headhunting",
+    "stakeholder management at VP/Director level"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-executive-recruiter-berlin-65514",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Team Lead Technical Support - Product (x/f/m)",
+   "company": "Doctolib",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The role requires extensive prior disciplinary leadership and technical support experience in SaaS, neither of which the junior candidate possesses.",
+   "blockers": "Requires demonstrable prior disciplinary leadership experience managing teams over the employee lifecycle and professional background in technical customer support.",
+   "gaps": [
+    "disciplinary team leadership",
+    "technical customer support",
+    "SaaS environment experience",
+    "German language proficiency"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/team-lead-technical-support-product-berlin-417298",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Project Manager (m/f/d) – Converged Security, Access Control & Workforce Management",
+   "company": "Primion Technology GmbH",
+   "location": "Frankfurt, Hessen, Germany",
+   "source": "Arbeitnow",
+   "reason": "This is a senior-level technical project management role in Germany requiring engineering qualifications, which completely misaligns with the candidate's junior accounting profile and location.",
+   "blockers": "Senior role level; required technical/engineering degree or training; location in Germany",
+   "gaps": [
+    "technical project management",
+    "security systems",
+    "engineering background"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/senior-project-manager-converged-security-access-control-workforce-management-frankfurt-244992",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Tax Preparer",
+   "company": "Intrua Financial, LLC",
+   "location": "Fairview, MO",
+   "source": "Jooble",
+   "reason": "The job requires US tax preparation expertise and a location in Missouri, which does not match the candidate's profile.",
+   "blockers": "Requires physical presence in the US (Fairview, MO) and lacks US tax knowledge.",
+   "gaps": [
+    "US tax preparation",
+    "CPA or Enrolled Agent designation"
+   ],
+   "url": "https://jooble.org/jdp/7815768361296710883",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Manufacturing Cost Accountant",
+   "company": "Saelens Corporation",
+   "location": "Johnson Creek, WI",
+   "source": "Jooble",
+   "reason": "The job requires US work authorization and relocation/presence in Wisconsin, which the candidate lacks.",
+   "blockers": "Applicants must be authorized to work in the U.S. without sponsorship; location in Johnson Creek, WI",
+   "gaps": [
+    "manufacturing cost accounting experience"
+   ],
+   "url": "https://jooble.org/jdp/2787976512298535440",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Sr Specialist - IT Tech Projects / Gestionnaire de projets en technologies de vente au dtail",
+   "company": "Energy Transfer",
+   "location": "Canada",
+   "source": "Jooble",
+   "reason": "This senior IT project management role in Canada does not match the candidate's entry-level accounting profile and geographic location.",
+   "blockers": "Senior role; location mismatch (requires Canada); requires IT project management experience.",
+   "gaps": [
+    "IT tech projects",
+    "retail management",
+    "bilingualism (French/English implied by description)"
+   ],
+   "url": "https://jooble.org/jdp/-3691991683105547325",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Providence, RI",
+   "source": "Jooble",
+   "reason": "The candidate lacks the mandatory active CPA, EA, or Attorney credential required for the role.",
+   "blockers": "Requires an active unrestricted credential such as EA, CPA, or Practicing Attorney which the candidate lacks.",
+   "gaps": [
+    "active CPA or EA credential",
+    "tax preparation experience",
+    "US federal tax knowledge"
+   ],
+   "url": "https://jooble.org/jdp/-5962090638267458221",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Strongsville, OH",
+   "source": "Jooble",
+   "reason": "The job requires an active unrestricted professional credential such as a CPA or EA, which the candidate lacks.",
+   "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+   "gaps": [
+    "tax preparation",
+    "extensive knowledge of tax laws"
+   ],
+   "url": "https://jooble.org/jdp/-7731308045026613645",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Remote Tax Advisor (m/w/d)",
+   "company": "Intuit",
+   "location": "Elizabeth, NJ",
+   "source": "Jooble",
+   "reason": "The job requires an active CPA or EA credential and extensive tax experience, which the candidate lacks.",
+   "blockers": "Active CPA, EA, or Attorney credential required",
+   "gaps": [
+    "Tax preparation",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/-2281351169410212057",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Customer Success Manager",
+   "company": "Ping Identity",
+   "location": "US Only",
+   "source": "RemoteOK",
+   "reason": "The role requires US residency, a minimum of 4 years of Customer Success experience, and IT cloud/identity management consulting background, none of which the candidate possesses.",
+   "blockers": "US Only location requirement; Minimum of 4 years of related experience in Customer Success / Experience required",
+   "gaps": [
+    "Customer Success experience",
+    "IT systems implementation",
+    "SFDC",
+    "Gainsight",
+    "Cloud solutions technical understanding"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Accountant (R14389)",
+   "company": "Oportun",
+   "location": "Asia",
+   "source": "RemoteOK",
+   "reason": "The role is a Senior Accountant position requiring extensive experience and location in India, whereas the candidate is an entry-level accountant based in Nigeria.",
+   "blockers": "Senior role requiring 5+ years experience; candidate must be based in India or willing to relocate to India.",
+   "gaps": [
+    "Workday ERP",
+    "ASC 842 lease accounting",
+    "fixed asset management"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Accountant Degreed 3+ yrs",
+   "company": "AppleOne",
+   "location": "Bakersfield, CA",
+   "source": "Jooble",
+   "reason": "The job requires 3+ years of experience and is located in Bakersfield, CA, while the candidate has less than one year of experience and is based in Nigeria.",
+   "blockers": "3+ years of experience required; US work authorization / location in Bakersfield, CA required",
+   "gaps": [
+    "3+ years accounting experience"
+   ],
+   "url": "https://jooble.org/jdp/4348020851798439347",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -42906,7 +43762,7 @@
    "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-chicago",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42925,7 +43781,7 @@
    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-north-france-lille",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42944,7 +43800,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gong-io-enterprise-account-executive-healthcare",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42964,7 +43820,7 @@
    "url": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-ads",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -42985,7 +43841,7 @@
    "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -43004,7 +43860,7 @@
    "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -43023,7 +43879,7 @@
    "url": "https://weworkremotely.com/remote-jobs/stripe-head-of-strategic-accounts-solutions-architecture",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -43044,7 +43900,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -43061,6 +43917,431 @@
     "field engineering"
    ],
    "url": "https://weworkremotely.com/remote-jobs/anthropic-field-engineer-data-center-design-and-engineering",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "SAP Finance & Controlling (FICO) Consultant – AMS Support (Any location in India",
+   "company": "Tenthpin",
+   "location": "India",
+   "source": "Himalayas",
+   "reason": "The job requires 8 to 10 years of SAP FICO consulting and implementation experience, which the candidate completely lacks as an entry-level accountant.",
+   "blockers": "Requires 8 to 10 years of experience in SAP Finance and Controlling (FICO); candidate is based in Nigeria and job is in India with no relocation offered.",
+   "gaps": [
+    "SAP S4 HANA",
+    "SAP FICO",
+    "CO-PC",
+    "SAP AMS Support",
+    "SAP MM/PP integration"
+   ],
+   "url": "https://himalayas.app/companies/tenthpin/jobs/sap-finance-controlling-fico-consultant-ams-support-any-location-in-india?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Director, Product Management",
+   "company": "Flexi Software",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "This is a senior Director of Product Management role requiring extensive founding product leadership experience, which far exceeds the candidate's junior accounting profile.",
+   "blockers": "Requires extensive senior product leadership experience (Director level) which the candidate lacks.",
+   "gaps": [
+    "product strategy",
+    "roadmap ownership",
+    "technical product management",
+    "enterprise software product leadership"
+   ],
+   "url": "https://himalayas.app/companies/flexi-software/jobs/director-product-management?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Customer Success Manager - French/Italian",
+   "company": "Andercore",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The role requires fluent French or Italian and focuses on customer success in Berlin, neither of which matches the candidate's language skills, location preference, or accounting background.",
+   "blockers": "Requires French or Italian language fluency and is located in Berlin (onsite), which does not match the candidate's location and language profile.",
+   "gaps": [
+    "French language",
+    "Italian language",
+    "Customer Success management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-manager-french-italian-berlin-454565",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Platform Operations Engineer",
+   "company": "Anovia",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role requires 3+ years of specific IT platform administration experience like LogicMonitor and ConnectWise Manage, which does not match the candidate's finance and accounting background.",
+   "blockers": "Missing 3+ years administering LogicMonitor and 2+ years administering ConnectWise Manage (PSA).",
+   "gaps": [
+    "LogicMonitor",
+    "ConnectWise Manage",
+    "MSP experience",
+    "platform operations engineering"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anovia-platform-operations-engineer",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Manager, Support Operations - Eastern Time Zone (USA Remote)",
+   "company": "Turnitin, LLC",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior management role requiring extensive leadership experience in technical support operations, which completely misaligns with the candidate's junior experience and profile.",
+   "blockers": "Senior management role requiring years of specialized leadership experience in technical support operations.",
+   "gaps": [
+    "Zendesk",
+    "AWS",
+    "SaaS operations leadership",
+    "AI automation implementation",
+    "incident management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-eastern-time-zone-usa-remote",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "B2B Product Marketing Lead, Supply",
+   "company": "Getyourguide",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The role requires 8+ years of product marketing and people management experience, which heavily exceeds the candidate's junior profile.",
+   "blockers": "8+ years in product marketing required; people management experience required; location in Berlin, Germany required",
+   "gaps": [
+    "product marketing",
+    "people management",
+    "B2B SaaS marketing",
+    "lifecycle marketing"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/b2b-product-marketing-lead-supply-berlin-323642",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Accountant (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Bakersfield, CA",
+   "source": "Jooble",
+   "reason": "The candidate does not possess the mandatory active CPA or EA credential required for this tax role.",
+   "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney",
+   "gaps": [
+    "US tax preparation",
+    "federal and state 1040 tax returns"
+   ],
+   "url": "https://jooble.org/jdp/1960807078684156627",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Longmont, CO",
+   "source": "Jooble",
+   "reason": "The role requires an active CPA or EA credential and US tax preparation experience, which the candidate lacks.",
+   "blockers": "Active unrestricted CPA or EA credential required",
+   "gaps": [
+    "US federal and state tax preparation",
+    "CPA or EA certification"
+   ],
+   "url": "https://jooble.org/jdp/6494872323965368822",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Remote Tax Accountant (m/w/d)",
+   "company": "Intuit",
+   "location": "Monroe, MI",
+   "source": "Jooble",
+   "reason": "The candidate does not possess the mandatory CPA or Enrolled Agent credential required for the role.",
+   "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney required.",
+   "gaps": [
+    "US tax preparation",
+    "tax accounting"
+   ],
+   "url": "https://jooble.org/jdp/8526801811032254892",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Elizabeth, NJ",
+   "source": "Jooble",
+   "reason": "The candidate does not possess the mandatory active unrestricted credential such as an EA, CPA, or Attorney license required for this tax role.",
+   "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+   "gaps": [
+    "tax law knowledge",
+    "tax preparation experience"
+   ],
+   "url": "https://jooble.org/jdp/-8442538251645589159",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Oklahoma City, OK",
+   "source": "Jooble",
+   "reason": "The candidate does not hold the required professional tax credentials (EA, CPA, or Attorney) and is located in Nigeria while the role requires US tax expertise.",
+   "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+   "gaps": [
+    "US tax law knowledge",
+    "tax preparation experience",
+    "EA or CPA certification"
+   ],
+   "url": "https://jooble.org/jdp/-398813950731182376",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Missoula, MT",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax expertise.",
+   "blockers": "Active unrestricted CPA, EA, or Practicing Attorney credential required",
+   "gaps": [
+    "US tax law",
+    "tax preparation experience"
+   ],
+   "url": "https://jooble.org/jdp/2344336519988585855",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Expert (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Traverse City, MI",
+   "source": "Jooble",
+   "reason": "The role strictly requires an active unrestricted CPA, EA, or Attorney credential which the candidate does not possess.",
+   "blockers": "Active unrestricted CPA, EA, or Attorney credential required",
+   "gaps": [
+    "US tax law knowledge",
+    "CPA/EA/Attorney credential"
+   ],
+   "url": "https://jooble.org/jdp/-2884383785267952952",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (Remote)",
+   "company": "Intuit",
+   "location": "Scottsdale, AZ",
+   "source": "Jooble",
+   "reason": "The role requires an active CPA or Enrolled Agent credential, which the candidate does not hold.",
+   "blockers": "Active unrestricted CPA or EA credential required",
+   "gaps": [
+    "tax preparation",
+    "tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/8407531021917601088",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "San Jose, CA",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax law expertise for this remote US-based role.",
+   "blockers": "Active unrestricted credential (CPA or EA) required",
+   "gaps": [
+    "US tax law knowledge",
+    "EA or CPA certification"
+   ],
+   "url": "https://jooble.org/jdp/-2659536016778894057",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Accountant (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Naples, FL",
+   "source": "Jooble",
+   "reason": "The role requires active professional credentials such as a CPA or EA which the candidate does not possess.",
+   "blockers": "Active unrestricted credential (EA, CPA or Practicing Attorney) required",
+   "gaps": [
+    "Tax preparation experience",
+    "extensive knowledge of tax laws",
+    "CPA or EA credential"
+   ],
+   "url": "https://jooble.org/jdp/4761356808284851520",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Lincolnshire, IL",
+   "source": "Jooble",
+   "reason": "The candidate does not possess the mandatory active CPA or EA credential required for this tax advisor role.",
+   "blockers": "Active unrestricted CPA or EA credential required",
+   "gaps": [
+    "tax preparation",
+    "federal tax experience"
+   ],
+   "url": "https://jooble.org/jdp/-2473510053298619445",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Remote Tax Expert",
+   "company": "Intuit",
+   "location": "Ocala, FL",
+   "source": "Jooble",
+   "reason": "The candidate does not hold the required CPA or EA professional tax credentials mandated for this role.",
+   "blockers": "Active unrestricted CPA or EA credential required",
+   "gaps": [
+    "tax preparation",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/5993793534725447509",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Lake Oswego, OR",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active professional credentials (EA, CPA, or Practicing Attorney) and multi-year US tax return preparation experience.",
+   "blockers": "Requires active unrestricted credential (EA, CPA, or Practicing Attorney) and 2+ years of federal and state tax experience, which the candidate lacks.",
+   "gaps": [
+    "EA credential",
+    "CPA license",
+    "US tax return preparation",
+    "1040 tax software"
+   ],
+   "url": "https://jooble.org/jdp/-2061912593458481935",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Lake Oswego, OR",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active unrestricted CPA, EA, or Attorney credential for this tax accountant role.",
+   "blockers": "Active unrestricted CPA, EA, or Attorney credential required",
+   "gaps": [
+    "US tax law knowledge",
+    "tax preparation experience",
+    "CPA or EA certification"
+   ],
+   "url": "https://jooble.org/jdp/6475860395833537071",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Tax Advisor - Remote",
+   "company": "Intuit",
+   "location": "Kansas City, MO",
+   "source": "Jooble",
+   "reason": "The candidate does not possess the mandatory active CPA or EA credential required for the role.",
+   "blockers": "Requires active unrestricted CPA or EA credential",
+   "gaps": [
+    "US tax law",
+    "tax preparation"
+   ],
+   "url": "https://jooble.org/jdp/4368945350293565941",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Payroll Specialist - Canada",
+   "company": "Vensure",
+   "location": "Canada",
+   "source": "Jooble",
+   "reason": "The role requires geographic presence in Canada and senior-level experience, neither of which the candidate possesses.",
+   "blockers": "Requires residency in Canada and senior-level experience.",
+   "gaps": [
+    "Canadian payroll knowledge",
+    "senior payroll experience"
+   ],
+   "url": "https://jooble.org/desc/-9189465282976161572",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Payroll Specialist - Canada",
+   "company": "Vensure",
+   "location": "Canada",
+   "source": "Jooble",
+   "reason": "The role is a senior-level position located in Canada, which violates the candidate's geographic and experience level requirements.",
+   "blockers": "Senior level role; candidate is located in Nigeria and requires remote or Nigeria-based roles.",
+   "gaps": [
+    "payroll specialist experience"
+   ],
+   "url": "https://jooble.org/desc/-9189465282976161572",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Payroll Specialist - Canada",
+   "company": "Vensure",
+   "location": "Canada",
+   "source": "Jooble",
+   "reason": "This senior-level role in Canada is completely unsuitable for an entry-level candidate based in Nigeria.",
+   "blockers": "Senior role; location requirement in Canada; lacks required seniority and local presence.",
+   "gaps": [
+    "Canadian payroll experience",
+    "payroll processing software"
+   ],
+   "url": "https://jooble.org/desc/-9189465282976161572",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -50151,7 +51432,7 @@
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -50172,10 +51453,276 @@
    "url": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-user-ecosystem",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Accounting Assistant",
+   "company": "Jillamy",
+   "location": "Chalfont, PA",
+   "source": "Jooble",
+   "reason": "The job requires physical presence in Chalfont, PA, USA, while the candidate is based in Nigeria.",
+   "blockers": "Required location is Chalfont, PA, USA, but candidate is resident in Nigeria.",
+   "gaps": [
+    "billing",
+    "collections"
+   ],
+   "url": "https://jooble.org/jdp/-8420042823063992149",
+   "drafted": true,
+   "pdf": "jillamy-accounting-assistant-9c5c1b6c",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Preparer",
+   "company": "First Financial Federal Credit Union of Maryland",
+   "location": "Lutherville, MD",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required Enrolled Agent (EA) or Certified Public Accountant (CPA) credential and is not located in the United States.",
+   "blockers": "Requires Enrolled Agent (EA) or Certified Public Accountant (CPA) certification; United States residency.",
+   "gaps": [
+    "US tax preparation"
+   ],
+   "url": "https://jooble.org/jdp/-6906083292092019411",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Payroll Clerk",
+   "company": "Jillamy",
+   "location": "Chalfont, PA",
+   "source": "Jooble",
+   "reason": "The job is located in Chalfont, PA, US, and the candidate is resident in Nigeria without indication of US work authorization.",
+   "blockers": "Geographic location requirement (Chalfont, PA, USA)",
+   "gaps": [
+    "NetSuite"
+   ],
+   "url": "https://jooble.org/jdp/487163828703859101",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Payroll Clerk",
+   "company": "Stellus RX",
+   "location": "Plano, TX",
+   "source": "Jooble",
+   "reason": "The candidate does not reside in the required location of Plano, TX and lacks the mandatory authorization or local presence to work in the United States.",
+   "blockers": "Location requirement: Plano, TX (candidate is in Nigeria)",
+   "gaps": [
+    "NetSuite",
+    "US payroll experience"
+   ],
+   "url": "https://jooble.org/jdp/-6877883547357424640",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Payroll Clerk",
+   "company": "Dextera Corporation",
+   "location": "Indianapolis, IN",
+   "source": "Jooble",
+   "reason": "The job requires US citizenship or residency, which the candidate lacks as they are based in Nigeria.",
+   "blockers": "Must be a U.S. resident/citizen",
+   "gaps": [
+    "US payroll regulations"
+   ],
+   "url": "https://jooble.org/jdp/4716709913368162813",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Accountant (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Oklahoma City, OK",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active professional tax credentials (EA, CPA, or Practicing Attorney) and is not resident in the United States.",
+   "blockers": "Requires active unrestricted credential: EA, CPA, or Practicing Attorney; US residency for Oklahoma City location.",
+   "gaps": [
+    "tax preparation",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/-3212558277910455165",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Advisor (m/w/d) Remote",
+   "company": "Intuit",
+   "location": "Longmont, CO",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax experience.",
+   "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+   "gaps": [
+    "US tax preparation",
+    "tax laws",
+    "CPA or EA credential"
+   ],
+   "url": "https://jooble.org/jdp/-6822769414305537633",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Advisor (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Longmont, CO",
+   "source": "Jooble",
+   "reason": "The role requires an active unrestricted CPA, EA, or practicing attorney credential which the candidate does not possess.",
+   "blockers": "Requires active CPA, EA, or Attorney credential",
+   "gaps": [
+    "active tax credential",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/-1320295524853946639",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Remote Tax Accountant",
+   "company": "Intuit",
+   "location": "Fort Lauderdale, FL",
+   "source": "Jooble",
+   "reason": "The candidate lacks the required active CPA or EA professional certification and US tax preparation experience for this role.",
+   "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+   "gaps": [
+    "US tax law knowledge",
+    "tax preparation experience"
+   ],
+   "url": "https://jooble.org/jdp/1197749903161178675",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Accountant (m/w/d) - Remote",
+   "company": "Intuit",
+   "location": "Baltimore, MD",
+   "source": "Jooble",
+   "reason": "The job requires an active unrestricted CPA, EA, or practicing attorney credential which the candidate completely lacks.",
+   "blockers": "Requires active unrestricted credential: EA, CPA, or Practicing Attorney",
+   "gaps": [
+    "tax preparation",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/6325076906726145167",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+   "company": "Luxury Presence",
+   "location": "US Only",
+   "source": "RemoteOK",
+   "reason": "This is a senior-level software engineering role requiring 10+ years of experience and deep full-stack coding skills, which completely misaligns with the candidate's finance and accounting background.",
+   "blockers": "Requires 10+ years in software engineering and US residency.",
+   "gaps": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Postgres",
+    "LLM development",
+    "software engineering experience"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Tax Accountant - Remote",
+   "company": "Intuit",
+   "location": "Mahwah, NJ",
+   "source": "Jooble",
+   "reason": "The job requires an active CPA, EA, or practicing attorney credential which the candidate does not possess.",
+   "blockers": "Requires active CPA, EA, or practicing attorney credential",
+   "gaps": [
+    "active tax credential",
+    "US tax law knowledge"
+   ],
+   "url": "https://jooble.org/jdp/8917670111808541100",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Staff Accountant",
+   "company": "Wilder and Co.",
+   "location": "Greensburg, PA",
+   "source": "Jooble",
+   "reason": "The job is located in Greensburg, PA, USA, which violates the geographic location requirement as the candidate is in Nigeria and the role is not remote.",
+   "blockers": "Candidate is not located in the required region (Greensburg, PA, USA); job requires local presence for a US CPA firm.",
+   "gaps": [
+    "US GAAP",
+    "US tax preparation"
+   ],
+   "url": "https://jooble.org/jdp/2318623455550790102",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-12-02T01:58+00:00",
+   "report": [
+    "Last run: 2026-12-02T01:58+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 983 postings in total, and 648 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "80 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "8 cover letters were written.",
+    "No application emails were sent this run.",
+    "Overall, 119 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 7 passed filter",
+    "- workingnomads: 36 fetched, 11 passed filter",
+    "- jobicy: 50 fetched, 45 passed filter",
+    "- remoteok: 100 fetched, 42 passed filter",
+    "- greenhouse: 75 fetched, 38 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 47 fetched, 21 passed filter",
+    "- jooble: 489 fetched, 422 passed filter",
+    "- arbeitnow: 50 fetched, 15 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 45 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 75 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 12 linked pages",
+    "- 65 jobs older than 30 days skipped",
+    "- 80 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 75: Tour Accounting Assistant at Global Merchandising Services. Blockers: Location: West Hollywood, CA (candidate is in Nigeria and remote status is not confirmed for this international posting)",
+    "  - 75: Accounting Assistant at Jillamy. Blockers: requires presence in Chalfont, PA (USA) while the candidate is in Nigeria",
+    "  - 55: Financial Analyst Accountant at Mason. Blockers: Location requirement is Sylmar, CA, whereas candidate is in Nigeria and the listing does not explicitly offer remote work.",
+    "  - 45: Project Coordinator at Anovia. Blockers: Minimum 4 years of experience required (candidate has less than 1 year of professional experience).",
+    "  - 45: Product Manager, Financial Operations at Warner Music Group. Blockers: none"
+   ]
+  },
   {
    "last_run": "2026-12-01T18:49+00:00",
    "report": [
@@ -52594,44 +54141,6 @@
     "  - 75: State Inventory Officer (Delta) at Moniepoint. Blockers: none",
     "  - 75: Remote Office Assistant at Coalition Technologies . Blockers: none",
     "  - 55: State Inventory Officer (Zamfara) at Moniepoint. Blockers: none"
-   ]
-  },
-  {
-   "last_run": "2026-11-22T14:41+00:00",
-   "report": [
-    "Last run: 2026-11-22T14:41+00:00 UTC.",
-    "The search checked 10 job sources and 10 responded. It found 330 postings in total, and 171 matched your skills.",
-    "79 postings were scored against your CV this run.",
-    "1 postings could not be scored because the AI service was busy. They will be tried again next run.",
-    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-    "11 cover letters were written.",
-    "No application emails were sent this run.",
-    "Overall, 12 postings currently qualify for an email (score 40 or more, no blockers)."
-   ],
-   "summary": [
-    "- remotive: 16 fetched, 2 passed filter",
-    "- himalayas: 20 fetched, 7 passed filter",
-    "- workingnomads: 35 fetched, 10 passed filter",
-    "- jobicy: 47 fetched, 41 passed filter",
-    "- remoteok: 100 fetched, 52 passed filter",
-    "- greenhouse: 67 fetched, 38 passed filter",
-    "- lever: 0 fetched, 0 passed filter",
-    "- ashby: 0 fetched, 0 passed filter",
-    "- smartyacad: 45 fetched, 21 passed filter",
-    "- jooble: 0 fetched, 0 passed filter",
-    "  - Greenhouse Moniepoint: 67 jobs",
-    "  - Greenhouse Flutterwave: FAILED ('jobs')",
-    "  - Greenhouse Andela: FAILED ('jobs')",
-    "  - Dixcover Hub: opened 9 linked pages",
-    "- 22 jobs older than 30 days skipped",
-    "- 80 new jobs sent to scoring",
-    "- Top scores (threshold is 55):",
-    "  - 90: Kleenol Nigeria Limited Graduate Trainee Programme 2026 at Dixcover Hub listing. Blockers: none",
-    "  - 85: Kleenol Nigeria Limited Graduate Trainee Programme 2026 | Apply Now at Dixcover Hub listing. Blockers: none",
-    "  - 85: Central Poultry Graduate Trainee Program 2026 at Dixcover Hub listing. Blockers: none",
-    "  - 85: Access Bank Entry Level Training Programme 2026 at Dixcover Hub listing. Blockers: none",
-    "  - 75: Inventory Support Officer (Lagos)  at Moniepoint. Blockers: none",
-    "- 1 jobs FAILED scoring. First error: no usable answer after 3 tries: 503 from Gemini"
    ]
   }
  ]
