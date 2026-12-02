@@ -49783,7 +49783,8 @@
    "title": "scoring",
    "company": "scoring",
    "source": "scoring",
-   "drafted": "letters"
+   "drafted": "letters",
+   "sent": "sender"
   },
   "score": 60,
   "reason": "The remote project coordinator role fits the candidate's administrative, workflow management, and documentation skills well, though it lacks a direct finance focus.",
@@ -49792,8 +49793,9 @@
   "title": "Project Coordinator",
   "company": "Commence",
   "source": "We Work Remotely",
-  "updated": "2026-12-02T18:07:28+00:00",
-  "drafted": true
+  "updated": "2026-12-02T18:53:10+00:00",
+  "drafted": true,
+  "sent": true
  },
  "https://jobs.smartyacad.com/ab-microfinance-bank-graduate-trainee-programme-2026": {
   "url": "https://jobs.smartyacad.com/ab-microfinance-bank-graduate-trainee-programme-2026/",
@@ -50662,5 +50664,567 @@
   "company": "Manay CPA Inc.",
   "source": "Jobicy",
   "updated": "2026-12-02T18:06:51+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/sezzle-product-operations-intern-rewards": {
+  "url": "https://weworkremotely.com/remote-jobs/sezzle-product-operations-intern-rewards",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 75,
+  "reason": "The remote internship role leverages the candidate's skills in receipt processing, workflow documentation, variance analysis, and operations, making it a strong transferable fit in fintech.",
+  "blockers": "",
+  "skill_gaps": "fraud detection; product operations experience",
+  "title": "Product Operations Intern, Rewards",
+  "company": "Sezzle",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:50:08+00:00",
+  "drafted": true
+ },
+ "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii": {
+  "url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 35,
+  "reason": "The job requires 2-4 years of professional experience in internal/external audit or internal controls, which exceeds the candidate's 11 months of experience.",
+  "blockers": "2-4 years of professional experience in internal or external audit",
+  "skill_gaps": "SOX testing; internal audit experience; Big 4 experience",
+  "title": "Internal Controls Specialist II",
+  "company": "Affirm",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/zscaler-partner-strategy-analyst": {
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-partner-strategy-analyst",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "The job is a senior/specialized partner strategy and incentives role at a global cybersecurity firm requiring US location context, whereas the candidate is an entry-level accountant in Nigeria.",
+  "blockers": "US location requirement for a remote US-headquartered role; lacks senior partner program and channel incentive management experience.",
+  "skill_gaps": "channel and alliances strategy; partner incentives management; rebates and MDF framework design",
+  "title": "Partner Strategy Analyst",
+  "company": "Zscaler",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending": {
+  "url": "https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the required 2-4 years of specific fair lending compliance experience and is outside the US location requirement for this remote US role.",
+  "blockers": "2-4 years of relevant compliance experience required; US residency required for this remote US role.",
+  "skill_gaps": "Fair lending compliance; regulatory frameworks like ECOA and UDAAP; credit lifecycle risk assessment",
+  "title": "Compliance Analyst II, Fair Lending",
+  "company": "Affirm",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital-german": {
+  "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital-german",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This role is a sales and account management position requiring German language proficiency and SaaS sales experience, which completely misaligns with the candidate's finance and accounting background.",
+  "blockers": "German language proficiency required",
+  "skill_gaps": "German language; SaaS sales; account management",
+  "title": "Customer Success Account Manager, Digital - German",
+  "company": "Samsara",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-singapore": {
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-singapore",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a technical customer success engineering role focused on software development and DevSecOps tools, which does not align with the candidate's background in accounting, finance, and business operations.",
+  "blockers": "None explicitly stated as hard eligibility, but the role requires deep technical software engineering and DevSecOps expertise which the candidate lacks.",
+  "skill_gaps": "GitLab; DevSecOps; CI/CD; software development lifecycle; customer success engineering; technical consultancy",
+  "title": "Customer Success Engineer, Singapore",
+  "company": "GitLab",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-india": {
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-india",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the software engineering background, DevSecOps expertise, and India residency required for this customer success engineering role.",
+  "blockers": "Requires residency in India and strong software engineering/DevSecOps expertise.",
+  "skill_gaps": "GitLab; DevSecOps; CI/CD; software engineering; customer success engineering",
+  "title": "Customer Success Engineer, India",
+  "company": "GitLab",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-honolulu": {
+  "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-honolulu",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires 5+ years of outside sales experience and revenue generation, which completely misaligns with the candidate's entry-level accounting and finance background.",
+  "blockers": "5+ years of outside sales experience required",
+  "skill_gaps": "outside sales; B2B sales; quota exceeding; territory management",
+  "title": "Account Executive, Commercial (Honolulu)",
+  "company": "Everpure",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/beyondtrust-sr-account-executive": {
+  "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-account-executive",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior sales executive role requiring 5+ years of customer-facing software sales experience, which completely misaligns with the candidate's background in junior accounting and finance.",
+  "blockers": "5+ years customer-facing software sales experience required",
+  "skill_gaps": "software sales; quota management; Salesforce; territory planning; cybersecurity industry experience",
+  "title": "Sr Account Executive",
+  "company": "BeyondTrust",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-sales-specialist-cloud-dach": {
+  "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-sales-specialist-cloud-dach",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior, highly technical sales role focused on cloud software sales in the DACH region, which does not match the candidate's finance, accounting, or entry-level profile.",
+  "blockers": "Requires quota-carrying sales experience and specific geographic presence/language capability for Germany, Austria, and Switzerland.",
+  "skill_gaps": "cloud architecture; sales forecasting; Salesforce; DACH market knowledge; B2B software sales",
+  "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+  "company": "Rubrik Job Board",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms": {
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior product marketing role requiring deep technical cloud infrastructure marketing expertise, which does not align with the candidate's accounting, finance, and entry-level background.",
+  "blockers": "Senior IC5 product marketing role requiring infrastructure fluency and PMM experience.",
+  "skill_gaps": "Product marketing; developer relations; go-to-market strategy; cloud infrastructure; competitive analysis; sales enablement",
+  "title": "Product Marketing Manager, DBX Platforms",
+  "company": "Dropbox",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem": {
+  "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job is a senior-level Product Manager role (Staff Product Manager) requiring deep technical ecosystem experience, whereas the candidate is an entry-level junior accountant without product management experience.",
+  "blockers": "Senior-level product management role requiring extensive experience the candidate lacks.",
+  "skill_gaps": "product strategy; developer ecosystem management; technical product ownership; API knowledge",
+  "title": "Product Manager, Developer Ecosystem",
+  "company": "Reddit",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations": {
+  "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level Product Manager role focused on AI and machine learning platforms, which does not align with the candidate's junior accounting and finance profile.",
+  "blockers": "Senior-level experience required in ML/AI product management",
+  "skill_gaps": "machine learning strategy; AI foundations; product management; technical leadership",
+  "title": "Product Manager, AI Foundations",
+  "company": "Reddit",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/ping-identity-senior-customer-success-manager": {
+  "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-customer-success-manager",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior customer success role requiring 4+ years of experience in IT/cloud customer success, which completely misaligns with the candidate's junior finance background and experience level.",
+  "blockers": "Requires a minimum of 4 years of related experience in Customer Success / Experience; senior-level role.",
+  "skill_gaps": "Customer Success experience; SFDC; Gainsight; IT/cloud system implementation; identity management expertise",
+  "title": "Senior Customer Success Manager",
+  "company": "Ping Identity",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist": {
+  "url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required 6+ years of relevant indirect tax experience and deep knowledge of US state and local tax compliance.",
+  "blockers": "6+ years of relevant indirect tax experience required; deep knowledge of US state and local tax (SALT) required.",
+  "skill_gaps": "US indirect tax compliance; state tax controversy; US sales tax practice experience",
+  "title": "Indirect Tax Systems Specialist",
+  "company": "Stripe",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital-german-1": {
+  "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital-german-1",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a customer success, sales, and account management role focused on renewals, which completely misaligns with the candidate's background in accounting and finance.",
+  "blockers": "The role requires fluency in German, which is not mentioned in the candidate profile.",
+  "skill_gaps": "German language proficiency; SaaS renewals management; B2B sales and account management",
+  "title": "Customer Success Account Manager, Digital - German",
+  "company": "Samsara",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-compliance-operations": {
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-compliance-operations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior executive leadership role requiring extensive workforce management expertise, which drastically mismatches the candidate's entry-level profile.",
+  "blockers": "Requires a senior WFM leader with executive-level experience, whereas the candidate is an entry-level junior accountant.",
+  "skill_gaps": "workforce forecasting; capacity planning; WFM compliance operations; executive leadership",
+  "title": "Manager, WFM Compliance Operations",
+  "company": "Coinbase",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast": {
+  "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires a minimum of 5 years of related technical customer success experience, which far exceeds the candidate's experience level.",
+  "blockers": "5+ years experience required",
+  "skill_gaps": "customer success engineering; technical customer advocacy; telemetry infrastructure software",
+  "title": "Customer Success Engineer, Northeast",
+  "company": "Cribl",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-philadelphia": {
+  "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-philadelphia",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior enterprise software sales role requiring years of direct B2B tech hunting experience, which does not match the candidate's finance and junior accounting profile.",
+  "blockers": "3+ years of direct enterprise software sales experience required",
+  "skill_gaps": "enterprise software sales; cold prospecting; cybersecurity domain knowledge; quota-carrying sales experience; Salesforce",
+  "title": "Enterprise Account Executive (Philadelphia)",
+  "company": "Abnormal",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-mid-market-northeast-france-lille-area": {
+  "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-mid-market-northeast-france-lille-area",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires quota-carrying B2B tech sales experience in France and French-English bilingualism, none of which match the candidate's finance background.",
+  "blockers": "Requires proven tech sales experience and business fluency in French.",
+  "skill_gaps": "tech sales; B2B quota-carrying; Salesforce; French language skills",
+  "title": "Account Executive, Commercial / Mid-Market, Northeast France (Lille-area)",
+  "company": "Everpure",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai": {
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior-level UX and Product Design role focusing on ad measurement and data interfaces, which completely misaligns with the candidate's finance, accounting, and junior-level operational profile.",
+  "blockers": "Senior-level role requiring extensive product design experience and portfolio, which the candidate lacks.",
+  "skill_gaps": "Product design; UX/UI design; B2B advertising tools design; Figma/design systems; interaction design",
+  "title": "Sr. Product Designer - Measurement, Data, & AI",
+  "company": "Pinterest",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform": {
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior product marketing role focused on US tech infrastructure, completely unrelated to the candidate's background in accounting and finance.",
+  "blockers": "Senior product marketing role requiring deep technical infrastructure marketing experience, which the candidate lacks.",
+  "skill_gaps": "product marketing; developer relations; go-to-market strategy; pricing and packaging; competitive analysis",
+  "title": "Product Marketing Manager, Dropbox Platform",
+  "company": "Dropbox",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations": {
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires 5+ years of senior experience in Workforce Management and strategic leadership, which far exceeds the candidate's junior profile.",
+  "blockers": "5+ years in senior Workforce Management, Operations, or Strategic Workforce Planning roles",
+  "skill_gaps": "Senior workforce management; executive leadership; capacity planning for large CX operations",
+  "title": "Manager, WFM CX Operations",
+  "company": "Coinbase",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/cypher-consulting-europe/vp-of-operations-berlin-189819": {
+  "url": "https://www.arbeitnow.com/jobs/companies/cypher-consulting-europe/vp-of-operations-berlin-189819",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role is a senior executive VP of Operations position requiring extensive senior leadership experience, which far exceeds the candidate's junior profile.",
+  "blockers": "Requires senior executive experience as a VP of Operations or second-in-command to a COO, which the candidate lacks.",
+  "skill_gaps": "enterprise-wide transformation; regulatory leadership (BaFin, ECB); vendor ecosystem management; executive leadership",
+  "title": "VP of Operations",
+  "company": "Cypher Consulting Europe",
+  "source": "Arbeitnow",
+  "updated": "2026-12-02T18:49:50+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/loopario/werkstudent-it-administration-dortmund-304651": {
+  "url": "https://www.arbeitnow.com/jobs/companies/loopario/werkstudent-it-administration-dortmund-304651",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires enrollment in a specific IT degree program, physical presence in Dortmund, Germany, and strong German language skills, none of which match the candidate's profile.",
+  "blockers": "Required enrollment in an IT degree program; required physical presence in Dortmund, Germany; required German language skills",
+  "skill_gaps": "IT administration; Windows and macOS hardware management; Microsoft Intune; Apple Business Manager; networking and WLAN setup",
+  "title": "Werkstudent IT-Administration (m/w/d)",
+  "company": "Loopario",
+  "source": "Arbeitnow",
+  "updated": "2026-12-02T18:49:51+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement": {
+  "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role is a senior-level machine learning and software engineering management position requiring deep technical engineering leadership, which does not match the candidate's entry-level accounting and finance profile.",
+  "blockers": "Senior engineering management experience required; technical ML engineering background required.",
+  "skill_gaps": "machine learning infrastructure; data engineering; software engineering management; Python/coding; system architecture",
+  "title": "Senior Engineering Manager - Machine Learning Data Enablement",
+  "company": "Upstart",
+  "source": "We Work Remotely",
+  "updated": "2026-12-02T18:49:51+00:00"
+ },
+ "https://arbeitnow.com/jobs/companies/cypher-consulting-europe/director-of-customer-operations-berlin-395760": {
+  "url": "https://www.arbeitnow.com/jobs/companies/cypher-consulting-europe/director-of-customer-operations-berlin-395760",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires 15+ years of progressive leadership in retail banking customer service and must be based in Berlin, Germany, both of which the candidate lacks.",
+  "blockers": "Requires 15+ years of progressive leadership experience; requires residency and physical presence in Berlin, Germany.",
+  "skill_gaps": "Retail banking customer service leadership; contact centre operations management; regulatory fluency in German banking; executive stakeholder management",
+  "title": "Director of Customer Operations",
+  "company": "Cypher Consulting Europe",
+  "source": "Arbeitnow",
+  "updated": "2026-12-02T18:49:51+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411": {
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The job is for a Staff Product Designer in the US, which requires specialized UX/UI design experience and does not match the candidate's finance and accounting background.",
+  "blockers": "Candidate is not in the US; role requires professional product design experience which the candidate lacks.",
+  "skill_gaps": "UI/UX design; design systems; Figma; prototyping; mobile app design",
+  "title": "Staff Product Designer, Design Systems",
+  "company": "Luxury Presence",
+  "source": "RemoteOK",
+  "updated": "2026-12-02T18:49:51+00:00"
  }
 }

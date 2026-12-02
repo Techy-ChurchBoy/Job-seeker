@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-02T18:06+00:00",
+ "last_run": "2026-12-02T18:49+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
   "- himalayas: 20 fetched, 8 passed filter",
@@ -13,23 +13,22 @@
   "- workable: 0 fetched, 0 passed filter",
   "- smartyacad: 46 fetched, 19 passed filter",
   "- jooble: 0 fetched, 0 passed filter",
-  "- arbeitnow: 50 fetched, 12 passed filter",
+  "- arbeitnow: 50 fetched, 14 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 38 passed filter",
+  "- weworkremotely: 100 fetched, 44 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
   "  - Greenhouse Moniepoint: 72 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
   "  - Dixcover Hub: opened 12 linked pages",
-  "- jooble errors (1). First: HTTPSConnectionPool(host='jooble.org', port=443): Read timed out. (read timeout=30)",
-  "- 29 jobs older than 30 days skipped",
-  "- 47 new jobs sent to scoring",
+  "- 27 jobs older than 30 days skipped",
+  "- 29 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 85: Transaction Processing Officer at Moniepoint. Blockers: none",
-  "  - 75: E-Business Control Officer at Moniepoint. Blockers: none",
-  "  - 65: Associate, Content Compliance (US Hours) at Third Bridge. Blockers: none",
-  "  - 60: Project Coordinator at Commence. Blockers: none",
-  "  - 55: Payroll Coordinator (Freelance/Part-time) at Who Gives A Crap. Blockers: none"
+  "  - 75: Product Operations Intern, Rewards at Sezzle. Blockers: none",
+  "  - 75: Product Operations Intern, Rewards at Sezzle. Blockers: none",
+  "  - 35: Internal Controls Specialist II at Affirm. Blockers: 2-4 years of professional experience in internal or external audit",
+  "  - 25: Partner Strategy Analyst at Zscaler. Blockers: US location requirement for a remote US-headquartered role; lacks senior partner program and channel incentive management experience.",
+  "  - 15: Customer Success Account Manager, Digital - German at Samsara. Blockers: German language proficiency required"
  ],
  "report": {
   "sources": [
@@ -109,7 +108,7 @@
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 12
+    "passed": 14
    },
    {
     "name": "themuse",
@@ -121,7 +120,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 38
+    "passed": 44
    },
    {
     "name": "web_search_jobs",
@@ -130,8 +129,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 47,
-  "scored": 47,
+  "new_to_score": 29,
+  "scored": 29,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
@@ -139,8 +138,15 @@
   ]
  },
  "drafts": {
-  "written": 8,
+  "written": 2,
   "failed": 0,
   "waiting": 0
+ },
+ "emails": {
+  "sent": 1,
+  "eligible": 1,
+  "names": [
+   "Project Coordinator at Commence"
+  ]
  }
 }
