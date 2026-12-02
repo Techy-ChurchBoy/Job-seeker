@@ -1,34 +1,35 @@
 {
- "last_run": "2026-12-02T06:55+00:00",
+ "last_run": "2026-12-02T18:06+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 4 passed filter",
-  "- workingnomads: 36 fetched, 11 passed filter",
-  "- jobicy: 50 fetched, 43 passed filter",
-  "- remoteok: 100 fetched, 43 passed filter",
-  "- greenhouse: 75 fetched, 38 passed filter",
+  "- himalayas: 20 fetched, 8 passed filter",
+  "- workingnomads: 38 fetched, 13 passed filter",
+  "- jobicy: 50 fetched, 44 passed filter",
+  "- remoteok: 100 fetched, 47 passed filter",
+  "- greenhouse: 72 fetched, 35 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
-  "- smartyacad: 48 fetched, 21 passed filter",
-  "- jooble: 487 fetched, 416 passed filter",
-  "- arbeitnow: 50 fetched, 18 passed filter",
+  "- smartyacad: 46 fetched, 19 passed filter",
+  "- jooble: 0 fetched, 0 passed filter",
+  "- arbeitnow: 50 fetched, 12 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 49 passed filter",
+  "- weworkremotely: 100 fetched, 38 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
-  "  - Greenhouse Moniepoint: 75 jobs",
+  "  - Greenhouse Moniepoint: 72 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
-  "  - Dixcover Hub: opened 11 linked pages",
-  "- 65 jobs older than 30 days skipped",
-  "- 80 new jobs sent to scoring",
+  "  - Dixcover Hub: opened 12 linked pages",
+  "- jooble errors (1). First: HTTPSConnectionPool(host='jooble.org', port=443): Read timed out. (read timeout=30)",
+  "- 29 jobs older than 30 days skipped",
+  "- 47 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 65: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
-  "  - 45: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
-  "  - 25: Remote Business Tax Accountant at Intuit. Blockers: US tax preparation expertise and US residency/authorization required.",
-  "  - 25: Provider Experience Associate at Modern Health. Blockers: none",
-  "  - 20: Strategic Finance Analyst Expert at Ethos. Blockers: Senior or expert level experience required"
+  "  - 85: Transaction Processing Officer at Moniepoint. Blockers: none",
+  "  - 75: E-Business Control Officer at Moniepoint. Blockers: none",
+  "  - 65: Associate, Content Compliance (US Hours) at Third Bridge. Blockers: none",
+  "  - 60: Project Coordinator at Commence. Blockers: none",
+  "  - 55: Payroll Coordinator (Freelance/Part-time) at Who Gives A Crap. Blockers: none"
  ],
  "report": {
   "sources": [
@@ -42,31 +43,31 @@
     "name": "himalayas",
     "ok": true,
     "fetched": 20,
-    "passed": 4
+    "passed": 8
    },
    {
     "name": "workingnomads",
     "ok": true,
-    "fetched": 36,
-    "passed": 11
+    "fetched": 38,
+    "passed": 13
    },
    {
     "name": "jobicy",
     "ok": true,
     "fetched": 50,
-    "passed": 43
+    "passed": 44
    },
    {
     "name": "remoteok",
     "ok": true,
     "fetched": 100,
-    "passed": 43
+    "passed": 47
    },
    {
     "name": "greenhouse",
     "ok": true,
-    "fetched": 75,
-    "passed": 38
+    "fetched": 72,
+    "passed": 35
    },
    {
     "name": "lever",
@@ -95,20 +96,20 @@
    {
     "name": "smartyacad",
     "ok": true,
-    "fetched": 48,
-    "passed": 21
+    "fetched": 46,
+    "passed": 19
    },
    {
     "name": "jooble",
     "ok": true,
-    "fetched": 487,
-    "passed": 416
+    "fetched": 0,
+    "passed": 0
    },
    {
     "name": "arbeitnow",
     "ok": true,
     "fetched": 50,
-    "passed": 18
+    "passed": 12
    },
    {
     "name": "themuse",
@@ -120,7 +121,7 @@
     "name": "weworkremotely",
     "ok": true,
     "fetched": 100,
-    "passed": 49
+    "passed": 38
    },
    {
     "name": "web_search_jobs",
@@ -129,8 +130,8 @@
     "passed": 0
    }
   ],
-  "new_to_score": 80,
-  "scored": 80,
+  "new_to_score": 47,
+  "scored": 47,
   "scoring_failed": 0,
   "boards_failed": [
    "Greenhouse Flutterwave: FAILED ('jobs')",
@@ -138,13 +139,8 @@
   ]
  },
  "drafts": {
-  "written": 3,
+  "written": 8,
   "failed": 0,
   "waiting": 0
- },
- "emails": {
-  "sent": 0,
-  "eligible": 0,
-  "names": []
  }
 }

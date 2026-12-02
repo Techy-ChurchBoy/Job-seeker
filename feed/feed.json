@@ -1,14 +1,13 @@
 {
- "generated": "2026-12-02 06:57 UTC",
+ "generated": "2026-12-02 18:09 UTC",
  "report": [
-  "Last run: 2026-12-02T06:55+00:00 UTC.",
-  "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 645 matched your skills.",
+  "Last run: 2026-12-02T18:06+00:00 UTC.",
+  "The search checked 16 job sources and 15 responded. It found 492 postings in total, and 218 matched your skills.",
   "These sources could not be reached: themuse.",
-  "80 postings were scored against your CV this run.",
+  "47 postings were scored against your CV this run.",
   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-  "3 cover letters were written.",
-  "No application emails were sent this run.",
-  "Overall, 122 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  "8 cover letters were written.",
+  "Overall, 129 postings meet the score rules (40 or more, no blockers). 12 of them list a contact address the bot can email; the rest need the application link."
  ],
  "batches": [],
  "tracker": [],
@@ -16,25 +15,25 @@
   "processes": [
    {
     "process": "scoring",
-    "today": 243,
-    "week": 2249,
+    "today": 290,
+    "week": 2221,
     "limited": 4,
-    "overloaded": 96,
-    "tokens_in": 2521091,
-    "tokens_out": 182517
+    "overloaded": 59,
+    "tokens_in": 2533576,
+    "tokens_out": 183263
    },
    {
     "process": "letters",
-    "today": 20,
-    "week": 178,
+    "today": 28,
+    "week": 171,
     "limited": 0,
-    "overloaded": 31,
-    "tokens_in": 268595,
-    "tokens_out": 126271
+    "overloaded": 16,
+    "tokens_in": 285139,
+    "tokens_out": 132890
    },
    {
     "process": "web_search",
-    "today": 12,
+    "today": 16,
     "week": 164,
     "limited": 164,
     "overloaded": 0,
@@ -339,6 +338,16 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054896101",
    "letter": "Dear Hiring Manager,\n\nMoniepoint's mission to enable financial happiness for millions requires rigorous daily oversight, making the Resident Internal Control Officer role a vital match for my background in accounting controls and transaction verification. My recent experience in the Bursary Department of the Nigerian College of Aviation Technology involved maintaining strict cash and payment records, investigating variances, and supporting audit readiness.\n\nDuring my time at NCAT, I regularly reconciled receipt and payment records, reviewed transaction documentation, and investigated inter-departmental variances to resolve discrepancies. I also prepared journal postings and assisted with month-end close activities, ensuring that financial records remained accurate and properly supported. Furthermore, my proficiency in accounting software like QuickBooks and Microsoft Dynamics 365 Business Central has strengthened my ability to review ledger activity and maintain structured accounting records.\n\nWhile my background is rooted in management accounting and general ledger processes rather than direct fintech branch controls, my strong foundation in double-entry bookkeeping, transaction coding, and financial controls equips me to adapt quickly to monitoring branch transaction integrity and enforcing operational policies.\n\nI welcome the opportunity to discuss how my control experience can support your branch operations, and my CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit: Moderate fit because the candidate has strong foundational experience in reconciliations, transaction verification, and internal record controls from their accounting background, though direct fintech branch control experience is limited.\nGap: Direct experience in physical vault counting, teller till balancing, and on-site branch cash management within a fintech or banking environment.\nGap: Experience specifically enforcing dual-control and key custody protocols in a commercial banking branch setting.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Transaction Processing Officer",
+   "company": "Moniepoint",
+   "score": 85,
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5056950101",
+   "letter": "Dear Hiring Manager,\n\nManaging bulk uploads, daily transaction processing, and precise reconciliations at scale is precisely what drew me to the Transaction Processing Officer role at Moniepoint. Maintaining accurate payment records and ensuring strict adherence to control procedures are central priorities for my daily accounting practice.\n\nDuring my recent tenure in the Bursary Department at the Nigerian College of Aviation Technology, I regularly processed internally generated revenue transactions while ensuring that documentation and authorizations met required standards. I also managed daily receipt and payment records across multiple streams, systematically investigating inter-departmental variances and following reconciliation items through to full resolution. My practical grounding in double-entry bookkeeping, combined with hands-on proficiency in platforms such as Microsoft Dynamics 365 Business Central and QuickBooks, ensures I am well-equipped to handle high-volume financial data and batch uploads accurately.\n\nI look forward to discussing how my attention to detail and structured approach to exception handling can support your operations. My CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Strong, because the candidate has direct practical experience in transaction processing, revenue record management, and daily reconciliations from a bursary environment, alongside strong software and Excel skills.\nGap: None.",
    "handled": false,
    "requirements": []
   },
@@ -743,6 +752,16 @@
    "requirements": []
   },
   {
+   "title": "E-Business Control Officer",
+   "company": "Moniepoint",
+   "score": 75,
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4378144101",
+   "letter": "Dear Hiring Manager,\n\nProtecting digital payment platforms and transaction processing systems at Moniepoint requires meticulous oversight of electronic channel reconciliations and operational risks. The Ebusiness Control Specialist position offers an exciting opportunity to apply structured financial controls to Africa's largest merchant acquirer.\n\nDuring my time in the Bursary Department at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I regularly investigated inter-departmental account variances, traced discrepancies to supporting documents, and followed reconciliation items through to resolution. Furthermore, my proficiency in QuickBooks, Microsoft Dynamics 365 Business Central, Sage, and advanced Excel has equipped me to review transaction details and support audit trails effectively.\n\nI look forward to the possibility of discussing how my background in accounting controls and reconciliation can support your team. My detailed CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, because the candidate brings solid transactional reconciliation and control documentation experience from an institutional bursary environment, though direct e-business or electronic payment gateway control experience is limited.\nGap: Direct professional experience in e-business control, card switching platforms, or API integration testing within a digital financial institution.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "State Inventory Officer (Adamawa)",
    "company": "Moniepoint",
    "score": 75,
@@ -873,6 +892,16 @@
    "requirements": []
   },
   {
+   "title": "Associate, Content Compliance (US Hours)",
+   "company": "Third Bridge",
+   "score": 65,
+   "url": "https://weworkremotely.com/remote-jobs/third-bridge-associate-content-compliance-us-hours",
+   "letter": "Dear Hiring Manager,\n\nReviewing interview transcripts for sensitive financial content requires the same meticulous attention to detail that I applied during my time in the Bursary Department at the Nigerian College of Aviation Technology. The Associate, Content Compliance role at Third Bridge calls for sharp risk mitigation and the ability to interpret complex financial concepts through a compliance lens.\n\nDuring my accounting degree at Obafemi Awolowo University and my subsequent practical work, I developed a strong foundation in reviewing transaction details, documentation and financial records against strict internal policies. While processing internally generated revenue and reconciling multi-stream accounts, I routinely investigated discrepancies and checked source documents to ensure total accuracy and reliable audit trails. My familiarity with general ledger workflows and financial reporting ensures I can comfortably interpret the financial concepts discussed in expert interviews.\n\nWhile my professional background is rooted in accounting rather than dedicated compliance, the rigorous document reviews, audit preparation and process controls from my experience translate directly to risk identification. I am well accustomed to spotting nuanced documentation issues and coordinating closely with colleagues to resolve them.\n\nI would welcome the opportunity to discuss how my financial literacy and detail orientation can support your content team. My CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate fit, because the candidate brings strong financial literacy, document review skills, and attention to detail, though formal regulatory compliance experience is limited.\nGap: Previous compliance experience within the financial services sector is preferred but not strictly required.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Accounting Assistant",
    "company": "ACO, Inc.",
    "score": 65,
@@ -909,6 +938,16 @@
    "url": "https://jobicy.com/jobs/163856-financial-analyst-6",
    "letter": "Dear Hiring Manager,\n\nSupporting the financial operations of clinical trials at Cogstate requires precision in forecasting, contract pricing, and project tracking. This Financial Analyst role is a strong match for my background in maintaining accurate financial records and supporting month-end reporting.\n\nDuring my recent accounting experience at the Nigerian College of Aviation Technology, I managed receipt and payment records, investigated account variances, and prepared journal postings for month-end close. I also compiled supporting schedules for audit reviews and used software like Microsoft Dynamics 365 and QuickBooks to maintain structured financial data. My Bachelor of Science in Accounting from Obafemi Awolowo University provided me with a solid foundation in corporate finance and financial reporting, which I apply to every task.\n\nWhile I have not worked directly with Oracle NetSuite, my advanced Excel skills and hands-on experience with multiple accounting systems mean I adapt quickly to new platforms. I am eager to bring my diligence and analytical skills to the Clinical Trials Finance Team.\n\nI would welcome the opportunity to discuss how my background aligns with your needs, and my resume is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Fit: Moderate fit, as the candidate brings strong general ledger, reconciliation, and reporting experience but lacks direct experience in clinical trial pricing, contract management, and Oracle NetSuite.\nGap: No direct experience with clinical trials finance, customer proposal pricing, or RFP management.\nGap: No prior experience with Oracle NetSuite.\nBlocker: The job requires specific experience in clinical trials finance and project forecasting that exceeds an entry-level candidate's 11-month background.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Project Coordinator",
+   "company": "Commence",
+   "score": 60,
+   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator",
+   "letter": "Dear Hiring Manager,\n\nEffective remote project coordination requires meticulous attention to operational detail, structured documentation, and proactive follow-through to keep distributed workstreams aligned. The Project Coordinator position at Commence stands out because it relies heavily on maintaining rigorous ticket hygiene, organising project records, and supporting smooth delivery workflows.\n\nDuring my recent tenure in the Bursary Department at the Nigerian College of Aviation Technology, I built strong organisational routines by managing financial records, investigating discrepancies, and compiling detailed supporting documentation for internal and external reviews. My leadership experience as General Secretary for the NCCF Zaria Zone further honed my ability to maintain clear records, administer formal correspondence, and track action items to ensure administrative continuity. Additionally, my background in accounting has made me comfortable using structured software tools, reviewing detailed logs, and keeping administrative processes visible and accountable.\n\nWhile my primary professional background is in finance rather than software engineering project management, my administrative training, strong documentation habits, and focus on process accuracy translate directly to keeping project boards current and meetings productive. I am eager to bring this same operational discipline to your delivery organisation.\n\nI welcome the opportunity to discuss how my administrative experience can support your project managers. My curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Moderate fit, as the candidate possesses strong administrative, documentation, and coordination skills from accounting and leadership roles, though lacks direct Jira experience.\nGap: Experience using Jira and managing ticket boards.\nGap: Operating within a federal government contracting environment.",
    "handled": false,
    "requirements": []
   },
@@ -1013,6 +1052,16 @@
    "requirements": []
   },
   {
+   "title": "AB Microfinance Bank Graduate Trainee Programme 2026",
+   "company": "Dixcover Hub listing",
+   "score": 55,
+   "url": "https://jobs.smartyacad.com/ab-microfinance-bank-graduate-trainee-programme-2026/",
+   "letter": "Dear Hiring Manager,\n\nSupporting microfinance clients and facilitating access to affordable loans through the AB Microfinance Bank Graduate Trainee Programme 2026 aligns closely with my background in accounting and financial services. My recent experience in the Bursary Department of the Nigerian College of Aviation Technology involved managing financial transactions, reviewing records, and assisting customers with payment enquiries.\n\nDuring my National Youth Service Corps placement, I maintained and reconciled receipt and payment records across multiple revenue streams to ensure accuracy. I am comfortable navigating accounting software such as QuickBooks and Microsoft Dynamics 365 Business Central, which supports my readiness for structured banking operations. Furthermore, my B.Sc. in Accounting from Obafemi Awolowo University provided a solid foundation in double-entry bookkeeping, financial controls, and reporting.\n\nI look forward to discussing how my attention to detail and practical financial experience can support your team in delivering reliable banking services.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Strong, because the candidate possesses a relevant accounting degree and practical experience in financial transactions, record-keeping, and customer enquiry resolution.\nGap: None.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Staff Accountant",
    "company": "junipersquare",
    "score": 55,
@@ -1089,6 +1138,16 @@
    "url": "https://jooble.org/jdp/7307761238579440469",
    "letter": "Dear Hiring Manager,\n\nThe Staff Accountant - General Accounting role at Earthlight Technologies LLC aligns closely with my background in managing general ledger activities, accurate transaction coding, and financial documentation. Ensuring every financial transaction is properly recorded and documented is a challenge I am well prepared to undertake.\n\nDuring my recent service year at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across multiple revenue streams. I regularly prepared journal postings, supported month-end close activities, and investigated inter-departmental account variances to ensure reliable financial records. In addition, my practical experience using QuickBooks, Microsoft Dynamics 365 Business Central, Zoho Books, and Sage enables me to navigate accounting workflows and general ledger tasks with confidence.\n\nHaving earned my degree in accounting from Obafemi Awolowo University, I bring a strong theoretical foundation in double-entry bookkeeping, accruals, and financial reporting. My technical skills in advanced Excel further allow me to organise supporting schedules and maintain clear audit trails for every transaction.\n\nI welcome the opportunity to discuss how my general accounting background can support your team. My detailed curriculum vitae is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
    "notes": "Strong fit, because the candidate has direct experience handling general ledger activities, journal entries, account reconciliations, and financial documentation using standard accounting software.\nGap: The job description is brief, but no specific technical gaps are evident from the provided requirements.",
+   "handled": false,
+   "requirements": []
+  },
+  {
+   "title": "Payroll Coordinator (Freelance/Part-time)",
+   "company": "Who Gives A Crap",
+   "score": 55,
+   "url": "https://jobicy.com/jobs/165418-payroll-coordinator-freelance-part-time",
+   "letter": "Dear Hiring Manager,\n\nSupporting payroll operations for your Philippines hub through careful invoice checks and clean file collation at Who Gives A Crap is an exciting opportunity that matches my administrative strengths. Managing financial data with high accuracy is a core focus of my accounting background.\n\nDuring my recent finance role at the Nigerian College of Aviation Technology, I regularly maintained and reconciled payment records, investigated variances and compiled supporting schedules for review. I am accustomed to reviewing transaction documentation meticulously, ensuring that discrepancies are chased down and resolved before deadlines. My proficiency in advanced Excel and financial systems allows me to organise and structure financial data neatly for team leads.\n\nWhile my practical experience is rooted in general accounting rather than dedicated payroll administration, my strong foundation in transaction processing and reconciliation transfers directly to checking invoices and maintaining trackers. I am quick to adapt to new administrative workflows and take pride in catching small errors before they cause issues.\n\nI would welcome the chance to discuss how my organisational skills can support your finance team. My complete CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Fit: Strong, because the candidate has solid experience in transaction processing, reconciliations, advanced Excel, and chasing discrepancies, which directly match the finance-side admin needs of the role.\nGap: The candidate has general accounting experience rather than specific payroll administration experience.",
    "handled": false,
    "requirements": []
   },
@@ -1763,6 +1822,16 @@
    "requirements": []
   },
   {
+   "title": "Collections Analyst / English / French / Hybrid",
+   "company": "Iron Mountain",
+   "score": 45,
+   "url": "https://weworkremotely.com/remote-jobs/iron-mountain-collections-analyst-english-french-hybrid",
+   "letter": "Dear Hiring Manager,\n\nManaging overdue accounts and resolving billing queries effectively is at the heart of the Collections Analyst / English / French / Hybrid role at Iron Mountain. My background in accounting and finance positions me well to support your team in minimising delinquency rates and maintaining accurate financial records.\n\nDuring my time at the Nigerian College of Aviation Technology, I maintained and reconciled receipt and payment records across various revenue streams. I regularly investigated account variances, traced discrepancies to supporting documents, and followed items through to resolution. Furthermore, I responded to payment and account enquiries by checking records and coordinating follow-up actions, which aligns closely with your need for proactive customer service and dispute resolution. My practical use of enterprise software such as Microsoft Dynamics 365 Business Central, QuickBooks, and Sage ensures I am comfortable navigating detailed financial systems and maintaining structured transaction data.\n\nWhile the role mentions French proficiency, which is not highlighted in my background, my strong foundation in communication, customer enquiry handling, and financial administration allows me to adapt quickly to structured multi-channel support tasks.\n\nI welcome the opportunity to discuss how my reconciliation and administrative experience can support your collections team. Please find my curriculum vitae attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit, as the candidate possesses strong reconciliation, inquiry resolution, and accounting software skills matching collections work, but lacks explicit mention of French language proficiency.\nGap: French language proficiency.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Diageo Business Support Coordinator Graduate Program 2026",
    "company": "Dixcover Hub listing",
    "score": 45,
@@ -2023,6 +2092,16 @@
    "requirements": []
   },
   {
+   "title": "Sundry Foods Restaurant Management Trainee Program 2027",
+   "company": "Dixcover Hub listing",
+   "score": 40,
+   "url": "https://jobs.smartyacad.com/sundry-foods-restaurant-management-trainee-program-2027/",
+   "letter": "Dear Hiring Manager,\n\nAssisting a Restaurant Manager in the proper and profitable running of assigned branches within the Sundry Foods Restaurant Management Trainee Program 2027 requires strong analytical skills and meticulous financial control. Coordinating daily transactions and maintaining accurate records at the Nigerian College of Aviation Technology built the exact problem-solving abilities needed to support retail operations.\n\nDuring my recent national service in the Bursary Department, I managed and reconciled revenue streams, processed internally generated revenue, and investigated account variances. My accounting background from Obafemi Awolowo University, combined with hands-on proficiency in Microsoft Dynamics 365 Business Central and QuickBooks, ensures I can handle operational figures and administrative tasks with precision. Working in a busy institutional setting taught me how to trace discrepancies, support month-end close schedules, and maintain clear audit trails while responding calmly to staff enquiries.\n\nWhile my academic training is in accounting rather than retail management, my quantitative background, attention to detail, and experience in structured record-keeping translate directly to monitoring stock, revenue, and store profitability. I am eager to bring my organisational habits and financial discipline to your organisation.\n\nI would welcome the opportunity to discuss how my background supports your management trainee programme. My CV is attached for your review.\n\nYours sincerely,\n[FULL NAME]\n[PHONE] | [EMAIL]",
+   "notes": "Moderate fit due to a strong analytical and numerical background that aligns with management trainee requirements, though experience is in finance rather than retail.\nGap: The candidate's practical experience is in an institutional bursary rather than a retail environment.\nGap: No prior formal management or supervisory experience in a commercial store setting.",
+   "handled": false,
+   "requirements": []
+  },
+  {
    "title": "Accounting Clerk",
    "company": "Rocket Steel Buildings Canada",
    "score": 40,
@@ -2166,41 +2245,42 @@
  "replies": [],
  "replies_hidden": true,
  "paused": false,
- "last_run": "2026-12-02T06:55+00:00",
+ "last_run": "2026-12-02T18:06+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
-  "- himalayas: 20 fetched, 4 passed filter",
-  "- workingnomads: 36 fetched, 11 passed filter",
-  "- jobicy: 50 fetched, 43 passed filter",
-  "- remoteok: 100 fetched, 43 passed filter",
-  "- greenhouse: 75 fetched, 38 passed filter",
+  "- himalayas: 20 fetched, 8 passed filter",
+  "- workingnomads: 38 fetched, 13 passed filter",
+  "- jobicy: 50 fetched, 44 passed filter",
+  "- remoteok: 100 fetched, 47 passed filter",
+  "- greenhouse: 72 fetched, 35 passed filter",
   "- lever: 0 fetched, 0 passed filter",
   "- ashby: 0 fetched, 0 passed filter",
   "- smartrecruiters: 0 fetched, 0 passed filter",
   "- workable: 0 fetched, 0 passed filter",
-  "- smartyacad: 48 fetched, 21 passed filter",
-  "- jooble: 487 fetched, 416 passed filter",
-  "- arbeitnow: 50 fetched, 18 passed filter",
+  "- smartyacad: 46 fetched, 19 passed filter",
+  "- jooble: 0 fetched, 0 passed filter",
+  "- arbeitnow: 50 fetched, 12 passed filter",
   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
-  "- weworkremotely: 100 fetched, 49 passed filter",
+  "- weworkremotely: 100 fetched, 38 passed filter",
   "- web_search_jobs: 0 fetched, 0 passed filter",
-  "  - Greenhouse Moniepoint: 75 jobs",
+  "  - Greenhouse Moniepoint: 72 jobs",
   "  - Greenhouse Flutterwave: FAILED ('jobs')",
   "  - Greenhouse Andela: FAILED ('jobs')",
-  "  - Dixcover Hub: opened 11 linked pages",
-  "- 65 jobs older than 30 days skipped",
-  "- 80 new jobs sent to scoring",
+  "  - Dixcover Hub: opened 12 linked pages",
+  "- jooble errors (1). First: HTTPSConnectionPool(host='jooble.org', port=443): Read timed out. (read timeout=30)",
+  "- 29 jobs older than 30 days skipped",
+  "- 47 new jobs sent to scoring",
   "- Top scores (threshold is 55):",
-  "  - 65: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
-  "  - 45: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
-  "  - 25: Remote Business Tax Accountant at Intuit. Blockers: US tax preparation expertise and US residency/authorization required.",
-  "  - 25: Provider Experience Associate at Modern Health. Blockers: none",
-  "  - 20: Strategic Finance Analyst Expert at Ethos. Blockers: Senior or expert level experience required"
+  "  - 85: Transaction Processing Officer at Moniepoint. Blockers: none",
+  "  - 75: E-Business Control Officer at Moniepoint. Blockers: none",
+  "  - 65: Associate, Content Compliance (US Hours) at Third Bridge. Blockers: none",
+  "  - 60: Project Coordinator at Commence. Blockers: none",
+  "  - 55: Payroll Coordinator (Freelance/Part-time) at Who Gives A Crap. Blockers: none"
  ],
  "stats": {
-  "jobs_scored": 2846,
-  "strong": 210,
-  "drafts": 204,
+  "jobs_scored": 2893,
+  "strong": 218,
+  "drafts": 212,
   "sent_today": 0,
   "sent_total": 14
  },
@@ -2234,7 +2314,7 @@
   },
   {
    "skill": "Python",
-   "count": 113,
+   "count": 114,
    "examples": [
     "Financial Analyst at CertiK",
     "Product Data Intern at Sezzle",
@@ -2252,7 +2332,7 @@
   },
   {
    "skill": "Enterprise Sales",
-   "count": 78,
+   "count": 80,
    "examples": [
     "Customer Success Manager – Enterprise (m/w/d) at Stackfuel",
     "Strategic Account Executive 7 at Wrike",
@@ -2287,6 +2367,15 @@
    ]
   },
   {
+   "skill": "German Language Proficiency",
+   "count": 58,
+   "examples": [
+    "Interne Projekt- und Prozessanalyse (m/w/d) at S-Akquise GmbH",
+    "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH",
+    "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH"
+   ]
+  },
+  {
    "skill": "Us Gaap",
    "count": 57,
    "examples": [
@@ -2296,12 +2385,12 @@
    ]
   },
   {
-   "skill": "German Language Proficiency",
+   "skill": "Salesforce",
    "count": 57,
    "examples": [
-    "Interne Projekt- und Prozessanalyse (m/w/d) at S-Akquise GmbH",
-    "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH",
-    "Werkstudent / Praktikant (m/w/d) – Product Management, Operations & International Expansion at Strive Nutrition GmbH"
+    "Sales Operations Analyst at Ping Identity",
+    "Marketing Operations Manager at Dropbox",
+    "Payroll Specialist at Invisible Technologies"
    ]
   },
   {
@@ -2320,15 +2409,6 @@
     "Remote Business Tax Accountant at Intuit",
     "Remote Business Tax Expert at Intuit",
     "Tax Accountant at CFS"
-   ]
-  },
-  {
-   "skill": "Salesforce",
-   "count": 53,
-   "examples": [
-    "Sales Operations Analyst at Ping Identity",
-    "Marketing Operations Manager at Dropbox",
-    "Payroll Specialist at Invisible Technologies"
    ]
   },
   {
@@ -2910,6 +2990,24 @@
    "drafted": true,
    "pdf": "galileo-staff-accountant-30-hours-week-e7c97aea",
    "recent": false
+  },
+  {
+   "score": 85,
+   "title": "Transaction Processing Officer",
+   "company": "Moniepoint",
+   "location": "Remote",
+   "source": "Greenhouse:Moniepoint",
+   "reason": "The role perfectly matches the candidate's fintech operations and transaction reconciliation background, utilizing advanced Excel and financial controls.",
+   "blockers": "",
+   "gaps": [
+    "NIBSS",
+    "NEFT",
+    "RTGS platform experience"
+   ],
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5056950101",
+   "drafted": true,
+   "pdf": "moniepoint-transaction-processing-office-9ae63103",
+   "recent": true
   },
   {
    "score": 75,
@@ -3727,6 +3825,24 @@
    "recent": false
   },
   {
+   "score": 75,
+   "title": "E-Business Control Officer",
+   "company": "Moniepoint",
+   "location": "Remote, Nigeria",
+   "source": "Greenhouse:Moniepoint",
+   "reason": "The candidate has strong relevant accounting experience in reconciliations, journal postings, and process review that transfers well to this e-business control role in the fintech sector.",
+   "blockers": "",
+   "gaps": [
+    "e-payment regulations",
+    "digital risk management",
+    "payment channel architectures"
+   ],
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4378144101",
+   "drafted": true,
+   "pdf": "moniepoint-e-business-control-officer-459db016",
+   "recent": true
+  },
+  {
    "score": 70,
    "title": "Product Management Intern",
    "company": "Sezzle",
@@ -3858,6 +3974,23 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards",
    "drafted": true,
    "pdf": "sezzle-product-manager-intern-shopx-rewa-e6ad60d8",
+   "recent": false
+  },
+  {
+   "score": 65,
+   "title": "Associate, Content Compliance (US Hours)",
+   "company": "Third Bridge",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate's Bachelor's degree in Accounting, financial literacy, and attention to detail provide a solid foundation for reviewing financial content and assessing regulatory risks in this compliance role.",
+   "blockers": "",
+   "gaps": [
+    "prior compliance experience",
+    "regulatory compliance framework knowledge"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/third-bridge-associate-content-compliance-us-hours",
+   "drafted": true,
+   "pdf": "third-bridge-associate-content-complianc-2537fe07",
    "recent": true
   },
   {
@@ -3877,6 +4010,24 @@
    "drafted": true,
    "pdf": "cogstate-financial-analyst-a412cb8d",
    "recent": false
+  },
+  {
+   "score": 60,
+   "title": "Project Coordinator",
+   "company": "Commence",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The remote project coordinator role fits the candidate's administrative, workflow management, and documentation skills well, though it lacks a direct finance focus.",
+   "blockers": "",
+   "gaps": [
+    "Jira",
+    "SharePoint",
+    "federal government contracting experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator",
+   "drafted": true,
+   "pdf": "commence-project-coordinator-b7c3f406",
+   "recent": true
   },
   {
    "score": 55,
@@ -4196,6 +4347,41 @@
    "drafted": true,
    "pdf": "mason-financial-analyst-accountant-7a4c0f68",
    "recent": false
+  },
+  {
+   "score": 55,
+   "title": "AB Microfinance Bank Graduate Trainee Programme 2026",
+   "company": "Dixcover Hub listing",
+   "location": "",
+   "source": "Dixcover Hub",
+   "reason": "The job is a graduate trainee programme in a microfinance bank matching the candidate's degree and entry-level status, but the specific tracks (loan officer, client adviser, cashier) lean more toward sales and operations rather than core finance.",
+   "blockers": "",
+   "gaps": [
+    "credit operations",
+    "customer relationship management",
+    "cash handling"
+   ],
+   "url": "https://jobs.smartyacad.com/ab-microfinance-bank-graduate-trainee-programme-2026/",
+   "drafted": true,
+   "pdf": "dixcover-hub-listing-ab-microfinance-ban-c3f992a9",
+   "recent": true
+  },
+  {
+   "score": 55,
+   "title": "Payroll Coordinator (Freelance/Part-time)",
+   "company": "Who Gives A Crap",
+   "location": "Philippines",
+   "source": "Jobicy",
+   "reason": "The role involves finance-side payroll administration and Excel data collation which fits the candidate's junior accounting experience, but it is freelance/part-time and based in the Philippines.",
+   "blockers": "",
+   "gaps": [
+    "payroll experience",
+    "Google Sheets"
+   ],
+   "url": "https://jobicy.com/jobs/165418-payroll-coordinator-freelance-part-time",
+   "drafted": true,
+   "pdf": "who-gives-a-crap-payroll-coordinator-fre-2e6b2898",
+   "recent": true
   },
   {
    "score": 50,
@@ -5752,6 +5938,24 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards-1",
    "drafted": true,
    "pdf": "sezzle-product-manager-intern-shopx-rewa-79f11f55",
+   "recent": false
+  },
+  {
+   "score": 45,
+   "title": "Collections Analyst / English / French / Hybrid",
+   "company": "Iron Mountain",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job involves accounts receivable and collections which align with financial operations, but it requires bilingual proficiency in English and French and previous customer service or collections experience that exceeds the candidate's background.",
+   "blockers": "French language proficiency required",
+   "gaps": [
+    "French language",
+    "Oracle",
+    "collections experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/iron-mountain-collections-analyst-english-french-hybrid",
+   "drafted": true,
+   "pdf": "iron-mountain-collections-analyst-englis-6ab73352",
    "recent": true
   },
   {
@@ -5988,6 +6192,24 @@
    "drafted": true,
    "pdf": "aco-inc-accounting-assistant-6ebf659d",
    "recent": false
+  },
+  {
+   "score": 40,
+   "title": "Sundry Foods Restaurant Management Trainee Program 2027",
+   "company": "Dixcover Hub listing",
+   "location": "",
+   "source": "Dixcover Hub",
+   "reason": "The candidate is a qualified graduate seeking career opportunities, but this restaurant management trainee role is focused on retail and hospitality operations rather than accounting and finance.",
+   "blockers": "",
+   "gaps": [
+    "retail management",
+    "restaurant operations",
+    "hospitality industry experience"
+   ],
+   "url": "https://jobs.smartyacad.com/sundry-foods-restaurant-management-trainee-program-2027/",
+   "drafted": true,
+   "pdf": "dixcover-hub-listing-sundry-foods-restau-d9870764",
+   "recent": true
   },
   {
    "score": 35,
@@ -7749,7 +7971,7 @@
    "url": "https://weworkremotely.com/remote-jobs/modern-health-provider-experience-associate",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 25,
@@ -7765,6 +7987,24 @@
     "books to tax accounting entries"
    ],
    "url": "https://jooble.org/jdp/-2844330196627161071",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 25,
+   "title": "Project Coordinator",
+   "company": "Symbotic",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The candidate matches the bachelor's degree requirement, but the role requires US location and 2+ years of project management experience.",
+   "blockers": "Required to be in the United States; minimum of 2 years of experience in a fast-paced project management environment required.",
+   "gaps": [
+    "Project management",
+    "PMO governance",
+    "RAID log maintenance"
+   ],
+   "url": "https://himalayas.app/companies/symbotic/jobs/project-coordinator?utm_source=api",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -8712,7 +8952,7 @@
    "url": "https://jooble.org/jdp/-2056141701136400942",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -17953,7 +18193,7 @@
    "url": "https://jobs.smartyacad.com/social-media-manager-virtual-assistant-at-blackforce/",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -17972,7 +18212,7 @@
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-strategic-growth-executive",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -17991,7 +18231,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18009,7 +18249,7 @@
    "url": "https://weworkremotely.com/remote-jobs/twilio-payroll-tax-and-compliance-analyst",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18029,7 +18269,7 @@
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18045,7 +18285,7 @@
    "url": "https://jooble.org/jdp/-1072307937485929362",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18063,7 +18303,7 @@
    "url": "https://jooble.org/jdp/-2336216373815024663",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18081,7 +18321,7 @@
    "url": "https://jooble.org/jdp/3413610479030211714",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18098,7 +18338,7 @@
    "url": "https://jooble.org/jdp/3413610479030211714",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18115,7 +18355,7 @@
    "url": "https://jooble.org/jdp/5435714089353840739",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -18133,6 +18373,239 @@
     "portfolio management"
    ],
    "url": "https://jooble.org/jdp/-3313705602789632436",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 15,
+   "title": "Service Team Coordinator, Full time, Remote Sundays",
+   "company": "ChenMed",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "This is a US-based customer service call center role requiring US residency and scheduling aligned with US Eastern time, which does not utilize the candidate's finance, accounting, or administrative skill set.",
+   "blockers": "Requirement to be resident in the United States and operate within US time zones.",
+   "gaps": [
+    "call center operations",
+    "patient scheduling",
+    "healthcare customer service"
+   ],
+   "url": "https://himalayas.app/companies/chenmed/jobs/service-team-coordinator-full-time-remote-sundays?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Product Support / Implementation Specialist - Aviation IT (London)",
+   "company": "Trax",
+   "location": "United Kingdom",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the required 3-5 years of experience in aviation maintenance software and engineering, and the job requires relocation to London with international travel.",
+   "blockers": "3-5 years of experience in aviation field working with maintenance software required; relocation to London, UK required",
+   "gaps": [
+    "Trax software",
+    "aviation maintenance software",
+    "technical writing",
+    "customer support"
+   ],
+   "url": "https://himalayas.app/companies/trax-aero/jobs/product-support-implementation-specialist-aviation-it-london?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "West Coast Retail Sales Executive",
+   "company": "World Fuel Services",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "This is a senior-level retail fuel sales and business development role located in the United States, requiring local industry presence and a hunter sales mentality that does not align with the candidate's accounting profile.",
+   "blockers": "Requires US residency and presence for regional travel; senior customer-facing sales role requiring industry experience the candidate lacks",
+   "gaps": [
+    "fuel retail sales",
+    "cold prospecting",
+    "territory management",
+    "business development",
+    "B2B sales"
+   ],
+   "url": "https://himalayas.app/companies/world-fuel-services/jobs/west-coast-retail-sales-executive?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Annotation Operations Manager – Remote Team Leadership (Contract)",
+   "company": "Your Personal AI",
+   "location": "Romania",
+   "source": "Himalayas",
+   "reason": "The candidate lacks the mandatory 2+ years of prior experience managing annotation or transcription teams required for this senior operations role.",
+   "blockers": "2+ years managing annotation or transcription teams required",
+   "gaps": [
+    "annotation industry knowledge",
+    "audio transcription workflows",
+    "Data Plus",
+    "Label Studio",
+    "SuperAnnotate"
+   ],
+   "url": "https://himalayas.app/companies/your-personal-ai/jobs/annotation-operations-manager-remote-team-leadership-contract?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Kaufmännische Assistenz (m/w/d) mit Schwerpunkt Forderungsmanagement & Sekretariat",
+   "company": "Emrich Wangler Herrmann PartG mbB",
+   "location": "Aschaffenburg",
+   "source": "Arbeitnow",
+   "reason": "The job requires physical presence in Aschaffenburg, Germany, and a specific German commercial vocational training (kaufmännische Ausbildung), which the candidate lacks.",
+   "blockers": "Requires physical location in Aschaffenburg, Germany, and a German kaufmännische Ausbildung.",
+   "gaps": [
+    "Fluent German",
+    "DATEV",
+    "German billing and receivables management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/emrich-wangler-herrmann-partg-mbb/kaufmannische-assistenz-mit-schwerpunkt-forderungsmanagement-sekretariat-aschaffenburg-388613",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Product Manager Endpoint Management (m/w/d)",
+   "company": "Aagon GmbH",
+   "location": "Soest",
+   "source": "Arbeitnow",
+   "reason": "The job requires deep technical experience in Windows endpoint management and IT infrastructure, which does not align with the candidate's accounting and finance background.",
+   "blockers": "Requires practical experience in Windows endpoint management and IT infrastructure.",
+   "gaps": [
+    "Endpoint management",
+    "IT administration",
+    "cybersecurity",
+    "software packaging",
+    "UEM platforms"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/aagon-gmbh/product-manager-endpoint-management-soest-331778",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Data Scientist",
+   "company": "Kayak",
+   "location": "Berlin Office",
+   "source": "Arbeitnow",
+   "reason": "The role requires mid-level Data Scientist experience with advanced machine learning, programming, and production ML systems, which does not align with the candidate's accounting and finance background.",
+   "blockers": "Mid-level experience and advanced data science/machine learning engineering skills required.",
+   "gaps": [
+    "Data science",
+    "machine learning",
+    "Python",
+    "PyTorch",
+    "advanced statistics",
+    "production ML systems"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/kayak/data-scientist-berlin-95057",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "International Sales Manager (m/w/d)",
+   "company": "CPE Europe GmbH",
+   "location": "Hamburg",
+   "source": "Arbeitnow",
+   "reason": "This is a senior-facing sales and admissions role located in Germany requiring direct sales experience, whereas the candidate is an entry-level accountant based in Nigeria seeking finance and operations roles.",
+   "blockers": "Requires physical presence in Hamburg, Germany and prior professional sales or business development experience which the candidate lacks.",
+   "gaps": [
+    "Sales",
+    "Salesforce",
+    "international student recruitment",
+    "German language proficiency",
+    "business development"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/cpe-europe-gmbh/international-sales-manager-hamburg-241546",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Risk Controls Manager",
+   "company": "Branch",
+   "location": "USA",
+   "source": "Jobicy",
+   "reason": "This is a senior management role requiring extensive risk control and compliance experience in the US market, whereas the candidate is an entry-level professional based in Nigeria.",
+   "blockers": "Senior management role requiring advanced risk control experience and US market presence.",
+   "gaps": [
+    "fraud management",
+    "financial crime controls",
+    "risk scoring systems",
+    "BPO management",
+    "regulatory compliance"
+   ],
+   "url": "https://jobicy.com/jobs/165489-risk-controls-manager-2",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Enterprise Account Manager (Fully remote, U.S. Based )",
+   "company": "The On Demand Company",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a U.S.-based enterprise account management and sales role requiring direct client relationship ownership, which does not match the candidate's finance, accounting, and operations profile.",
+   "blockers": "U.S. residency required; U.S.-based position",
+   "gaps": [
+    "enterprise account management",
+    "client relationship ownership",
+    "B2B sales",
+    "U.S. market experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/the-on-demand-company-enterprise-account-manager-fully-remote-u-s-based",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "SEA - Engagement Specialist – Compliance & Software Anti-Piracy Initiatives",
+   "company": "Ruvixx",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the mandatory requirement to be based in Southeast Asia and the job's sales and anti-piracy focus does not align with their finance background.",
+   "blockers": "Must be based in Southeast Asia (SEA)",
+   "gaps": [
+    "Sales exposure",
+    "software compliance",
+    "legal background",
+    "CRM metrics",
+    "regional language proficiency"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/ruvixx-sea-engagement-specialist-compliance-software-anti-piracy-initiatives",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 15,
+   "title": "Quality Complaint &#038; Investigation Officers",
+   "company": "Viju Industries Nigeria",
+   "location": "",
+   "source": "Dixcover Hub",
+   "reason": "The job requires a background in Food Science, Quality Management, or a related discipline, which the candidate lacks.",
+   "blockers": "Degree in Food Science, Quality Management, or related discipline required",
+   "gaps": [
+    "quality complaint investigation",
+    "field investigations",
+    "food and beverage industry experience"
+   ],
+   "url": "https://jobs.smartyacad.com/quality-complaint-investigation-officers-at-viju-industries-nigeria/",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -33285,7 +33758,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33304,7 +33777,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33324,7 +33797,7 @@
    "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33344,7 +33817,7 @@
    "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33364,7 +33837,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-architect-west",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33383,7 +33856,7 @@
    "url": "https://weworkremotely.com/remote-jobs/keeper-security-mid-market-account-executive-emea",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33404,7 +33877,7 @@
    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33423,7 +33896,7 @@
    "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33443,7 +33916,7 @@
    "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-new-england",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33462,7 +33935,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-tax-information-reporting-and-withholding-advisory",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33480,7 +33953,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-group-technical-program-manager-cx-product-experience",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33498,7 +33971,7 @@
    "url": "https://jobicy.com/jobs/158271-senior-manager-accounting-2",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33515,7 +33988,7 @@
    "url": "https://jooble.org/jdp/8699847823876248957",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33532,7 +34005,7 @@
    "url": "https://jooble.org/jdp/1556462780329292547",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33549,7 +34022,7 @@
    "url": "https://jooble.org/jdp/2187131936941472956",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33567,7 +34040,7 @@
    "url": "https://jooble.org/jdp/-7449706405173113444",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33583,7 +34056,7 @@
    "url": "https://jooble.org/jdp/4964519702667139365",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33600,7 +34073,7 @@
    "url": "https://jooble.org/jdp/-3518322643941141621",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33618,7 +34091,7 @@
    "url": "https://jooble.org/jdp/-7697244831735567341",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33634,7 +34107,7 @@
    "url": "https://jooble.org/jdp/-7568624231609967382",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33652,7 +34125,7 @@
    "url": "https://jooble.org/jdp/-3147129409995178792",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33670,7 +34143,7 @@
    "url": "https://jooble.org/jdp/-6126586437093026563",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33686,7 +34159,7 @@
    "url": "https://jooble.org/jdp/3984520389252678543",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33703,7 +34176,7 @@
    "url": "https://jooble.org/jdp/-5842534095495469961",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33722,7 +34195,7 @@
    "url": "https://jooble.org/jdp/-3313705602789632436",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33741,7 +34214,7 @@
    "url": "https://jooble.org/jdp/1841860232033853598",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -33758,6 +34231,259 @@
     "investment banking"
    ],
    "url": "https://jooble.org/jdp/-6126586437093026563",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 10,
+   "title": "Director, Strategic Finance (FP&A)",
+   "company": "Revinate",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "This is a senior director-level strategic finance role requiring 8+ years of progressive finance experience, which far exceeds the candidate's junior 11-month background.",
+   "blockers": "Requires 8+ years of progressive finance experience and director-level scope, whereas the candidate has under 1 year of junior experience.",
+   "gaps": [
+    "Director-level autonomy",
+    "SaaS subscription metrics",
+    "M&A strategic financing",
+    "NetSuite",
+    "Salesforce",
+    "Zuora"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/revinate-director-strategic-finance-fp-a",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Business Analyst 4 (Change Mgmt) - Remote",
+   "company": "Novalink Solutions  LLC",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The candidate fails the geographical and visa eligibility requirements, as the role is based in the United States and requires picking up equipment in person.",
+   "blockers": "Must be resident in the United States / able to pick up equipment in person",
+   "gaps": [
+    "IT environment experience",
+    "Medicaid Enterprise System (MES) knowledge"
+   ],
+   "url": "https://himalayas.app/companies/novalink-solutions-llc/jobs/business-analyst-4-change-mgmt-remote?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Product Manager for Graph Intelligence Platform Security",
+   "company": "neo4j",
+   "location": "",
+   "source": "Arbeitnow",
+   "reason": "The role is a senior-level technical product management position focused on database and graph platform security, which does not align with the candidate's entry-level accounting and finance background.",
+   "blockers": "Senior-level experience required; deep technical product management and security domain expertise required.",
+   "gaps": [
+    "product management",
+    "graph intelligence platforms",
+    "cybersecurity architecture",
+    "enterprise platform security"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/neo4j/product-manager-for-graph-intelligence-platform-security-101122",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Business Operations & Strategy Manager",
+   "company": "Tailscale",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The role is a senior-level position requiring 4+ years of experience in strategy operations, consulting, or investment banking, which significantly exceeds the candidate's junior experience level.",
+   "blockers": "Requires 4+ years of experience in business or strategy operations, strategy consulting, investment banking, venture capital, or a similar analytical role.",
+   "gaps": [
+    "strategy consulting",
+    "venture capital",
+    "investment banking",
+    "international expansion strategy",
+    "pricing architecture"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "source": "Arbeitnow",
+   "reason": "This is a senior enterprise sales executive role requiring French fluency and complex software sales experience, which completely misaligns with the candidate's entry-level background in accounting and finance.",
+   "blockers": "Requires French language proficiency, enterprise SaaS sales experience, and targeting specific European regions.",
+   "gaps": [
+    "enterprise sales",
+    "French language",
+    "B2B SaaS account management",
+    "complex deal closing"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-491183",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior CRM & Lifecycle Analyst (B2C) – Marketing Automation (all genders)",
+   "company": "Foodji GmbH",
+   "location": "München, Bayern, Deutschland",
+   "source": "Arbeitnow",
+   "reason": "The job requires at least 3 years of experience in CRM analytics and marketing automation, which does not align with the candidate's junior accounting background.",
+   "blockers": "Minimum 3 years experience in CRM Analytics, Data Analytics, or Lifecycle Marketing required",
+   "gaps": [
+    "CRM analytics",
+    "Snowflake",
+    "Salesforce Marketing Cloud",
+    "Braze",
+    "lifecycle marketing"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-crm-lifecycle-analyst-b2c-marketing-automation-all-genders-munchen-12041",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Retirement Plan Administrator, (HSR)",
+   "company": "Strongpoint Partners",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires US residency and specific experience with US retirement plans such as 401(k), which the candidate lacks.",
+   "blockers": "Must be resident in the United States",
+   "gaps": [
+    "401(k) administration",
+    "compliance testing like ADP/ACP and IRS form 5500",
+    "US retirement plan management"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/strongpoint-partners-retirement-plan-administrator-hsr",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Principal Financial Analyst, FP&A",
+   "company": "WorkWave",
+   "location": "USA",
+   "source": "Jobicy",
+   "reason": "This is a senior-level Principal Financial Analyst role requiring extensive strategic partnership and board-level interaction in the USA, far exceeding the candidate's entry-level experience and geographic scope.",
+   "blockers": "Senior-level role requiring years of strategic finance experience; US location requirement.",
+   "gaps": [
+    "Executive communication",
+    "strategic business partnership",
+    "multi-year FP&A ownership",
+    "C-suite advisory experience"
+   ],
+   "url": "https://jobicy.com/jobs/165470-principal-financial-analyst-fp-a",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Project Manager - Software Development (Fintech)",
+   "company": "Zact Inc.",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The candidate lacks the required 10+ years of project management experience and is not located in an Indian time zone as mandated by the job.",
+   "blockers": "10+ years project management experience in software product development; located in one of the Indian Time zones",
+   "gaps": [
+    "software development lifecycle management",
+    "agile methodologies (Scrum/Kanban)",
+    "JIRA",
+    "Confluence",
+    "PCI-DSS",
+    "SOC 1/2",
+    "GDPR",
+    "KYC/AML compliance"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/zact-inc-project-manager-software-development-fintech",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Personalized Internet Assessor - German",
+   "company": "TELUS Digital",
+   "location": "Germany",
+   "source": "WorkingNomads",
+   "reason": "The job requires professional fluency in German and residency in Germany for the last 5 consecutive years, neither of which the candidate possesses.",
+   "blockers": "Residency in Germany for the last 5 consecutive years; Professional fluency in German",
+   "gaps": [
+    "German language fluency",
+    "deep local German cultural awareness"
+   ],
+   "url": "https://www.workingnomads.com/job/go/2065530/",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Process Trainer ( Service Desk)",
+   "company": "Anovia",
+   "location": "Remote",
+   "source": "We Work Remotely",
+   "reason": "The job requires 6+ years of service desk experience and 5+ years as a process trainer, which far exceeds the candidate's experience level.",
+   "blockers": "Requires 6+ years of experience in a Service Desk or IT Support contact center environment and 5+ years of experience as a Process Trainer.",
+   "gaps": [
+    "ITIL-based service desk operations",
+    "ServiceNow or Jira Service Management",
+    "Active Directory/Entra ID",
+    "technical support training experience"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/anovia-process-trainer-service-desk",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+   "company": "Rubrik Job Board",
+   "location": "Europe",
+   "source": "RemoteOK",
+   "reason": "This is a senior sales and cloud architecture role requiring region-specific quota-carrying experience in DACH, which completely misaligns with the candidate's finance and junior accounting background.",
+   "blockers": "Requires residency and sales experience in the DACH region (Germany, Austria, Switzerland), which the candidate lacks.",
+   "gaps": [
+    "cloud architecture",
+    "DACH market expertise",
+    "technical sales",
+    "Salesforce",
+    "enterprise software sales",
+    "cyber recovery"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 10,
+   "title": "Senior Customer Success Manager",
+   "company": "Abnormal",
+   "location": "UK Only",
+   "source": "RemoteOK",
+   "reason": "This is a senior customer success role requiring 5+ years of enterprise SaaS experience, which far exceeds the candidate's experience level and does not utilize their accounting background.",
+   "blockers": "5+ years of enterprise SaaS experience required; 5+ years in Customer Success required; UK location only",
+   "gaps": [
+    "Customer Success",
+    "enterprise SaaS",
+    "Salesforce",
+    "Jira",
+    "Cyber technologies"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -46351,7 +47077,7 @@
    "url": "https://weworkremotely.com/remote-jobs/6sense-vp-product-management",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46371,7 +47097,7 @@
    "url": "https://weworkremotely.com/remote-jobs/6sense-enterprise-account-executive",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46392,7 +47118,7 @@
    "url": "https://weworkremotely.com/remote-jobs/fivetran-uki-enterprise-sales-ae",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46411,7 +47137,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-community-engagement-manager-data-centers-ohio",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46430,7 +47156,7 @@
    "url": "https://weworkremotely.com/remote-jobs/cribl-regional-sales-manager-atlanta-enterprise",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46450,7 +47176,7 @@
    "url": "https://jobicy.com/jobs/154306-senior-commercial-deal-desk-analyst",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46469,7 +47195,7 @@
    "url": "https://jooble.org/jdp/1180879062726127309",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46486,7 +47212,7 @@
    "url": "https://jooble.org/jdp/-7306207485014193482",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46505,7 +47231,7 @@
    "url": "https://jooble.org/jdp/-3233937121712824007",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46522,7 +47248,7 @@
    "url": "https://jooble.org/jdp/1466732250101819171",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46539,7 +47265,7 @@
    "url": "https://jooble.org/jdp/2118540364946890713",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46556,7 +47282,7 @@
    "url": "https://jooble.org/jdp/2702777030431159092",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46574,7 +47300,7 @@
    "url": "https://jooble.org/jdp/-9048557397406433975",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46591,7 +47317,7 @@
    "url": "https://jooble.org/jdp/-6502428698834989006",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46608,7 +47334,7 @@
    "url": "https://jooble.org/jdp/5740459524320775920",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46627,7 +47353,7 @@
    "url": "https://jooble.org/jdp/-8991949277646051703",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46645,7 +47371,7 @@
    "url": "https://jooble.org/jdp/3780566283247601483",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46664,7 +47390,7 @@
    "url": "https://jooble.org/jdp/1402389726014377960",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46681,7 +47407,7 @@
    "url": "https://jooble.org/jdp/-5842534095495469961",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46698,7 +47424,7 @@
    "url": "https://jooble.org/jdp/3984520389252678543",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -46713,6 +47439,180 @@
     "strategic finance analyst experience"
    ],
    "url": "https://jooble.org/jdp/-2056141701136400942",
+   "drafted": false,
+   "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 5,
+   "title": "Study Abroad Sales Consultant - International Student Recruitment",
+   "company": "Work and Study Travel",
+   "location": "Italy",
+   "source": "Himalayas",
+   "reason": "The role is a dedicated B2C sales position requiring experience in the study abroad industry, which does not utilize the candidate's finance, accounting, or administrative skills.",
+   "blockers": "Proven experience in the study abroad or education industry required; strong B2C sales experience required; must work from Italy",
+   "gaps": [
+    "sales",
+    "lead generation",
+    "B2C communication",
+    "Italian language",
+    "student recruitment"
+   ],
+   "url": "https://himalayas.app/companies/work-and-study-travel/jobs/study-abroad-sales-consultant-international-student-recruitment?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Chief Marketing Officer (m/f/d) for D2C-Brand",
+   "company": "Start To Finish Consulting GmbH",
+   "location": "Munich",
+   "source": "Arbeitnow",
+   "reason": "This is an executive Chief Marketing Officer role requiring 10+ years of D2C experience and managing large teams, which completely mismatches the candidate's entry-level junior accountant profile.",
+   "blockers": "Requires 10+ years of D2C consumer goods experience and executive leadership experience; candidate is an entry-level junior accountant with less than 1 year of experience.",
+   "gaps": [
+    "marketing strategy",
+    "brand management",
+    "team leadership of 30+ people",
+    "P&L ownership as CMO",
+    "e-commerce scaling"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/chief-marketing-officer-for-d2c-brand-munich-271295",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Data Platform Engineer",
+   "company": "Kayak",
+   "location": "Berlin Office",
+   "source": "Arbeitnow",
+   "reason": "This is a senior software and data engineering role requiring extensive technical experience and platform architecture skills, which completely misaligns with the candidate's finance and junior accounting background.",
+   "blockers": "Requires senior-level data platform engineering experience and technical architecture skills that the candidate does not possess.",
+   "gaps": [
+    "data platform engineering",
+    "distributed query infrastructure",
+    "near-real-time streaming",
+    "lakehouse storage",
+    "schema management",
+    "cloud infrastructure architecture"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/kayak/senior-data-platform-engineer-berlin-381226",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "source": "Arbeitnow",
+   "reason": "This is a senior sales and enterprise account executive role requiring complex SaaS sales experience, which completely misaligns with the candidate's entry-level accounting and finance profile.",
+   "blockers": "Requires extensive enterprise SaaS sales experience and a senior commercial track record, which the candidate lacks.",
+   "gaps": [
+    "enterprise sales",
+    "full sales cycle management",
+    "SaaS selling",
+    "territory management"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-233777",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "GTM Finance Manager (Remote, US)",
+   "company": "Sayari",
+   "location": "USA",
+   "source": "Jobicy",
+   "reason": "The candidate has less than one year of experience, whereas this role requires 6-8+ years of relevant experience in GTM Finance and FP&A.",
+   "blockers": "Requires 6-8+ years of relevant experience in Finance, FP&A, and with GTM teams; candidate only has 11 months of junior experience.",
+   "gaps": [
+    "SaaS recurring revenue finance",
+    "GTM finance partnership",
+    "Salesforce and NetSuite",
+    "ARR tracking and forecasting"
+   ],
+   "url": "https://jobicy.com/jobs/165483-gtm-finance-manager-remote-us",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Personalized Internet Assessor - Spanish Speaker in US",
+   "company": "TELUS Digital",
+   "location": "USA",
+   "source": "WorkingNomads",
+   "reason": "The role requires professional fluency in Spanish and residency in the United States, neither of which the candidate possesses.",
+   "blockers": "Requires residency in the United States for the last 3 consecutive years; requires professional fluency in Spanish.",
+   "gaps": [
+    "Spanish language fluency",
+    "US cultural awareness"
+   ],
+   "url": "https://www.workingnomads.com/job/go/2065529/",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Auditor, Certification Audit Forestry",
+   "company": "SGS",
+   "location": "US Only",
+   "source": "RemoteOK",
+   "reason": "The role requires at least 5 years of experience as a Lead Auditor in third-party certification and specific forestry standards, which the junior candidate completely lacks.",
+   "blockers": "Requires 5+ years experience in third-party certification as a Lead Auditor and specific expertise in forestry standards",
+   "gaps": [
+    "third-party certification",
+    "lead auditor experience",
+    "forestry chain of custody knowledge",
+    "ISO 17021",
+    "IRCA auditor course"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-auditor-certification-audit-forestry-sgs-1138410",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Senior Recruiter, Product",
+   "company": "GitLab",
+   "location": "US Only",
+   "source": "RemoteOK",
+   "reason": "This is a senior-level US-based HR and recruitment role requiring specialized technical recruiting experience, which does not match the candidate's finance and accounting background or geographic location.",
+   "blockers": "US Only location requirement; Senior-level experience required",
+   "gaps": [
+    "technical recruiting",
+    "Greenhouse",
+    "full-cycle recruiting",
+    "executive search"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-product-gitlab-1138409",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 5,
+   "title": "Staff Data Scientist - Core Revenue Retention",
+   "company": "HighLevel",
+   "location": "US Only",
+   "source": "RemoteOK",
+   "reason": "This is a senior-level data science role requiring extensive experience in core revenue retention, which does not match the candidate's entry-level accounting and finance background.",
+   "blockers": "Staff-level experience required; US only location requirement",
+   "gaps": [
+    "revenue retention modeling",
+    "advanced data science",
+    "machine learning",
+    "distributed data infrastructure"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
    "drafted": false,
    "pdf": "",
    "recent": true
@@ -54366,7 +55266,7 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-ads-product-marketing-performanceautomation",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54386,7 +55286,7 @@
    "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-japan",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54404,7 +55304,7 @@
    "url": "https://jooble.org/jdp/-9182005816892817237",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54421,7 +55321,7 @@
    "url": "https://jooble.org/jdp/8923378895710230805",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54439,7 +55339,7 @@
    "url": "https://jooble.org/jdp/-3617828188542980839",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54456,7 +55356,7 @@
    "url": "https://jooble.org/jdp/6347841528068629778",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54473,7 +55373,7 @@
    "url": "https://jooble.org/jdp/-6993442880401546975",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54490,7 +55390,7 @@
    "url": "https://jooble.org/jdp/-6493902252002459473",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54507,7 +55407,7 @@
    "url": "https://jooble.org/jdp/6129986151604576637",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54524,7 +55424,7 @@
    "url": "https://jooble.org/jdp/-3223054164515944779",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54541,7 +55441,7 @@
    "url": "https://jooble.org/jdp/-582237076475359335",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54558,7 +55458,7 @@
    "url": "https://jooble.org/jdp/2496020598406783817",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54575,7 +55475,7 @@
    "url": "https://jooble.org/jdp/4964519702667139365",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54591,7 +55491,7 @@
    "url": "https://jooble.org/jdp/4964519702667139365",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54609,7 +55509,7 @@
    "url": "https://jooble.org/jdp/-7489974815599028332",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -54627,10 +55527,131 @@
    "url": "https://jooble.org/jdp/1402389726014377960",
    "drafted": false,
    "pdf": "",
+   "recent": false
+  },
+  {
+   "score": 0,
+   "title": "Sr. Manager, Installation Supplier Development & Productivity",
+   "company": "Symbotic",
+   "location": "United States",
+   "source": "Himalayas",
+   "reason": "The role requires senior-level management experience in supply chain installation and supplier development which completely misaligns with the candidate's entry-level accounting profile.",
+   "blockers": "Senior-level experience required (Sr. Manager); US location requirement",
+   "gaps": [
+    "supplier development",
+    "category management",
+    "construction management",
+    "supply chain automation",
+    "vendor negotiations"
+   ],
+   "url": "https://himalayas.app/companies/symbotic/jobs/sr-manager-installation-supplier-development-productivity?utm_source=api",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Senior Backend Engineer (Rust, Graph Databases) (f/m/d)",
+   "company": "SPREAD GmbH",
+   "location": "Berlin",
+   "source": "Arbeitnow",
+   "reason": "The role requires 7+ years of senior backend engineering experience in Rust and graph databases, which does not match the candidate's profile.",
+   "blockers": "Requires 7+ years backend engineering experience in Rust/Go/C++ and graph databases; candidate has none.",
+   "gaps": [
+    "Rust",
+    "Graph Databases",
+    "Neo4j",
+    "Cypher",
+    "GraphQL",
+    "Backend Systems"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-backend-engineer-rust-graph-databases-berlin-211284",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Chief Marketing Officer (CMO)",
+   "company": "constructorknowledg",
+   "location": "",
+   "source": "Arbeitnow",
+   "reason": "This is a senior executive Chief Marketing Officer role requiring 10+ years of progressive marketing experience, which completely misaligns with the candidate's profile as an entry-level junior accountant.",
+   "blockers": "10+ years of progressive marketing experience required; senior executive role",
+   "gaps": [
+    "marketing strategy",
+    "brand architecture",
+    "student recruitment",
+    "international marketing",
+    "MarTech stack"
+   ],
+   "url": "https://www.arbeitnow.com/jobs/companies/constructorknowledg/chief-marketing-officer-cmo-356162",
+   "drafted": false,
+   "pdf": "",
+   "recent": true
+  },
+  {
+   "score": 0,
+   "title": "Jr. Accounting Associate",
+   "company": "Manay CPA Inc.",
+   "location": "Türkiye",
+   "source": "Jobicy",
+   "reason": "The job requires the candidate to be based in Turkey and to work fully remote within Turkey, whereas the candidate is located in Nigeria.",
+   "blockers": "Requirement to be resident in Turkey",
+   "gaps": [
+    "U.S. tax codes",
+    "U.S. GAAP"
+   ],
+   "url": "https://jobicy.com/jobs/165375-jr-accounting-associate-3",
+   "drafted": false,
+   "pdf": "",
    "recent": true
   }
  ],
  "history": [
+  {
+   "last_run": "2026-12-02T18:06+00:00",
+   "report": [
+    "Last run: 2026-12-02T18:06+00:00 UTC.",
+    "The search checked 16 job sources and 15 responded. It found 492 postings in total, and 218 matched your skills.",
+    "These sources could not be reached: themuse.",
+    "47 postings were scored against your CV this run.",
+    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+    "8 cover letters were written.",
+    "Overall, 129 postings meet the score rules (40 or more, no blockers). 12 of them list a contact address the bot can email; the rest need the application link."
+   ],
+   "summary": [
+    "- remotive: 16 fetched, 2 passed filter",
+    "- himalayas: 20 fetched, 8 passed filter",
+    "- workingnomads: 38 fetched, 13 passed filter",
+    "- jobicy: 50 fetched, 44 passed filter",
+    "- remoteok: 100 fetched, 47 passed filter",
+    "- greenhouse: 72 fetched, 35 passed filter",
+    "- lever: 0 fetched, 0 passed filter",
+    "- ashby: 0 fetched, 0 passed filter",
+    "- smartrecruiters: 0 fetched, 0 passed filter",
+    "- workable: 0 fetched, 0 passed filter",
+    "- smartyacad: 46 fetched, 19 passed filter",
+    "- jooble: 0 fetched, 0 passed filter",
+    "- arbeitnow: 50 fetched, 12 passed filter",
+    "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+    "- weworkremotely: 100 fetched, 38 passed filter",
+    "- web_search_jobs: 0 fetched, 0 passed filter",
+    "  - Greenhouse Moniepoint: 72 jobs",
+    "  - Greenhouse Flutterwave: FAILED ('jobs')",
+    "  - Greenhouse Andela: FAILED ('jobs')",
+    "  - Dixcover Hub: opened 12 linked pages",
+    "- jooble errors (1). First: HTTPSConnectionPool(host='jooble.org', port=443): Read timed out. (read timeout=30)",
+    "- 29 jobs older than 30 days skipped",
+    "- 47 new jobs sent to scoring",
+    "- Top scores (threshold is 55):",
+    "  - 85: Transaction Processing Officer at Moniepoint. Blockers: none",
+    "  - 75: E-Business Control Officer at Moniepoint. Blockers: none",
+    "  - 65: Associate, Content Compliance (US Hours) at Third Bridge. Blockers: none",
+    "  - 60: Project Coordinator at Commence. Blockers: none",
+    "  - 55: Payroll Coordinator (Freelance/Part-time) at Who Gives A Crap. Blockers: none"
+   ]
+  },
   {
    "last_run": "2026-12-02T06:55+00:00",
    "report": [
@@ -57077,42 +58098,6 @@
     "  - 15: ERP Success Lead at mazeed. Blockers: Senior leadership experience required; location outside candidate's region (Philippines); role level is too senior for an entry-level candidate.",
     "  - 15: Connected Devices Project Manager at Lifelancer. Blockers: 5+ years related experience required; Life science or health care related degree preferred/required context; Senior project management responsibilities.",
     "  - 10: Strategic Account Executive - Spain at GitLab. Blockers: Required to be resident in Spain; requires senior enterprise software sales experience"
-   ]
-  },
-  {
-   "last_run": "2026-11-22T23:28+00:00",
-   "report": [
-    "Last run: 2026-11-22T23:28+00:00 UTC.",
-    "The search checked 10 job sources and 10 responded. It found 330 postings in total, and 172 matched your skills.",
-    "10 postings were scored against your CV this run.",
-    "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-    "1 cover letters were written.",
-    "No application emails were sent this run.",
-    "Overall, 18 postings currently qualify for an email (score 40 or more, no blockers)."
-   ],
-   "summary": [
-    "- remotive: 16 fetched, 2 passed filter",
-    "- himalayas: 20 fetched, 9 passed filter",
-    "- workingnomads: 35 fetched, 10 passed filter",
-    "- jobicy: 47 fetched, 40 passed filter",
-    "- remoteok: 100 fetched, 52 passed filter",
-    "- greenhouse: 67 fetched, 38 passed filter",
-    "- lever: 0 fetched, 0 passed filter",
-    "- ashby: 0 fetched, 0 passed filter",
-    "- smartyacad: 45 fetched, 21 passed filter",
-    "- jooble: 0 fetched, 0 passed filter",
-    "  - Greenhouse Moniepoint: 67 jobs",
-    "  - Greenhouse Flutterwave: FAILED ('jobs')",
-    "  - Greenhouse Andela: FAILED ('jobs')",
-    "  - Dixcover Hub: opened 9 linked pages",
-    "- 22 jobs older than 30 days skipped",
-    "- 10 new jobs sent to scoring",
-    "- Top scores (threshold is 55):",
-    "  - 60: Financial Analyst at Cogstate. Blockers: none",
-    "  - 25: Implementation Manager, Broker at Rippling. Blockers: 2+ years of hands-on experience in Implementation and/or Customer Experience at a rapidly growing SaaS company",
-    "  - 15: Junior Data Scientist - Contract at Mfinite Consulting. Blockers: Legally authorized to work in the U.S.; 100% remote with all work performed in the U.S.",
-    "  - 10: Senior Product Marketing Manager at Attentive. Blockers: Senior role level; requires specific marketing expertise and experience missing from the profile.",
-    "  - 10: Senior Business Analyst at ADDENDUM. Blockers: Senior level role requiring extensive business analysis experience, metadata standards (DCAT-AP), semantic technologies (OWL, RDF/XML), and mandatory Lithuanian language skills."
    ]
   }
  ]
