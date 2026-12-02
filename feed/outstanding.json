@@ -1,6 +1,15 @@
 {
- "generated": "2026-12-02T02:01:09+00:00",
- "letters": [],
- "letters_total": 0,
+ "generated": "2026-12-02T06:13:39+00:00",
+ "letters": [
+  {
+   "url": "https://jooble.org/jdp/-3257339245170571762",
+   "title": "Staff Accountant",
+   "company": "Wilder and Co.",
+   "score": 45.0,
+   "tries_failed": 1,
+   "kind": "draft"
+  }
+ ],
+ "letters_total": 1,
  "sends": []
 }
