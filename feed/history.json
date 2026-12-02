@@ -1,34 +1,5 @@
 [
  {
-  "last_run": "2026-11-22T18:45+00:00",
-  "report": [
-   "Last run: 2026-11-22T18:45+00:00 UTC.",
-   "The search checked 10 job sources and 10 responded. It found 330 postings in total, and 171 matched your skills.",
-   "0 postings were scored against your CV this run.",
-   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-   "No application emails were sent this run.",
-   "Overall, 17 postings currently qualify for an email (score 40 or more, no blockers)."
-  ],
-  "summary": [
-   "- remotive: 16 fetched, 2 passed filter",
-   "- himalayas: 20 fetched, 8 passed filter",
-   "- workingnomads: 35 fetched, 10 passed filter",
-   "- jobicy: 47 fetched, 40 passed filter",
-   "- remoteok: 100 fetched, 52 passed filter",
-   "- greenhouse: 67 fetched, 38 passed filter",
-   "- lever: 0 fetched, 0 passed filter",
-   "- ashby: 0 fetched, 0 passed filter",
-   "- smartyacad: 45 fetched, 21 passed filter",
-   "- jooble: 0 fetched, 0 passed filter",
-   "  - Greenhouse Moniepoint: 67 jobs",
-   "  - Greenhouse Flutterwave: FAILED ('jobs')",
-   "  - Greenhouse Andela: FAILED ('jobs')",
-   "  - Dixcover Hub: opened 9 linked pages",
-   "- 22 jobs older than 30 days skipped",
-   "- 0 new jobs sent to scoring"
-  ]
- },
- {
   "last_run": "2026-11-22T23:28+00:00",
   "report": [
    "Last run: 2026-11-22T23:28+00:00 UTC.",
@@ -2467,6 +2438,49 @@
    "  - 50: Accounting Assistant UY at Simera. Blockers: San Francisco, CA location requirement",
    "  - 45: Staff Accountant at Wilder and Co.. Blockers: Candidate is not located in the US and the firm is a US CPA firm.",
    "  - 45: Cost Accountant at Selmet. Blockers: Location requirement: Halsey/Springfield, OR, USA (candidate is in Nigeria); Visa/work authorization for the US not mentioned."
+  ]
+ },
+ {
+  "last_run": "2026-12-02T06:55+00:00",
+  "report": [
+   "Last run: 2026-12-02T06:55+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 645 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "3 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 122 postings meet the score rules (40 or more, no blockers). 11 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 4 passed filter",
+   "- workingnomads: 36 fetched, 11 passed filter",
+   "- jobicy: 50 fetched, 43 passed filter",
+   "- remoteok: 100 fetched, 43 passed filter",
+   "- greenhouse: 75 fetched, 38 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 48 fetched, 21 passed filter",
+   "- jooble: 487 fetched, 416 passed filter",
+   "- arbeitnow: 50 fetched, 18 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 49 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 75 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 11 linked pages",
+   "- 65 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 65: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
+   "  - 45: Product Manager Intern, ShopX(Rewards) at Sezzle. Blockers: none",
+   "  - 25: Remote Business Tax Accountant at Intuit. Blockers: US tax preparation expertise and US residency/authorization required.",
+   "  - 25: Provider Experience Associate at Modern Health. Blockers: none",
+   "  - 20: Strategic Finance Analyst Expert at Ethos. Blockers: Senior or expert level experience required"
   ]
  }
 ]
