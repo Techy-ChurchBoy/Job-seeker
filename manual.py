@@ -95,9 +95,11 @@ def send(job, body_letter, to):
     msg["From"] = f"{name} <{sender}>"
     msg["To"] = to
     msg["Reply-To"] = sender
-    msg["Subject"] = JOB_SUBJECT or job.get("subject") or f"Application: {job['title']} at {job['company']}"
+    sel = docs.select(job.get("description", ""), job.get("url", ""))
+    posting_subject = (sel.get("requirements") or {}).get("email_subject")
+    msg["Subject"] = JOB_SUBJECT or posting_subject or job.get("subject") or f"Application: {job['title']} at {job['company']}"
     msg.set_content(body)
-    docs.attach(msg, docs.select(job.get("description", ""), job.get("url", "")), name)
+    docs.attach(msg, sel, name)
 
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(sender, pw)
