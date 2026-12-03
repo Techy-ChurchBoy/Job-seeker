@@ -89,6 +89,10 @@ def submit(page):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     if not os.path.exists(QUEUE):
         print("No direct-apply queue yet.")
         return

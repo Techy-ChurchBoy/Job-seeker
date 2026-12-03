@@ -99,6 +99,11 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
 
 <section class="page" id="page-overview">
   <div class="row"><span id="badge" class="pill">Loading</span><span id="lastrun" class="muted"></span></div>
+  <div class="clay">
+    <b id="botState">Bot status: loading...</b>
+    <p><button class="btn" id="pauseBtn" type="button">Pause the bot</button></p>
+    <p class="muted" id="pauseMsg"></p>
+  </div>
   <p><a class="btn" href="apply.html">Apply to a job manually</a></p>
   <h2>Overview</h2>
   <div id="stats" class="grid"></div>
@@ -294,6 +299,22 @@ document.getElementById('boardsBtn').addEventListener('click', async () => {
   const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password, action: 'boards' }) });
   const d = await res.json().catch(() => ({}));
   msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+});
+
+function renderPause(f) {
+  const paused = !!f.paused;
+  document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
+  const btn = document.getElementById('pauseBtn');
+  btn.textContent = paused ? 'Resume the bot' : 'Pause the bot';
+  btn.dataset.target = paused ? 'running' : 'paused';
+}
+document.getElementById('pauseBtn').addEventListener('click', async () => {
+  const btn = document.getElementById('pauseBtn');
+  const msg = document.getElementById('pauseMsg');
+  btn.disabled = true; msg.textContent = 'Saving...';
+  const r = await outreachPost({ password: savedPassword(), action: 'pause', state: btn.dataset.target });
+  btn.disabled = false;
+  msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
 });
 
 function renderOverview(f, feed) {
@@ -654,6 +675,7 @@ function showFeed(feed) {
     renderSent(f);
     renderTracker(f);
     renderUsage(f);
+    renderPause(f);
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);

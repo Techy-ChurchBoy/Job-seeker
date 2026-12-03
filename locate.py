@@ -98,6 +98,10 @@ def find_email(org):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     if not LOCATION:
         raise SystemExit("Set LOCATION.")
     if not pr.GEMINI_KEY:

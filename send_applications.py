@@ -69,6 +69,10 @@ def fill(text, name, phone, address):
 
 
 def main(dry_run):
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. No emails were sent.')
+        return
     if os.path.exists("PAUSE"):
         print("PAUSE file found. Nothing sent.")
         return

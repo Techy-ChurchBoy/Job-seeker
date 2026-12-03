@@ -129,6 +129,10 @@ def load(path):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     session = open_session()
     seen = load(SEEN_JOBS)
     try:

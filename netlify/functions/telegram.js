@@ -11,6 +11,8 @@ const HELP = [
   "/matches - the 5 best matches so far",
   "/run - start the job search now",
   "/skills - your skills report",
+  "/pause - stop sending and scouting",
+  "/resume - start sending and scouting again",
   "/boards - find more company job boards",
   "/track <company> <stage> - update an application (Applied, Replied, Interview, Offer, Rejected, Closed)",
   "/mode - show whether automatic submission is on",
@@ -195,6 +197,23 @@ exports.handler = async (event) => {
     });
     await reply(chatId, res.ok
       ? `Updating ${company} to ${stage}. The dashboard will show it shortly.`
+      : `GitHub returned ${res.status}. Check GITHUB_TOKEN on this site.`);
+    return ok;
+  }
+  if (command === "/pause" || command === "/resume") {
+    const state = command === "/pause" ? "paused" : "running";
+    const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/pause.yml/dispatches`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+        Accept: "application/vnd.github+json",
+        "Content-Type": "application/json",
+        "User-Agent": "jobbot-telegram",
+      },
+      body: JSON.stringify({ ref: "main", inputs: { state } }),
+    });
+    await reply(chatId, res.ok
+      ? (state === "paused" ? "Pausing the bot. Sending and scouting stop." : "Resuming the bot.")
       : `GitHub returned ${res.status}. Check GITHUB_TOKEN on this site.`);
     return ok;
   }

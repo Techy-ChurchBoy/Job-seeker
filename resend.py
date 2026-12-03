@@ -33,6 +33,10 @@ def find(path, url):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     if not (JOB_URL and SENDER and PASSWORD and NAME and PHONE):
         sys.exit("Missing the job link or a secret. Nothing sent.")
     job = find("matches.csv", JOB_URL) or find("applied.csv", JOB_URL)

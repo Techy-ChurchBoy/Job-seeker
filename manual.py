@@ -107,6 +107,10 @@ def send(job, body_letter, to):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     if not JOB_URL and not PASTED:
         sys.exit("Give a job link, or paste the job description.")
     if not jb.GEMINI_KEY:

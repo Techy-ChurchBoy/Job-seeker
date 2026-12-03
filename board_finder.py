@@ -79,6 +79,10 @@ def find_board(name, country):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     companies = json.load(open(TO_FIND, encoding="utf-8"))
     log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
     board_file = json.load(open(COMPANIES, encoding="utf-8")) if os.path.exists(COMPANIES) else {}

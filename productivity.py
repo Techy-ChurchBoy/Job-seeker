@@ -210,6 +210,10 @@ def weekly_summary(today):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     today = date.today()
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
     if state.get("plan_date") != today.isoformat():

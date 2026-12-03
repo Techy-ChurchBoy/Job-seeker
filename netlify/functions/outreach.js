@@ -50,6 +50,13 @@ exports.handler = async (event) => {
     workflow = "retry.yml";
     inputs = { job_url: url };
     message = "Retry started. The posting is fetched again in full and the result comes to Telegram.";
+  } else if (data.action === "pause") {
+    const state = data.state === "running" ? "running" : "paused";
+    workflow = "pause.yml";
+    inputs = { state };
+    message = state === "paused"
+      ? "Pausing the bot. Sending and scouting stop; the dashboard keeps working."
+      : "Resuming the bot. Sending and scouting start again on the next run.";
   } else if (data.action === "boards") {
     workflow = "board-finder.yml";
     inputs = {};

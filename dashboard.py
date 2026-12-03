@@ -264,6 +264,7 @@ def build():
         "usage": build_usage(),
         "checks": build_checks(),
         "drafts": build_drafts(),
+        "paused": __import__("paused").is_paused(),
         "replies": [dict(r, recent=recent(r.get("received"))) for r in (load_replies() if SHOW_REPLIES else [])],
         "replies_hidden": (not SHOW_REPLIES) and os.path.exists("replies.json"),
         "paused": paused,

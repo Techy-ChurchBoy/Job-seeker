@@ -45,6 +45,10 @@ def build(item):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     path = os.path.join("outreach", os.getenv("BATCH", "").strip())
     if not os.path.isfile(path):
         print("Batch not found. Nothing sent.")

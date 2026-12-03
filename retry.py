@@ -63,6 +63,10 @@ def fill(text):
 
 
 def main():
+    import paused
+    if paused.is_paused():
+        print('Bot is paused. Nothing was sent or scouted.')
+        return
     if not URL:
         sys.exit("Need the job link.")
     row = find_row("matches.csv", URL) or find_row("applied.csv", URL)
