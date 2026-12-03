@@ -1,5 +1,21 @@
 [
  {
+  "message_id": "<1090231154.65060186.1796247723146@lva2-app69775.prod.linkedin.com>",
+  "received": "2026-12-02T21:42+00:00",
+  "from": "messages-noreply@linkedin.com",
+  "subject": "1 person viewed your profile",
+  "company": "linkedin.com",
+  "application": "your application"
+ },
+ {
+  "message_id": "<1803740741.3792584.1796241537586@lva2-app67492.prod.linkedin.com>",
+  "received": "2026-12-02T19:58+00:00",
+  "from": "updates-noreply@linkedin.com",
+  "subject": "Careermatters NG recently posted",
+  "company": "linkedin.com",
+  "application": "your application"
+ },
+ {
   "message_id": "<1813670524.65426560.1796225839956@lva2-app67956.prod.linkedin.com>",
   "received": "2026-12-02T15:37+00:00",
   "from": "groups-noreply@linkedin.com",
