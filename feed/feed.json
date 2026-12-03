@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 06:56 UTC",
+ "generated": "2026-12-03 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 160,
-    "week": 2167,
+    "week": 2076,
     "limited": 1,
-    "overloaded": 31,
-    "tokens_in": 2517388,
-    "tokens_out": 181213
+    "overloaded": 29,
+    "tokens_in": 2392488,
+    "tokens_out": 172906
    },
    {
     "process": "letters",
     "today": 10,
-    "week": 166,
+    "week": 158,
     "limited": 0,
-    "overloaded": 9,
-    "tokens_in": 288410,
-    "tokens_out": 133783
+    "overloaded": 8,
+    "tokens_in": 273855,
+    "tokens_out": 128009
    },
    {
     "process": "web_search",
     "today": 8,
-    "week": 152,
-    "limited": 152,
+    "week": 144,
+    "limited": 144,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -2345,9 +2345,9 @@
    "requirements": []
   }
  ],
+ "paused": false,
  "replies": [],
  "replies_hidden": true,
- "paused": false,
  "last_run": "2026-12-03T06:54+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
@@ -4052,7 +4052,7 @@
    "url": "https://jooble.org/jdp/2073804787374639707",
    "drafted": true,
    "pdf": "jillamy-accounting-assistant-4b1330ac",
-   "recent": true
+   "recent": false
   },
   {
    "score": 75,
@@ -4068,7 +4068,7 @@
    "url": "https://jooble.org/jdp/2073804787374639707",
    "drafted": true,
    "pdf": "jillamy-accounting-assistant-4b1330ac",
-   "recent": true
+   "recent": false
   },
   {
    "score": 70,
@@ -6252,7 +6252,7 @@
    "url": "https://jooble.org/jdp/-4169587680276835617",
    "drafted": true,
    "pdf": "the-old-dominion-group-finance-administr-7b3d037f",
-   "recent": true
+   "recent": false
   },
   {
    "score": 45,
@@ -6268,7 +6268,7 @@
    "url": "https://jooble.org/jdp/-7604904094959886595",
    "drafted": true,
    "pdf": "api-heat-transfer-accounting-assistant-ee07ffce",
-   "recent": true
+   "recent": false
   },
   {
    "score": 40,
@@ -7324,7 +7324,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 30,
@@ -8433,7 +8433,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 20,
@@ -19366,7 +19366,7 @@
    "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19384,7 +19384,7 @@
    "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19406,7 +19406,7 @@
    "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19426,7 +19426,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-manager-east",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19445,7 +19445,7 @@
    "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19462,7 +19462,7 @@
    "url": "https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19483,7 +19483,7 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19502,7 +19502,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19520,7 +19520,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 15,
@@ -19537,7 +19537,7 @@
    "url": "https://jooble.org/jdp/4534869754390539673",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36138,7 +36138,7 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36157,7 +36157,7 @@
    "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36178,7 +36178,7 @@
    "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36197,7 +36197,7 @@
    "url": "https://weworkremotely.com/remote-jobs/databricks-enterprise-account-executive-cpg-vertical",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36216,7 +36216,7 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-project-program-manager-quality-trust-safety",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36236,7 +36236,7 @@
    "url": "https://weworkremotely.com/remote-jobs/keeper-security-msp-account-executive-smb-anz",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36256,7 +36256,7 @@
    "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36276,7 +36276,7 @@
    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-healthcare-belux",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36295,7 +36295,7 @@
    "url": "https://weworkremotely.com/remote-jobs/collibra-senior-enterprise-ai-account-executive",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36314,7 +36314,7 @@
    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-oregon-washington",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36332,7 +36332,7 @@
    "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market-german",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36355,7 +36355,7 @@
    "url": "https://weworkremotely.com/remote-jobs/zscaler-manager-internal-audit-risk-management-investigations",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36375,7 +36375,7 @@
    "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality-1",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36393,7 +36393,7 @@
    "url": "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36413,7 +36413,7 @@
    "url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36430,7 +36430,7 @@
    "url": "https://jooble.org/jdp/8020248519069512581",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36447,7 +36447,7 @@
    "url": "https://jooble.org/jdp/7281906785652302584",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36464,7 +36464,7 @@
    "url": "https://jooble.org/jdp/-6935507225354448666",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36481,7 +36481,7 @@
    "url": "https://jooble.org/jdp/6402252375039168923",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36498,7 +36498,7 @@
    "url": "https://jooble.org/jdp/2870014222102921455",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36515,7 +36515,7 @@
    "url": "https://jooble.org/jdp/-2712023687667119311",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36533,7 +36533,7 @@
    "url": "https://jooble.org/jdp/-1994181567621219289",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36550,7 +36550,7 @@
    "url": "https://jooble.org/jdp/-555561226915943131",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36568,7 +36568,7 @@
    "url": "https://jooble.org/jdp/-9069371196892321646",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36586,7 +36586,7 @@
    "url": "https://jooble.org/jdp/-6862285853218782341",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 10,
@@ -36600,7 +36600,7 @@
    "url": "https://jooble.org/jdp/-7935053061377233655",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50210,7 +50210,7 @@
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50229,7 +50229,7 @@
    "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-northcentral",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50248,7 +50248,7 @@
    "url": "https://weworkremotely.com/remote-jobs/cribl-regional-sales-manager-houston-enterprise",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50269,7 +50269,7 @@
    "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50286,7 +50286,7 @@
    "url": "https://jooble.org/jdp/-2114573033876874962",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50303,7 +50303,7 @@
    "url": "https://jooble.org/jdp/9102569313728688251",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50320,7 +50320,7 @@
    "url": "https://jooble.org/jdp/-2402038369525070955",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50337,7 +50337,7 @@
    "url": "https://jooble.org/jdp/1782384530857100358",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50355,7 +50355,7 @@
    "url": "https://jooble.org/jdp/2863819871286824674",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50372,7 +50372,7 @@
    "url": "https://jooble.org/jdp/-426899574712797928",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50389,7 +50389,7 @@
    "url": "https://jooble.org/jdp/-6795979611600228501",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50408,7 +50408,7 @@
    "url": "https://jooble.org/jdp/2058919738337754087",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50425,7 +50425,7 @@
    "url": "https://jooble.org/jdp/-5488015435585092152",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50442,7 +50442,7 @@
    "url": "https://jooble.org/jdp/-7555912652088949658",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50460,7 +50460,7 @@
    "url": "https://jooble.org/jdp/-8103504854172988736",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50477,7 +50477,7 @@
    "url": "https://jooble.org/jdp/-3257497056117412494",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50495,7 +50495,7 @@
    "url": "https://jooble.org/jdp/-2958756599332450805",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50512,7 +50512,7 @@
    "url": "https://jooble.org/jdp/-5654328469687754049",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50529,7 +50529,7 @@
    "url": "https://jooble.org/jdp/-4952886006475401448",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50548,7 +50548,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50566,7 +50566,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50585,7 +50585,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50603,7 +50603,7 @@
    "url": "https://jooble.org/jdp/-4219189115992973782",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50623,7 +50623,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 5,
@@ -50641,7 +50641,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-vp-product-management-6sense-1138424",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -58956,7 +58956,7 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -58976,7 +58976,7 @@
    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -58995,7 +58995,7 @@
    "url": "https://weworkremotely.com/remote-jobs/clover-health-associate-general-counsel-sec-corporate-governance",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59012,7 +59012,7 @@
    "url": "https://jooble.org/jdp/-936846567450819532",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59030,7 +59030,7 @@
    "url": "https://jooble.org/jdp/-3797326843910069345",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59048,7 +59048,7 @@
    "url": "https://jooble.org/jdp/-976640275374101453",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59066,7 +59066,7 @@
    "url": "https://jooble.org/jdp/-3795876893189068455",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59084,7 +59084,7 @@
    "url": "https://jooble.org/jdp/7347393046764554489",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59102,7 +59102,7 @@
    "url": "https://jooble.org/jdp/-3734512315701175244",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59120,7 +59120,7 @@
    "url": "https://jooble.org/jdp/5334621993579641612",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59138,7 +59138,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59154,7 +59154,7 @@
    "url": "https://jooble.org/jdp/1255401772253782200",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   },
   {
    "score": 0,
@@ -59170,7 +59170,7 @@
    "url": "https://jooble.org/jdp/871810322091719711",
    "drafted": false,
    "pdf": "",
-   "recent": true
+   "recent": false
   }
  ],
  "history": [
