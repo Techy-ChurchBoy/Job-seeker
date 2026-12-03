@@ -1,40 +1,5 @@
 [
  {
-  "last_run": "2026-11-23T10:18+00:00",
-  "report": [
-   "Last run: 2026-11-23T10:18+00:00 UTC.",
-   "The search checked 10 job sources and 10 responded. It found 330 postings in total, and 173 matched your skills.",
-   "13 postings were scored against your CV this run.",
-   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
-   "2 cover letters were written.",
-   "Overall, 20 postings currently qualify for an email (score 40 or more, no blockers)."
-  ],
-  "summary": [
-   "- remotive: 16 fetched, 2 passed filter",
-   "- himalayas: 20 fetched, 10 passed filter",
-   "- workingnomads: 37 fetched, 10 passed filter",
-   "- jobicy: 43 fetched, 37 passed filter",
-   "- remoteok: 100 fetched, 51 passed filter",
-   "- greenhouse: 68 fetched, 37 passed filter",
-   "- lever: 0 fetched, 0 passed filter",
-   "- ashby: 0 fetched, 0 passed filter",
-   "- smartyacad: 46 fetched, 26 passed filter",
-   "- jooble: 0 fetched, 0 passed filter",
-   "  - Greenhouse Moniepoint: 68 jobs",
-   "  - Greenhouse Flutterwave: FAILED ('jobs')",
-   "  - Greenhouse Andela: FAILED ('jobs')",
-   "  - Dixcover Hub: opened 12 linked pages",
-   "- 22 jobs older than 30 days skipped",
-   "- 13 new jobs sent to scoring",
-   "- Top scores (threshold is 55):",
-   "  - 50: Remote Academic Administrators at Learnsignal. Blockers: none",
-   "  - 40: Accounts Payable Specialist at Samsara. Blockers: Requirement to be based in or fully remote within Mexico.",
-   "  - 25: Customer Relationship &#038; Client Retention Virtual Assistant at Talentbridging. Blockers: none",
-   "  - 15: Implementation Consultant at Samsara. Blockers: Residency in Canada required",
-   "  - 15: Bomen Advisory Is Hiring Executive Marketers at Dixcover Hub listing. Blockers: The role requires strong marketing and sales skills rather than accounting or finance expertise."
-  ]
- },
- {
   "last_run": "2026-11-23T11:57+00:00",
   "report": [
    "Last run: 2026-11-23T11:57+00:00 UTC.",
@@ -2503,6 +2468,49 @@
    "  - 75: Accounting Assistant at Best Point Education & Behavioral Health. Blockers: Job location is Cincinnati, OH, United States, whereas the candidate is based in Nigeria and seeks Nigeria or remote roles.",
    "  - 55: Accounting Assistant at CRMG. Blockers: Location mismatch (job is onsite in Tigard, OR, USA)",
    "  - 45: Remote Human Resources Intern at GAO Tek Inc. Blockers: none"
+  ]
+ },
+ {
+  "last_run": "2026-12-03T06:54+00:00",
+  "report": [
+   "Last run: 2026-12-03T06:54+00:00 UTC.",
+   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
+   "These sources could not be reached: themuse.",
+   "80 postings were scored against your CV this run.",
+   "These company boards could not be read, so their names need checking: Greenhouse Flutterwave, Greenhouse Andela.",
+   "4 cover letters were written.",
+   "No application emails were sent this run.",
+   "Overall, 136 postings meet the score rules (40 or more, no blockers). 12 of them list a contact address the bot can email; the rest need the application link."
+  ],
+  "summary": [
+   "- remotive: 16 fetched, 2 passed filter",
+   "- himalayas: 20 fetched, 7 passed filter",
+   "- workingnomads: 38 fetched, 13 passed filter",
+   "- jobicy: 50 fetched, 44 passed filter",
+   "- remoteok: 100 fetched, 48 passed filter",
+   "- greenhouse: 71 fetched, 34 passed filter",
+   "- lever: 0 fetched, 0 passed filter",
+   "- ashby: 0 fetched, 0 passed filter",
+   "- smartrecruiters: 0 fetched, 0 passed filter",
+   "- workable: 0 fetched, 0 passed filter",
+   "- smartyacad: 46 fetched, 20 passed filter",
+   "- jooble: 491 fetched, 416 passed filter",
+   "- arbeitnow: 50 fetched, 22 passed filter",
+   "- themuse: FAILED (404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=0&descending=true)",
+   "- weworkremotely: 100 fetched, 44 passed filter",
+   "- web_search_jobs: 0 fetched, 0 passed filter",
+   "  - Greenhouse Moniepoint: 71 jobs",
+   "  - Greenhouse Flutterwave: FAILED ('jobs')",
+   "  - Greenhouse Andela: FAILED ('jobs')",
+   "  - Dixcover Hub: opened 14 linked pages",
+   "- 71 jobs older than 30 days skipped",
+   "- 80 new jobs sent to scoring",
+   "- Top scores (threshold is 55):",
+   "  - 75: Accounting Assistant at Jillamy. Blockers: none",
+   "  - 75: Accounting Assistant at Jillamy. Blockers: none",
+   "  - 45: Finance Administrator at The Old Dominion Group. Blockers: US location requirement (Candidate is in Nigeria)",
+   "  - 45: Accounting Assistant at API Heat Transfer. Blockers: On-site job in Franklin, WI, USA, while candidate is in Nigeria and requires remote or Nigeria-based roles.",
+   "  - 35: Analyst II, Treasury Operations at Coinbase. Blockers: Requires 1+ years of direct, hands-on experience specifically in treasury operations, banking operations or financial operations with bank account administration."
   ]
  }
 ]

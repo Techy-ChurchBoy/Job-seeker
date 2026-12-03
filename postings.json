@@ -52798,5 +52798,1571 @@
   "company": "The University of Alabama",
   "source": "Jooble",
   "updated": "2026-12-03T06:10:14+00:00"
+ },
+ "https://jooble.org/jdp/2073804787374639707": {
+  "url": "https://jooble.org/jdp/2073804787374639707",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 75,
+  "reason": "The job matches the candidate's accounting background and experience in billing and reconciliations, though the temporary US-based role may involve geographical constraints.",
+  "blockers": "",
+  "skill_gaps": "customer collections experience",
+  "title": "Accounting Assistant",
+  "company": "Jillamy",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:47+00:00",
+  "drafted": true
+ },
+ "https://jooble.org/jdp/-4169587680276835617": {
+  "url": "https://jooble.org/jdp/-4169587680276835617",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 45,
+  "reason": "The job matches the candidate's financial administration and ERP skills, but it is located in the US (Midlothian, VA) while the candidate is in Nigeria and seeking Nigeria or remote work.",
+  "blockers": "US location requirement (Candidate is in Nigeria)",
+  "skill_gaps": "Outlook",
+  "title": "Finance Administrator",
+  "company": "The Old Dominion Group",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:55+00:00",
+  "drafted": true
+ },
+ "https://jooble.org/jdp/-7604904094959886595": {
+  "url": "https://jooble.org/jdp/-7604904094959886595",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring",
+   "drafted": "letters"
+  },
+  "score": 45,
+  "reason": "The job matches the candidate's accounting background and junior level, but the location in Franklin, WI conflicts with the candidate's location and remote requirements.",
+  "blockers": "On-site job in Franklin, WI, USA, while candidate is in Nigeria and requires remote or Nigeria-based roles.",
+  "skill_gaps": "manufacturing accounting experience",
+  "title": "Accounting Assistant",
+  "company": "API Heat Transfer",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:55:04+00:00",
+  "drafted": true
+ },
+ "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations": {
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 35,
+  "reason": "The candidate has general finance operations experience and banking familiarity from their junior accountant role, but lacks the specific 1+ years of dedicated treasury operations, bank administration, and KYC management experience required for this Analyst II position.",
+  "blockers": "Requires 1+ years of direct, hands-on experience specifically in treasury operations, banking operations or financial operations with bank account administration.",
+  "skill_gaps": "treasury operations; bank account administration; KYC documentation processes; user access controls on financial platforms; AML frameworks",
+  "title": "Analyst II, Treasury Operations",
+  "company": "Coinbase",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428": {
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 25,
+  "reason": "This is a senior-level HR and people operations role which does not align with the candidate's core background in accounting and finance.",
+  "blockers": "Senior role requiring significant prior HR/People operations experience not possessed by the candidate.",
+  "skill_gaps": "People operations; global employment; HR systems; employee relations; compensation and benefits",
+  "title": "Senior Associate People Team",
+  "company": "Coefficient Giving",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1": {
+  "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires 5+ years of relevant experience, far exceeding the candidate's junior experience level.",
+  "blockers": "5+ years of relevant experience required",
+  "skill_gaps": "IT product management; workplace technology lifecycle management; vendor management",
+  "title": "IT Product Manager",
+  "company": "Affirm",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/affirm-it-product-manager": {
+  "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The candidate lacks the 5+ years of relevant experience explicitly required for this IT Product Manager role.",
+  "blockers": "5+ years of relevant experience required",
+  "skill_gaps": "product management experience; vendor management; IT roadmap development",
+  "title": "IT Product Manager",
+  "company": "Affirm",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager": {
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a senior-level operations and systems management role requiring extensive experience with specific enterprise platforms like Salesforce, Zendesk, and Planhat, which heavily misaligns with the candidate's junior accounting background.",
+  "blockers": "Senior individual contributor role requiring years of specialized CRM and Customer Success operations experience.",
+  "skill_gaps": "Planhat; Salesforce; Gong; Zendesk; Databricks; AI vision roadmap execution; Customer Success operations",
+  "title": "Customer Success Business Operations Manager",
+  "company": "Dropbox",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-customer-success-manager-east": {
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-manager-east",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a technical Customer Success Manager role focused on software development lifecycles and DevSecOps platforms, which completely misaligns with the candidate's finance, accounting, and operational skill set.",
+  "blockers": "Mandatory background in software development/DevSecOps and technical customer success management.",
+  "skill_gaps": "Git; continuous integration; continuous deployment; DevSecOps platforms; customer success management",
+  "title": "Customer Success Manager - East",
+  "company": "GitLab",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance": {
+  "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a senior Product Manager role requiring extensive experience shipping consumer products, which does not match the candidate's junior accounting and finance profile.",
+  "blockers": "Extensive product management experience shipping consumer products required.",
+  "skill_gaps": "product management; consumer product strategy; ML engineering partnership; experimentation roadmap",
+  "title": "Product Manager, Ecosystem Relevance",
+  "company": "Reddit",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2": {
+  "url": "https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The role requires 4-6 years of experience working with global customers, which significantly exceeds the candidate's experience level.",
+  "blockers": "4-6 years of experience working with global customers required",
+  "skill_gaps": "global customer support; telecom operations",
+  "title": "Phone Numbers Operations Specialist 2",
+  "company": "Twilio",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing": {
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires 4+ years of marketing analytics experience and advanced SQL/Python pipeline skills, which significantly exceeds the candidate's background.",
+  "blockers": "4+ years in marketing or growth analytics, advanced SQL on large event and cost tables, and experience changing production pipeline code (Python/Airflow)",
+  "skill_gaps": "Marketing analytics; Advanced SQL; Python; Airflow; MMP attribution; Hex or Superset",
+  "title": "Marketing Insights Analyst, Growth Marketing",
+  "company": "Coinbase",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-account-executive-euler-1138438": {
+  "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "This is a B2B SaaS outbound sales and account executive role requiring direct sales experience, which completely misaligns with the candidate's finance and accounting background.",
+  "blockers": "2+ years of B2B SaaS outbound sales experience required",
+  "skill_gaps": "B2B SaaS outbound sales; cold outreach; HubSpot CRM; full-cycle sales execution",
+  "title": "Account Executive",
+  "company": "EULER",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429": {
+  "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires physical residency in specific Canadian cities (Toronto, Ottawa, Halifax, or Calgary), which the candidate based in Nigeria does not meet.",
+  "blockers": "Candidate must be resident in Toronto, Ottawa, Halifax, or Calgary",
+  "skill_gaps": "cybersecurity; IT risk; governance",
+  "title": "Cyber Support Analyst",
+  "company": "Spirit Omega Inc.",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://jooble.org/jdp/4534869754390539673": {
+  "url": "https://jooble.org/jdp/4534869754390539673",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 15,
+  "reason": "The job requires physical presence in Stevens Point, Wisconsin, United States, and the candidate is located in Nigeria.",
+  "blockers": "Requires location in Stevens Point, WI, USA; candidate is in Nigeria.",
+  "skill_gaps": "car rental operations; customer service",
+  "title": "Management Trainee Intern - Stevens Point",
+  "company": "Enterprise",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam": {
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires customer success management in Latin America targeting regional clients, which does not align with the candidate's finance, accounting, and operations profile.",
+  "blockers": "Candidate is not located in LATAM (Brazil or Mexico) as required for the region-specific role.",
+  "skill_gaps": "GitLab platform expertise; DevSecOps knowledge; LATAM customer success experience; Spanish or Portuguese language proficiency",
+  "title": "Customer Success LATAM",
+  "company": "GitLab",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative": {
+  "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior HR operations and legal role requiring specialized Austrian trade law representation, which completely misaligns with the candidate's entry-level accounting and finance profile.",
+  "blockers": "Requires experienced Austrian staffing and workforce-compliance professional and formally appointed Trade Law Representative",
+  "skill_gaps": "Austrian trade law; HR operations; workforce compliance; legal representation",
+  "title": "HR Operations Manager & Austria Trade Law Representative",
+  "company": "Justworks",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea": {
+  "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a specialized software engineering role requiring deep technical infrastructure and platform administration skills that do not align with the candidate's finance and accounting background.",
+  "blockers": "None",
+  "skill_gaps": "software engineering; Google Workspace administration; Slack Enterprise Grid administration; identity management and Okta; scripting and automation APIs; macOS device management",
+  "title": "Enterprise Platform Engineer, EMEA",
+  "company": "Abnormal",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/databricks-enterprise-account-executive-cpg-vertical": {
+  "url": "https://weworkremotely.com/remote-jobs/databricks-enterprise-account-executive-cpg-vertical",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior enterprise sales role requiring over 10 years of experience, whereas the candidate is an entry-level junior accountant.",
+  "blockers": "Requires 10+ years of Enterprise Sales experience and senior field sales background which the candidate completely lacks.",
+  "skill_gaps": "Enterprise sales; SaaS consumption selling; Fortune 500 account management; Salesforce",
+  "title": "Enterprise Account Executive - CPG Vertical",
+  "company": "Databricks",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/pinterest-sr-project-program-manager-quality-trust-safety": {
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-project-program-manager-quality-trust-safety",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level trust and safety program management role requiring deep specialized domain expertise that does not align with the candidate's entry-level accounting and finance background.",
+  "blockers": "Senior-level role requiring deep specialized QA and Trust & Safety expertise; location restricted to US remote.",
+  "skill_gaps": "Trust & Safety expertise; BPO performance management; content moderation quality assurance; precision/recall analysis",
+  "title": "Sr. Project & Program Manager, Quality - Trust & Safety",
+  "company": "Pinterest",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/keeper-security-msp-account-executive-smb-anz": {
+  "url": "https://weworkremotely.com/remote-jobs/keeper-security-msp-account-executive-smb-anz",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is an outbound sales and account executive role focusing on cybersecurity software, which does not utilize the candidate's finance, accounting, or administrative skills.",
+  "blockers": "Candidate must be able to work remotely from Sydney, New South Wales, Australia.",
+  "skill_gaps": "B2B sales; cybersecurity software; Salesforce; channel partner development; virtual product demos",
+  "title": "MSP Account Executive (SMB), ANZ",
+  "company": "Keeper Security",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery": {
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level product management role requiring extensive technical ads product experience, which does not align with the candidate's junior accounting and finance background.",
+  "blockers": "Senior-level experience in ads product management required",
+  "skill_gaps": "product management; ads quality delivery; technical roadmap execution; engineering collaboration; PMM experience",
+  "title": "Sr. Product Manager, Ads Quality Delivery",
+  "company": "Pinterest",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:26+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/everpure-account-executive-healthcare-belux": {
+  "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-healthcare-belux",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior B2B sales role in healthcare technology requiring an active local network in Belgium and fluency in Dutch and French, none of which match the candidate's profile.",
+  "blockers": "Senior enterprise sales experience, active network in Belgian healthcare, fluency in Dutch and French required.",
+  "skill_gaps": "enterprise sales; healthcare industry experience; Belgian public procurement; Dutch and French language; data centre architecture",
+  "title": "Account Executive, Healthcare (BeLux)",
+  "company": "Everpure",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/collibra-senior-enterprise-ai-account-executive": {
+  "url": "https://weworkremotely.com/remote-jobs/collibra-senior-enterprise-ai-account-executive",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior sales executive role requiring 7+ years of enterprise SaaS sales experience, which completely misaligns with the candidate's background in junior accounting and finance.",
+  "blockers": "7+ years of enterprise SaaS sales experience required; candidate has junior accounting experience.",
+  "skill_gaps": "enterprise SaaS sales; hunting net-new logos; quota attainment track record; Salesforce forecasting",
+  "title": "Senior Enterprise AI Account Executive",
+  "company": "Collibra",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-oregon-washington": {
+  "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-oregon-washington",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior B2B tech sales role requiring 5+ years of outside sales experience, which completely misaligns with the candidate's background in junior accounting and finance.",
+  "blockers": "Requires 5+ years of outside sales experience with a focus on new logo acquisition, which the candidate lacks.",
+  "skill_gaps": "outside sales; B2B quota-carrying sales; enterprise storage technology sales; territory management",
+  "title": "Account Executive, Commercial (Oregon/Washington)",
+  "company": "Everpure",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market-german": {
+  "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market-german",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a customer success and account management role focused on German-speaking mid-market clients, which does not utilize the candidate's accounting, finance, or operations skill set.",
+  "blockers": "Fluent German language requirement not met",
+  "skill_gaps": "German language proficiency; customer success management; account renewal negotiation",
+  "title": "Customer Success Account Manager, Mid-Market - German",
+  "company": "Samsara",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/zscaler-manager-internal-audit-risk-management-investigations": {
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-manager-internal-audit-risk-management-investigations",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior management role requiring extensive audit and investigation experience that far exceeds the candidate's junior, entry-level background.",
+  "blockers": "Senior management position requiring substantial prior leadership experience in internal audit and risk management that the candidate lacks.",
+  "skill_gaps": "internal audit leadership; risk management; fraud investigations; cybersecurity audit; cloud environment review; SQL; Snowflake; ML",
+  "title": "Manager, Internal Audit, Risk Management & Investigations",
+  "company": "Zscaler",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality-1": {
+  "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality-1",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior-level product management role requiring extensive experience in machine learning and ads quality, completely misaligned with the candidate's entry-level finance and accounting profile.",
+  "blockers": "Requires Principal Product Manager experience and advanced technical expertise in ads quality and machine learning; candidate lacks required seniority and product management background.",
+  "skill_gaps": "product management; machine learning; ads quality; system design; ranking and relevance systems",
+  "title": "Principal Product Manager, Ads Quality",
+  "company": "Instacart",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering": {
+  "url": "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The role requires 5+ years of experience in technical incident management, which far exceeds the candidate's junior-level experience.",
+  "blockers": "5+ years of experience in incident management",
+  "skill_gaps": "technical product incident management; infrastructure incident response; incident response program building",
+  "title": "Incident Response Manager - Product & Engineering",
+  "company": "Anthropic",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll": {
+  "url": "https://weworkremotely.com/remote-jobs/mercury-engineering-manager-payroll",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "This is a senior engineering management role requiring extensive software engineering leadership and technical experience, which does not match the candidate's background as a junior management accountant.",
+  "blockers": "Requires extensive experience as a software engineering manager and technical lead, which the candidate lacks.",
+  "skill_gaps": "software engineering leadership; people management of engineers; system architecture; payroll software engineering; technical hiring and team scaling",
+  "title": "Engineering Manager - Payroll",
+  "company": "Mercury",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/8020248519069512581": {
+  "url": "https://jooble.org/jdp/8020248519069512581",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires an active CPA, EA, or Attorney credential which the candidate does not hold.",
+  "blockers": "Required active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "tax preparation experience; extensive knowledge of tax laws",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/7281906785652302584": {
+  "url": "https://jooble.org/jdp/7281906785652302584",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires an active CPA or EA certification and extensive tax experience, which the candidate lacks.",
+  "blockers": "Active professional certification (EA or CPA) required",
+  "skill_gaps": "tax preparation; tax laws",
+  "title": "Remote Tax Advisor (m/w/d)",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-6935507225354448666": {
+  "url": "https://jooble.org/jdp/-6935507225354448666",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the mandatory professional credentials (EA or CPA) required for this tax accountant role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "tax preparation; extensive knowledge of tax laws",
+  "title": "Remote Tax Accountant",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/6402252375039168923": {
+  "url": "https://jooble.org/jdp/6402252375039168923",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the required active professional tax credentials (EA, CPA, or Attorney) and US tax experience.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Attorney) required",
+  "skill_gaps": "US tax preparation; federal and state 1040 tax returns",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/2870014222102921455": {
+  "url": "https://jooble.org/jdp/2870014222102921455",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the mandatory CPA or EA certification required for this tax accountant role.",
+  "blockers": "Active unrestricted CPA or EA credential required.",
+  "skill_gaps": "tax preparation; US tax law knowledge",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-2712023687667119311": {
+  "url": "https://jooble.org/jdp/-2712023687667119311",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the mandatory professional tax credentials (EA, CPA, or Practicing Attorney) required for this tax role.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney required",
+  "skill_gaps": "tax preparation; federal tax compliance",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-1994181567621219289": {
+  "url": "https://jooble.org/jdp/-1994181567621219289",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires an active US professional tax credential like an EA, CPA, or attorney, which the candidate does not possess.",
+  "blockers": "Requires active unrestricted US credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "US tax law knowledge; tax preparation experience; EA or CPA credential",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-555561226915943131": {
+  "url": "https://jooble.org/jdp/-555561226915943131",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the mandatory professional certifications (EA or CPA) and required tax experience specified for the role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "Tax preparation; tax laws",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-9069371196892321646": {
+  "url": "https://jooble.org/jdp/-9069371196892321646",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The job requires an active CPA or EA certification and US tax experience, none of which the candidate possesses.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "tax preparation; US tax laws; EA or CPA credential",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-6862285853218782341": {
+  "url": "https://jooble.org/jdp/-6862285853218782341",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate lacks the mandatory US professional tax credentials (CPA or EA) and US tax preparation experience required for the role.",
+  "blockers": "Active unrestricted CPA or EA credential required",
+  "skill_gaps": "US tax preparation; EA certification; CPA certification",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-7935053061377233655": {
+  "url": "https://jooble.org/jdp/-7935053061377233655",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 10,
+  "reason": "The candidate is located in Nigeria, whereas this internship is physically located in Utah, United States, presenting a geographic and relocation blocker.",
+  "blockers": "Required to be resident in or local to the United States (Utah)",
+  "skill_gaps": "",
+  "title": "Management Trainee Spring Internship - St. George",
+  "company": "Enterprise",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer": {
+  "url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior-level technical information security engineering role requiring specialized cybersecurity expertise completely unrelated to the candidate's finance, accounting, and administrative profile.",
+  "blockers": "Senior role requiring deep technical cybersecurity engineering experience that the candidate lacks.",
+  "skill_gaps": "enterprise security engineering; software architecture; cybersecurity; data security compliance; security controls implementation",
+  "title": "Senior Enterprise Security Engineer",
+  "company": "Upstart",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-northcentral": {
+  "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-northcentral",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires 7+ years of experience in enterprise sales engineering and deep public cloud infrastructure expertise, which completely misaligns with an entry-level accounting candidate.",
+  "blockers": "7+ years of experience in Sales Engineering required; technical public cloud and Kubernetes expertise required",
+  "skill_gaps": "Enterprise sales engineering; public cloud infrastructure; Kubernetes; APM tracing",
+  "title": "Enterprise Sales Engineer - NorthCentral",
+  "company": "Datadog",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/cribl-regional-sales-manager-houston-enterprise": {
+  "url": "https://weworkremotely.com/remote-jobs/cribl-regional-sales-manager-houston-enterprise",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior enterprise sales role requiring 4+ years of specific tech sales experience, which completely misaligns with the candidate's profile in accounting and finance.",
+  "blockers": "4+ years of quota-carrying Enterprise Security sales experience required; candidate is an entry-level accountant.",
+  "skill_gaps": "Enterprise sales; MEDDIC; quota carrying; IT/Security sales",
+  "title": "Regional Sales Manager, Houston (Enterprise)",
+  "company": "Cribl",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality": {
+  "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior-level product management role requiring extensive experience in Ads Quality and machine learning systems, which completely misaligns with the candidate's entry-level accounting and finance background.",
+  "blockers": "Senior-level role requiring extensive product management experience in ads quality and machine learning systems, far exceeding the candidate's junior profile.",
+  "skill_gaps": "Product management; machine learning systems; ads quality strategy; SQL; Python; stakeholder management for tech",
+  "title": "Principal Product Manager, Ads Quality",
+  "company": "Instacart",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/-2114573033876874962": {
+  "url": "https://jooble.org/jdp/-2114573033876874962",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires an active unrestricted CPA, EA, or Attorney credential which the candidate completely lacks.",
+  "blockers": "Requires active unrestricted credential such as CPA or EA",
+  "skill_gaps": "US tax law; tax preparation",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:27+00:00"
+ },
+ "https://jooble.org/jdp/9102569313728688251": {
+  "url": "https://jooble.org/jdp/9102569313728688251",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the mandatory active CPA or EA professional tax credentials required for this role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "tax preparation; US tax law",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-2402038369525070955": {
+  "url": "https://jooble.org/jdp/-2402038369525070955",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the mandatory active unrestricted professional credential such as an EA, CPA, or practicing attorney required for this role.",
+  "blockers": "Requires active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "US tax law knowledge; tax preparation experience",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/1782384530857100358": {
+  "url": "https://jooble.org/jdp/1782384530857100358",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the mandatory active unrestricted credential (EA, CPA, or Practicing Attorney) required for the role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "US tax preparation; federal and state individual 1040 tax returns",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/2863819871286824674": {
+  "url": "https://jooble.org/jdp/2863819871286824674",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the mandatory active unrestricted CPA or EA credential required for this tax expert role.",
+  "blockers": "Requires an active unrestricted CPA, EA, or Attorney credential which the candidate lacks.",
+  "skill_gaps": "US tax law knowledge; CPA; EA",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-426899574712797928": {
+  "url": "https://jooble.org/jdp/-426899574712797928",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not hold the mandatory active CPA, EA, or Attorney credential required for this tax role.",
+  "blockers": "Requires an active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "US tax law knowledge; tax preparation experience",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-6795979611600228501": {
+  "url": "https://jooble.org/jdp/-6795979611600228501",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the mandatory active unrestricted credential such as a CPA or EA required for the role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "tax preparation; US tax laws",
+  "title": "Remote Tax Accountant",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/2058919738337754087": {
+  "url": "https://jooble.org/jdp/2058919738337754087",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The job requires an active CPA or EA certification, which the candidate lacks.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney required",
+  "skill_gaps": "CPA; EA; tax preparation; extensive tax law knowledge",
+  "title": "Tax Accountant - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-5488015435585092152": {
+  "url": "https://jooble.org/jdp/-5488015435585092152",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires an active CPA or EA certification, which the candidate does not hold.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "tax preparation; US tax law",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-7555912652088949658": {
+  "url": "https://jooble.org/jdp/-7555912652088949658",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate lacks the mandatory professional tax credential (EA, CPA, or Attorney) required for this tax role.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "tax preparation; US tax law knowledge",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-8103504854172988736": {
+  "url": "https://jooble.org/jdp/-8103504854172988736",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate lacks the required active unrestricted CPA or EA credential and the 2+ years of US tax return experience.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required; 2+ years of US tax return preparation experience required",
+  "skill_gaps": "US tax return preparation; EA credential; CPA credential",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-3257497056117412494": {
+  "url": "https://jooble.org/jdp/-3257497056117412494",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires active professional credentials such as a CPA or EA which the candidate does not possess.",
+  "blockers": "Active unrestricted credential (EA, CPA, or Practicing Attorney) required",
+  "skill_gaps": "Tax preparation; US tax law knowledge",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-2958756599332450805": {
+  "url": "https://jooble.org/jdp/-2958756599332450805",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires an active unrestricted CPA, EA, or Attorney credential which the candidate completely lacks.",
+  "blockers": "Active unrestricted professional credential (CPA, EA, or Attorney) required",
+  "skill_gaps": "US tax preparation experience; extensive knowledge of US tax laws; CPA or EA credential",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-5654328469687754049": {
+  "url": "https://jooble.org/jdp/-5654328469687754049",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate does not possess the required professional tax credentials (EA, CPA, or Attorney) explicitly mandated for the role.",
+  "blockers": "Active unrestricted credential such as EA, CPA, or Practicing Attorney required",
+  "skill_gaps": "tax preparation; US tax law knowledge",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-4952886006475401448": {
+  "url": "https://jooble.org/jdp/-4952886006475401448",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires an active unrestricted CPA, EA, or practicing attorney credential with extensive tax experience, which the candidate completely lacks.",
+  "blockers": "Active unrestricted CPA, EA, or Practicing Attorney credential required.",
+  "skill_gaps": "tax preparation experience; extensive knowledge of tax laws",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435": {
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The candidate is a junior finance professional based in Nigeria, whereas this is a senior US-only health-plan customer success role requiring 7+ years of specific healthcare experience.",
+  "blockers": "Location: US Only; Experience: 7+ years required (candidate has under 1 year); Industry: Healthcare/payer experience required",
+  "skill_gaps": "healthcare program management; payer knowledge; enterprise client delivery; SaaS implementation",
+  "title": "Senior Customer Success Manager, Health Plans",
+  "company": "Urrly",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434": {
+  "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires US citizenship, US-only location, and 3-5+ years of experience working with financial regulators or building AML programs, none of which the candidate possesses.",
+  "blockers": "US citizenship required; US only location; 3-5+ years of relevant regulatory/AML experience required",
+  "skill_gaps": "regulatory customer success; AML compliance programs; blockchain analysis tools",
+  "title": "Customer Success Manager, Financial Institutions",
+  "company": "TRM Labs",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427": {
+  "url": "https://remoteOK.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior executive Vice President role requiring extensive leadership experience, which does not match the candidate's entry-level profile.",
+  "blockers": "Senior executive level (VP) role requiring extensive experience far exceeding the candidate's junior profile; US location requirement.",
+  "skill_gaps": "executive leadership; agency experience; portfolio management; strategic project delivery",
+  "title": "VP Project Delivery",
+  "company": "Avalere Health ",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-4219189115992973782": {
+  "url": "https://jooble.org/jdp/-4219189115992973782",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "The role requires senior-level payroll expertise based in the US, which does not match the candidate's entry-level profile or Nigerian location.",
+  "blockers": "Senior experience required; US location requirement",
+  "skill_gaps": "payroll management; US payroll tax; HR systems",
+  "title": "Senior Payroll Specialist",
+  "company": "Blain's Farm & Fleet",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426": {
+  "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a sales and account executive role based in Australia that requires outbound pipeline generation and cybersecurity sales, which completely misaligns with the candidate's finance and accounting background.",
+  "blockers": "Required to be located in Sydney, New South Wales (Oceania) and candidate is in Nigeria; purely sales-focused role requiring prior B2B sales experience.",
+  "skill_gaps": "salesforce; channel sales; cybersecurity product knowledge; outbound prospecting; account executive experience",
+  "title": "MSP Account Executive (SMB), ANZ",
+  "company": "Keeper Security",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-vp-product-management-6sense-1138424": {
+  "url": "https://remoteOK.com/remote-jobs/remote-vp-product-management-6sense-1138424",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 5,
+  "reason": "This is a senior executive role (VP, Product Management) requiring extensive leadership experience, which does not match the candidate's entry-level profile.",
+  "blockers": "Executive/VP level experience required; US only location",
+  "skill_gaps": "product management leadership; executive management; data product strategy",
+  "title": "VP, Product Management",
+  "company": "6sense",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer": {
+  "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "This is a senior software engineering and database reliability role requiring 6+ years of specialized technical experience, which completely misaligns with the candidate's entry-level accounting and finance background.",
+  "blockers": "6+ years of senior database reliability engineering experience required",
+  "skill_gaps": "database reliability engineering; infrastructure engineering; software engineering; database internals; production system administration",
+  "title": "Senior Database Reliability Engineer",
+  "company": "Sezzle",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://weworkremotely.com/remote-jobs/clover-health-associate-general-counsel-sec-corporate-governance": {
+  "url": "https://weworkremotely.com/remote-jobs/clover-health-associate-general-counsel-sec-corporate-governance",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "This is a senior legal role requiring a qualified attorney to serve as Associate General Counsel, which completely misaligns with the candidate's profile.",
+  "blockers": "Requires a qualified lawyer / Juris Doctor / General Counsel credential which the candidate does not have.",
+  "skill_gaps": "SEC compliance law; corporate governance legal advisory; capital markets legal counsel; public company legal expertise",
+  "title": "Associate General Counsel, SEC & Corporate Governance",
+  "company": "Clover Health",
+  "source": "We Work Remotely",
+  "updated": "2026-12-03T06:54:28+00:00"
+ },
+ "https://jooble.org/jdp/-936846567450819532": {
+  "url": "https://jooble.org/jdp/-936846567450819532",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax law expertise for this specialized role.",
+  "blockers": "Requires active unrestricted CPA or EA credential, which the candidate lacks.",
+  "skill_gaps": "US tax law knowledge; CPA or EA certification",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/-3797326843910069345": {
+  "url": "https://jooble.org/jdp/-3797326843910069345",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax preparation experience.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney required",
+  "skill_gaps": "US tax preparation; federal and state individual 1040 tax returns; EA or CPA credential",
+  "title": "Remote Tax Expert",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/-976640275374101453": {
+  "url": "https://jooble.org/jdp/-976640275374101453",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires an active unrestricted CPA, EA, or practicing attorney credential, which the candidate lacks.",
+  "blockers": "Requires active CPA, EA, or practicing attorney credential",
+  "skill_gaps": "tax preparation; US federal tax experience; CPA or EA credential",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/-3795876893189068455": {
+  "url": "https://jooble.org/jdp/-3795876893189068455",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the required mandatory professional credentials such as an active CPA or EA.",
+  "blockers": "Requires an active unrestricted credential: EA, CPA, or Practicing Attorney, which the candidate does not have.",
+  "skill_gaps": "Tax preparation experience; extensive knowledge of tax laws; EA or CPA certification",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/7347393046764554489": {
+  "url": "https://jooble.org/jdp/7347393046764554489",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate lacks the required active unrestricted CPA or EA credential and US tax law expertise.",
+  "blockers": "Active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "tax preparation experience; extensive knowledge of tax laws; US tax expertise",
+  "title": "Tax Expert (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/-3734512315701175244": {
+  "url": "https://jooble.org/jdp/-3734512315701175244",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate does not possess the mandatory active CPA or EA credential required for this tax advisor role.",
+  "blockers": "Must possess active unrestricted credential: EA, CPA, or Practicing Attorney",
+  "skill_gaps": "US tax preparation experience; extensive knowledge of tax laws; active CPA or EA credential",
+  "title": "Tax Advisor (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/5334621993579641612": {
+  "url": "https://jooble.org/jdp/5334621993579641612",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The role requires an active unrestricted CPA, EA, or Practicing Attorney credential along with 2+ years of recent tax experience, which the candidate lacks.",
+  "blockers": "Active CPA, EA, or Practicing Attorney credential required; 2+ years of recent tax experience required",
+  "skill_gaps": "US tax law knowledge; CPA or EA certification; tax preparation experience",
+  "title": "Tax Accountant (m/w/d) - Remote",
+  "company": "Intuit",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://remoteok.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436": {
+  "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate does not reside in the US as required by the job posting and lacks the mandatory 2-5 years of federal proposal pricing experience.",
+  "blockers": "Candidate must reside within the continental US; 2-5 years of experience supporting federal proposal pricing",
+  "skill_gaps": "federal government contracting cost structures; price-to-win methodologies; federal proposal pricing",
+  "title": "Proposal Pricing Analyst (Remote Opportunity)",
+  "company": "VetsEZ",
+  "source": "RemoteOK",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/1255401772253782200": {
+  "url": "https://jooble.org/jdp/1255401772253782200",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The job requires physical presence in Sonora, CA, USA, and the candidate is based in Nigeria without authorization to work in the United States.",
+  "blockers": "Requires residency/work authorization in the United States (Sonora, CA)",
+  "skill_gaps": "healthcare finance",
+  "title": "Finance Officer",
+  "company": "Adventist Health",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
+ },
+ "https://jooble.org/jdp/871810322091719711": {
+  "url": "https://jooble.org/jdp/871810322091719711",
+  "owners": {
+   "score": "scoring",
+   "reason": "scoring",
+   "blockers": "scoring",
+   "skill_gaps": "scoring",
+   "title": "scoring",
+   "company": "scoring",
+   "source": "scoring"
+  },
+  "score": 0,
+  "reason": "The candidate is located in Nigeria and does not have legal authorization or residency to work in Lebanon, Pennsylvania.",
+  "blockers": "Requirement to be resident in the US/Lebanon, PA.",
+  "skill_gaps": "none",
+  "title": "Summer 2027 Management Trainee Intern - Lebanon",
+  "company": "Enterprise",
+  "source": "Jooble",
+  "updated": "2026-12-03T06:54:29+00:00"
  }
 }
