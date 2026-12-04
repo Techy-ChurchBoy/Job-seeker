@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 06:46 UTC",
+ "generated": "2026-12-04 09:35 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 1882,
-    "limited": 1,
+    "week": 1785,
+    "limited": 0,
     "overloaded": 27,
-    "tokens_in": 2181824,
-    "tokens_out": 156656
+    "tokens_in": 2069203,
+    "tokens_out": 148565
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 131,
+    "week": 127,
     "limited": 0,
     "overloaded": 7,
-    "tokens_in": 227833,
-    "tokens_out": 106116
+    "tokens_in": 220764,
+    "tokens_out": 102851
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 128,
-    "limited": 128,
+    "week": 124,
+    "limited": 124,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -2571,7 +2571,7 @@
    "email": "support@weworkremotely.com",
    "score": "50",
    "url": "https://weworkremotely.com/remote-jobs/d2b-medical-virtual-assistant-reception-bookkeeping",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
@@ -2581,7 +2581,7 @@
    "email": "careers@ethicpath.co",
    "score": "65",
    "url": "https://jobs.smartyacad.com/talent-platform-operations-associate-at-ethicpath/",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
@@ -2591,7 +2591,7 @@
    "email": "myHR@precisionmedicinegrp.com",
    "score": "85",
    "url": "https://jobicy.com/jobs/153872-client-finance-analyst-i",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
@@ -2601,7 +2601,7 @@
    "email": "work@theragemediagroup.com",
    "score": "90",
    "url": "https://jobs.smartyacad.com/entry-level-and-mid-level-accountants-needed-at-rage-media-group/",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
@@ -2611,7 +2611,7 @@
    "email": "extrememindsofficialmail@gmail.com",
    "score": "50",
    "url": "https://jobs.smartyacad.com/administrative-assistant-at-extreme-minds-artistry/",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
