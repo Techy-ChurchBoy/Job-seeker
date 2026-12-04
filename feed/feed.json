@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 06:01 UTC",
+ "generated": "2026-12-04 06:46 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 1960,
+    "week": 1882,
     "limited": 1,
     "overloaded": 27,
-    "tokens_in": 2264451,
-    "tokens_out": 163130
+    "tokens_in": 2181824,
+    "tokens_out": 156656
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 144,
+    "week": 131,
     "limited": 0,
     "overloaded": 7,
-    "tokens_in": 250317,
-    "tokens_out": 116755
+    "tokens_in": 227833,
+    "tokens_out": 106116
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 132,
-    "limited": 132,
+    "week": 128,
+    "limited": 128,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -2621,7 +2621,7 @@
    "email": "hr@avtne.com",
    "score": "85",
    "url": "https://jobs.smartyacad.com/management-trainees-needed-at-avatar-new-energy-materials-company-limited/",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
