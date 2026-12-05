@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 06:46 UTC",
+ "generated": "2026-12-05 15:26 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 1504,
+    "week": 1393,
     "limited": 0,
     "overloaded": 18,
-    "tokens_in": 1735269,
-    "tokens_out": 124738
+    "tokens_in": 1606364,
+    "tokens_out": 115491
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 120,
+    "week": 107,
     "limited": 0,
     "overloaded": 7,
-    "tokens_in": 207855,
-    "tokens_out": 96095
+    "tokens_in": 184518,
+    "tokens_out": 85376
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 100,
-    "limited": 100,
+    "week": 96,
+    "limited": 96,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
