@@ -91,7 +91,7 @@ def plain_report(status, matches):
 
 
 # Keep this False until the dashboard is behind a login. Replies come from private mail.
-SHOW_REPLIES = False
+SHOW_REPLIES = True  # the dashboard is behind a password, so replies can show
 
 
 def load_replies():
@@ -267,6 +267,7 @@ def build():
         "paused": __import__("paused").is_paused(),
         "replies": [dict(r, recent=recent(r.get("received"))) for r in (load_replies() if SHOW_REPLIES else [])],
         "replies_hidden": (not SHOW_REPLIES) and os.path.exists("replies.json"),
+        "alerts": (json.load(open("job_alerts.json", encoding="utf-8")) if os.path.exists("job_alerts.json") else []),
         "paused": paused,
         "last_run": status.get("last_run"),
         "summary": status.get("summary", []),

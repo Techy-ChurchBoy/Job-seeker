@@ -157,11 +157,13 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
 
 <section class="page" id="page-replies">
   <h2>Replies</h2>
-  <p class="muted">Replies from organisations you've applied to, or job-related mail, from the last 30 days. Only sender and subject are read.</p>
+  <p class="muted">Replies to applications you sent, from the last 120 days. Matched by the reply's threading headers, the sender, or the subject. Only the first part of a message is read, and only to find a company or role name.</p>
   <div class="sub">Last 7 days</div>
   <div id="replies-new"></div>
   <div class="sub">Earlier</div>
   <div id="replies-old"></div>
+  <div class="sub">Job alerts (not replies)</div>
+  <div id="alerts"></div>
 </section>
 
 <section class="page" id="page-outreach">
@@ -398,6 +400,13 @@ function replyCard(r) {
   const head = el('div', 'row');
   head.append(el('b', null, r.company || r.from), el('span', 'muted', (r.received || '').slice(0, 16).replace('T', ' ') + ' UTC'));
   c.append(head, el('div', null, r.subject || '(no subject)'), el('div', 'muted', 'From ' + r.from + ' \u00b7 about ' + (r.application || 'your application')));
+  const a = link(r.url); if (a) { c.append(document.createElement('br'), a); }
+  return c;
+}
+
+function alertCard(r) {
+  const c = card();
+  c.append(el('b', null, r.subject || '(no subject)'), el('div', 'muted', r.from + ' \u00b7 ' + (r.received || '').slice(0, 16).replace('T', ' ') + ' UTC'));
   return c;
 }
 
@@ -528,6 +537,8 @@ function renderReplies(f) {
   fill(box.new, list.filter(r => r.recent), replyCard, 'No replies in the last 7 days.');
   fill(box.old, list.filter(r => !r.recent), replyCard, 'No earlier replies.');
   setBadge('badgeReplies', list.filter(r => r.recent).length);
+  const alerts = document.getElementById('alerts'); alerts.replaceChildren();
+  fill(alerts, f.alerts || [], alertCard, 'No job alerts.');
 }
 
 function renderHistory(f) {
