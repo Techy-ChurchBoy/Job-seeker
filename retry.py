@@ -124,7 +124,10 @@ def main():
     docs.attach(msg, sel, NAME)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
         smtp.login(SENDER, PASSWORD)
+        import sentlog
+        msg['Message-ID'] = sentlog.new_message_id(SENDER.split('@')[-1] if 'SENDER' in globals() else 'gmail.com')
         smtp.send_message(msg)
+        sentlog.add(msg['Message-ID'], {'email': str(msg['To']).lower(), 'subject': str(msg['Subject'])})
     new = not os.path.exists("applied.csv")
     with open("applied.csv", "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

@@ -145,7 +145,10 @@ def main(dry_run):
         try:
             with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
                 s.login(sender, pw)
+                import sentlog
+                msg['Message-ID'] = sentlog.new_message_id(SENDER.split('@')[-1] if 'SENDER' in globals() else 'gmail.com')
                 s.send_message(msg)
+                sentlog.add(msg['Message-ID'], {'email': str(msg['To']).lower(), 'subject': str(msg['Subject'])})
         except Exception as e:
             print(f"Send failed for {r['title']} at {r['company']}: {str(e)[:120]}. It will go to Gmail Drafts.")
             failed_urls.append(r["url"])

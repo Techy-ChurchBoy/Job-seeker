@@ -8,7 +8,8 @@ Job alerts (for example LinkedIn) are kept separately in job_alerts.json, so the
 Read-only. It reads only the sender, subject and date headers, never the message body, and it never marks
 mail as read or replies to anything. Needs env: GMAIL_ADDRESS, GMAIL_APP_PASSWORD.
 """
-import csv, email, imaplib, json, os
+import csv, email, imaplib, json, os, re
+import sentlog
 from datetime import datetime, timedelta, timezone
 from email.header import decode_header
 from email.utils import parseaddr, parsedate_to_datetime
@@ -57,9 +58,33 @@ def text(value):
 
 
 def fetch_headers(mail, msg_id):
-    _, data = mail.fetch(msg_id, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE MESSAGE-ID)])")
+    _, data = mail.fetch(msg_id, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE MESSAGE-ID IN-REPLY-TO REFERENCES)])")
     raw = next((part[1] for part in data if isinstance(part, tuple)), b"")
     return email.message_from_bytes(raw)
+
+
+def threaded(msg, sent_ids):
+    """A reply quotes our Message-ID in its In-Reply-To or References header. Strongest evidence there is."""
+    refs = " ".join([msg.get("In-Reply-To", "") or "", msg.get("References", "") or ""])
+    for mid in sent_ids:
+        if mid and mid in refs:
+            return sent_ids[mid]
+    return None
+
+
+def body_mentions(mail, msg_id, names):
+    """Reads the first part of the body only, in memory, to see whether it names one of our companies or roles.
+    Only the match is returned. The text is not stored."""
+    try:
+        _, data = mail.fetch(msg_id, "(BODY.PEEK[TEXT]<0.2000>)")
+    except imaplib.IMAP4.error:
+        return None
+    raw = next((part[1] for part in data if isinstance(part, tuple)), b"")
+    low = raw.decode("utf-8", "ignore").lower()
+    for name in names:
+        if name and name in low:
+            return name
+    return None
 
 
 def classify(addr, domain, subject, by_addr, by_domain, titles):
@@ -93,6 +118,11 @@ def main():
     replies = json.load(open(REPLIES_PATH, encoding="utf-8")) if os.path.exists(REPLIES_PATH) else []
     alerts = json.load(open(ALERTS_PATH, encoding="utf-8")) if os.path.exists(ALERTS_PATH) else []
     seen = {r["message_id"] for r in replies + alerts}
+    sent_ids = sentlog.load()
+    body_check = os.getenv("BODY_CHECK", "true").lower() == "true"
+    names = sorted({(i.get("company") or "").lower() for i in list(by_addr.values())} |
+                   {(t["title"]).lower() for t in titles}, key=len, reverse=True)
+    names = [n for n in names if len(n) >= 6]
     since = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)).strftime("%d-%b-%Y")
 
     mail = imaplib.IMAP4_SSL("imap.gmail.com")
@@ -108,7 +138,16 @@ def main():
             continue
         domain = addr.split("@")[-1]
         subject = text(msg.get("Subject"))
-        kind, info = classify(addr, domain, subject, by_addr, by_domain, titles)
+        kind, info = None, None
+        hit = threaded(msg, sent_ids)
+        if hit:
+            kind, info = "reply", {"company": hit.get("company", ""), "title": hit.get("title", ""), "url": hit.get("url", "")}
+        else:
+            kind, info = classify(addr, domain, subject, by_addr, by_domain, titles)
+        if kind is None and body_check and re.search(r"\\bre:|application|interview|shortlist|unfortunately", subject.lower()):
+            named = body_mentions(mail, msg_id, names)
+            if named:
+                kind, info = "reply", {"company": named, "title": "", "url": ""}
         if kind is None:
             continue
         try:

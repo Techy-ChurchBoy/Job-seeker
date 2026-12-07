@@ -103,7 +103,10 @@ def send(job, body_letter, to):
 
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(sender, pw)
+        import sentlog
+        msg['Message-ID'] = sentlog.new_message_id(SENDER.split('@')[-1] if 'SENDER' in globals() else 'gmail.com')
         s.send_message(msg)
+        sentlog.add(msg['Message-ID'], {'email': str(msg['To']).lower(), 'subject': str(msg['Subject'])})
 
 
 def main():
