@@ -144,7 +144,7 @@ def main():
             kind, info = "reply", {"company": hit.get("company", ""), "title": hit.get("title", ""), "url": hit.get("url", "")}
         else:
             kind, info = classify(addr, domain, subject, by_addr, by_domain, titles)
-        if kind is None and body_check and re.search(r"\\bre:|application|interview|shortlist|unfortunately", subject.lower()):
+        if kind is None and body_check and re.search(r"\bre:|application|interview|shortlist|unfortunately", subject.lower()):
             named = body_mentions(mail, msg_id, names)
             if named:
                 kind, info = "reply", {"company": named, "title": "", "url": ""}
