@@ -50,36 +50,61 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def pull():
+def prefix_for(user_id):
+    """The owner keeps files at the top level (as before). Other users get their own folder in the database."""
+    return "" if user_id in ("", "owner") else f"users/{user_id}/"
+
+
+def pull_into(workdir, prefix):
+    """Copies one user's saved files into their working folder. Returns what was copied, to spot changes later."""
     c = conn()
     manifest = {}
-    for path, content in c.execute("select path, content from bot_files"):
-        full = os.path.join(ROOT, path)
+    for path, content in c.execute("select path, content from bot_files where path like %s", (prefix + "%",)):
+        rel = path[len(prefix):]
+        full = os.path.join(workdir, rel)
         os.makedirs(os.path.dirname(full), exist_ok=True)
         data = bytes(content)
         open(full, "wb").write(data)
-        manifest[path] = sha(data)
+        manifest[rel] = sha(data)
+    return manifest
+
+
+def push_from(workdir, prefix, before):
+    """Saves the files that changed in the user's working folder back to the database."""
+    c = conn()
+    saved = 0
+    for rel in rel_files_in(workdir, STATE_PATTERNS):
+        data = open(os.path.join(workdir, rel), "rb").read()
+        if len(data) > MAX_BYTES or before.get(rel) == sha(data):
+            continue
+        c.execute("insert into bot_files (path, content, sha, updated_at) values (%s, %s, %s, now()) "
+                  "on conflict (path) do update set content = excluded.content, sha = excluded.sha, "
+                  "updated_at = now()", (prefix + rel, data, sha(data)))
+        saved += 1
+    return saved
+
+
+def rel_files_in(root, patterns):
+    out = []
+    for dirpath, _, names in os.walk(root):
+        for n in names:
+            rel = os.path.relpath(os.path.join(dirpath, n), root).replace(os.sep, "/")
+            if any(fnmatch.fnmatch(rel, p) for p in patterns):
+                out.append(rel)
+    return out
+
+
+def pull():
+    prefix = os.getenv("STORE_PREFIX", "")
+    manifest = pull_into(ROOT, prefix)
     json.dump(manifest, open(MANIFEST, "w"))
     print(f"Pulled {len(manifest)} files.")
 
 
 def push():
-    c = conn()
+    prefix = os.getenv("STORE_PREFIX", "")
     before = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
-    saved = 0
-    for path in rel_files(STATE_PATTERNS):
-        data = open(os.path.join(ROOT, path), "rb").read()
-        if len(data) > MAX_BYTES:
-            print(f"skipped (too large): {path}")
-            continue
-        digest = sha(data)
-        if before.get(path) == digest:
-            continue
-        c.execute("insert into bot_files (path, content, sha, updated_at) values (%s, %s, %s, now()) "
-                  "on conflict (path) do update set content = excluded.content, sha = excluded.sha, "
-                  "updated_at = now()", (path, data, digest))
-        saved += 1
-    print(f"Saved {saved} changed files.")
+    print(f"Saved {push_from(ROOT, prefix, before)} changed files.")
 
 
 def seed():

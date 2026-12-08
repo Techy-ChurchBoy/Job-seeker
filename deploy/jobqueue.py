@@ -25,6 +25,7 @@ create table if not exists jobs (
   created_at timestamptz not null default now()
 );
 create index if not exists jobs_ready on jobs (status, run_after);
+alter table jobs add column if not exists user_id text not null default 'owner';
 """
 
 
@@ -43,23 +44,24 @@ STATE_LOCK_ID = 727272
 
 
 @contextlib.contextmanager
-def state_lock():
-    """One job at a time touches the shared state files. Other workers wait here instead of overwriting them."""
+def state_lock(user_id="owner"):
+    """One job at a time per user touches that user's state. Other workers wait here, so nothing is overwritten.
+    Different users do not wait for each other."""
     c = psycopg.connect(os.getenv("DATABASE_URL", "").strip(), autocommit=True)
     try:
-        c.execute("select pg_advisory_lock(%s)", (STATE_LOCK_ID,))
+        c.execute("select pg_advisory_lock(hashtext(%s))", ("user:" + user_id,))
         yield
     finally:
         try:
-            c.execute("select pg_advisory_unlock(%s)", (STATE_LOCK_ID,))
+            c.execute("select pg_advisory_unlock(hashtext(%s))", ("user:" + user_id,))
         finally:
             c.close()
 
 
-def enqueue(kind, payload=None):
+def enqueue(kind, payload=None, user_id="owner"):
     c = conn()
-    row = c.execute("insert into jobs (kind, payload) values (%s, %s) returning id",
-                    (kind, json.dumps(payload or {}))).fetchone()
+    row = c.execute("insert into jobs (kind, payload, user_id) values (%s, %s, %s) returning id",
+                    (kind, json.dumps(payload or {}), user_id)).fetchone()
     return row[0]
 
 
@@ -72,10 +74,10 @@ def claim():
         "update jobs set status = 'running', attempts = attempts + 1, locked_at = now() "
         "where id = (select id from jobs where status = 'queued' and run_after <= now() "
         "            order by id for update skip locked limit 1) "
-        "returning id, kind, payload, attempts").fetchone()
+        "returning id, kind, payload, attempts, user_id").fetchone()
     if not row:
         return None
-    return {"id": row[0], "kind": row[1], "payload": row[2], "attempts": row[3]}
+    return {"id": row[0], "kind": row[1], "payload": row[2], "attempts": row[3], "user_id": row[4]}
 
 
 def finish(job_id):

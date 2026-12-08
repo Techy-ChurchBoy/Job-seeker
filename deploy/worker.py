@@ -1,13 +1,27 @@
 """
 Worker process. Takes jobs from the queue and runs them, several at a time (WORKER_THREADS, default 2).
-Each job kind maps to one existing script. Nothing here runs from a web request.
+
+Each user gets their own working folder (work/<user>/). The code is linked into it, so the bot's scripts run
+unchanged and read and write only that user's files. Before a job, the user's saved files are copied in;
+after it, the changed files are saved back under that user's name. One job at a time per user.
 """
 import os, subprocess, sys, threading, time
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE)
 import jobqueue as jq
+import store
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TIMEOUT = 3600
+WORK = os.path.join(ROOT, "work")
+# code that every user's folder links to (state files are never linked)
+CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py", "generic_apply.py",
+              "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
+              "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
+              "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "manual.py", "locate.py",
+              "outreach_send.py", "resend.py", "skills_report.py", "tracker.py", "handled.py", "notify_run.py",
+              "board_notify.py", "companies.json", "companies_to_find.json", "requirements.txt", "dashboard",
+              "assets", "fonts"]
 
 HANDLERS = {
     "pipeline": (["bash", "deploy/run_pipeline.sh"], None),
@@ -17,14 +31,31 @@ HANDLERS = {
 }
 
 
+def workdir_for(user_id):
+    folder = os.path.join(WORK, user_id)
+    os.makedirs(folder, exist_ok=True)
+    for name in CODE_NAMES:
+        src, dst = os.path.join(ROOT, name), os.path.join(folder, name)
+        if os.path.exists(src) and not os.path.lexists(dst):
+            os.symlink(src, dst)
+    return folder
+
+
 def run(job):
     if job["kind"] not in HANDLERS:
         raise ValueError(f"unknown job kind: {job['kind']}")
+    user = job.get("user_id") or "owner"
+    prefix = store.prefix_for(user)
     cmd, env_for = HANDLERS[job["kind"]]
-    env = dict(os.environ, **(env_for(job["payload"]) if env_for else {}))
-    # the state files are shared, so only one job runs at a time
-    with jq.state_lock():
-        res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=TIMEOUT)
+    folder = workdir_for(user)
+    env = dict(os.environ, **(env_for(job["payload"]) if env_for else {}),
+               WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
+    with jq.state_lock(user):
+        before = store.pull_into(folder, prefix)
+        try:
+            res = subprocess.run(cmd, cwd=folder, env=env, capture_output=True, text=True, timeout=TIMEOUT)
+        finally:
+            store.push_from(folder, prefix, before)
     if res.returncode != 0:
         raise RuntimeError((res.stderr or res.stdout)[-400:])
     return res.stdout[-400:]
@@ -39,10 +70,10 @@ def loop(name):
         try:
             output = run(job)
             jq.finish(job["id"])
-            print(f"[{name}] done #{job['id']} {job['kind']}: {output.strip()[-120:]}", flush=True)
+            print(f"[{name}] done #{job['id']} {job['kind']} ({job['user_id']}): {output.strip()[-120:]}", flush=True)
         except Exception as e:
             jq.fail(job["id"], e)
-            print(f"[{name}] failed #{job['id']} {job['kind']}: {str(e)[:120]}", flush=True)
+            print(f"[{name}] failed #{job['id']} {job['kind']} ({job['user_id']}): {str(e)[:120]}", flush=True)
 
 
 if __name__ == "__main__":
