@@ -533,7 +533,6 @@ document.getElementById('docPick').addEventListener('click', async () => {
   if (!t) { msg.textContent = 'Connect Google Drive first.'; return; }
   const kind = document.getElementById('docKind').value;
   const load = () => {
-    google.load ? null : null;
     gapi.load('picker', () => {
       const picker = new google.picker.PickerBuilder()
         .addView(google.picker.ViewId.DOCS).setOAuthToken(t.access_token)
