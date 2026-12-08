@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 06:47 UTC",
+ "generated": "2026-12-08 17:58 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,20 +17,20 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 660,
+    "week": 590,
     "limited": 0,
     "overloaded": 6,
-    "tokens_in": 754903,
-    "tokens_out": 53828
+    "tokens_in": 682245,
+    "tokens_out": 48296
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 57,
+    "week": 52,
     "limited": 0,
     "overloaded": 6,
-    "tokens_in": 95186,
-    "tokens_out": 43333
+    "tokens_in": 86170,
+    "tokens_out": 39111
    },
    {
     "process": "web_search",
@@ -2637,7 +2637,7 @@
    "subject": "👤 Alexander, add Aderonke Lawal (PhD)",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1723864049.54868006.1796139439727@lva2-app65217.prod.linkedin.com>",
@@ -2646,7 +2646,7 @@
    "subject": "Don’t miss conversations in JavaScript",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<2016234173.54273456.1796132241385@lva2-app60931.prod.linkedin.com>",
@@ -2655,7 +2655,7 @@
    "subject": "View Abigail Solomon (GIOMP) at WORKPLACE LEADERSHIP INSTITUTE’s post and your next steps",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1165241722.40594284.1796127810885@ltx1-app104397.prod.linkedin.com>",
@@ -2664,7 +2664,7 @@
    "subject": "Fiscal 12 is hiring for a Corporate role",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<804493137.51827073.1796117841682@ltx1-app102832.prod.linkedin.com>",
@@ -2673,7 +2673,7 @@
    "subject": "Assistant, Logistics at International Medical Corps",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<623367421.39640570.1796110641658@ltx1-app120860.prod.linkedin.com>",
@@ -2682,7 +2682,7 @@
    "subject": "Abax Professional Services Office Assistant",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1278412359.53141611.1796069076443@lva2-app67332.prod.linkedin.com>",
@@ -3893,6 +3893,42 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1406465603.4085059.1796744240342@lva2-app66668.prod.linkedin.com>",
+   "received": "2026-12-08T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in JavaScript",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1253557092.2125973.1796722641133@lva2-app65741.prod.linkedin.com>",
+   "received": "2026-12-08T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Admin & Business Support Officer at Lock & Sum Consulting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<563065177.1690598.1796715915475@lva2-app62567.prod.linkedin.com>",
+   "received": "2026-12-08T07:45+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "Applying for jobs is a full-time job in itself",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<2034831257.1696030.1796715440073@lva2-app67496.prod.linkedin.com>",
+   "received": "2026-12-08T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Admin & Business Support Officer job at Lock & Sum Consulting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<240232604.11378556.1796679439728@lva2-app63523.prod.linkedin.com>",
    "received": "2026-12-07T21:37+00:00",
