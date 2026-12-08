@@ -288,6 +288,21 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p class="muted" id="setMsg"></p>
     <p class="muted" id="setList"></p>
   </div>
+  <h2>My documents</h2>
+  <p class="muted">Your CV and certificates stay in your own Google Drive. The bot reads only the files you choose, and only when it needs them.</p>
+  <div class="clay">
+    <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
+    <div class="sub">Document type</div>
+    <select id="docKind" class="field" style="width:100%">
+      <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
+      <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
+      <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
+      <option value="transcript">Official transcript</option><option value="other">Other</option>
+    </select>
+    <p><button class="btn" id="docPick" type="button">Choose a file from my Drive</button></p>
+    <p class="muted" id="docMsg"></p>
+    <div id="docList"></div>
+  </div>
   <div class="clay">
     <div class="sub">Delete my account</div>
     <p class="muted">Removes your account, settings, files and queued jobs. This cannot be undone.</p>
@@ -491,6 +506,54 @@ document.getElementById('delBtn').addEventListener('click', async () => {
   const d = await res.json().catch(() => ({}));
   msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
   if (res.ok) { sessionStorage.clear(); setTimeout(() => location.href = '/', 1500); }
+});
+
+function loadDocs() {
+  fetch('/api/documents', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).then(list => {
+    const box = document.getElementById('docList'); box.replaceChildren();
+    if (!list.length) { box.append(note('No documents yet.')); return; }
+    list.forEach(d => {
+      const c = card();
+      c.append(el('b', null, d.kind), el('div', 'muted', d.label || d.file_id));
+      const rm = el('button', 'btn', 'Remove'); rm.type = 'button';
+      rm.addEventListener('click', () => docPost({ remove: d.kind }).then(loadDocs));
+      c.append(rm); box.append(c);
+    });
+  });
+}
+function docPost(body) {
+  return fetch('/api/documents', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+document.getElementById('docPick').addEventListener('click', async () => {
+  const msg = document.getElementById('docMsg');
+  msg.textContent = 'Opening Google Drive...';
+  const t = await fetch('/api/drive/token', { cache: 'no-store' }).then(r => r.ok ? r.json() : null);
+  if (!t) { msg.textContent = 'Connect Google Drive first.'; return; }
+  const kind = document.getElementById('docKind').value;
+  const load = () => {
+    google.load ? null : null;
+    gapi.load('picker', () => {
+      const picker = new google.picker.PickerBuilder()
+        .addView(google.picker.ViewId.DOCS).setOAuthToken(t.access_token)
+        .setDeveloperKey(t.api_key).setAppId(t.app_id)
+        .setCallback(data => {
+          if (data.action !== google.picker.Action.PICKED) return;
+          const f = data.docs[0];
+          docPost({ kind: kind, file_id: f.id, label: f.name }).then(r => {
+            msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+            loadDocs();
+          });
+        }).build();
+      picker.setVisible(true);
+    });
+  };
+  if (window.gapi) { load(); return; }
+  const sc = document.createElement('script');
+  sc.src = 'https://apis.google.com/js/api.js';
+  sc.onload = load;
+  document.head.append(sc);
 });
 
 function renderPause(f) {
@@ -877,6 +940,7 @@ function showFeed(feed) {
     renderSent(f);
     renderTracker(f);
     renderUsage(f);
+    loadDocs();
     fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
     renderPause(f);
     renderKeywords(f);

@@ -18,6 +18,9 @@ DOCS = {
     "nysc": "documents/05_NYSC_Certificate_2026.pdf",
     "oau_result": "documents/06_OAU_Result_Notification_2025.pdf",
 }
+if os.path.exists("documents/index.json"):
+    # a user's own documents, downloaded from their Drive by the worker
+    DOCS = json.load(open("documents/index.json", encoding="utf-8"))
 PACK_NAME = "Bolaji_Alexander_Ifeoluwa_Application_Pack.pdf"
 HOLD_PATH = "needs_attention.json"
 

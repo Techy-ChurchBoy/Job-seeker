@@ -10,6 +10,9 @@ import psycopg
 
 SESSION_DAYS = 14
 COOKIE = "jb_session"
+DOC_SCHEMA = """create table if not exists user_documents (
+  user_id text not null, kind text not null, drive_file_id text not null, label text,
+  created_at timestamptz not null default now(), primary key (user_id, kind))"""
 SCHEMA = """create table if not exists users (
   id text primary key, google_sub text unique not null, email text not null,
   created_at timestamptz not null default now(), paused boolean not null default false,
@@ -19,6 +22,7 @@ SCHEMA = """create table if not exists users (
 def conn():
     c = psycopg.connect(os.getenv("DATABASE_URL", "").strip(), autocommit=True)
     c.execute(SCHEMA)
+    c.execute(DOC_SCHEMA)
     return c
 
 
@@ -48,12 +52,18 @@ def read_session(token):
         return None
 
 
-def login_url(redirect_uri):
+DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.file"
+
+
+def login_url(redirect_uri, drive=False):
+    """Sign-in. With drive=True it also asks for access to the individual files the user picks (drive.file)."""
     state = secrets.token_urlsafe(24)
+    scope = "openid email" + (" " + DRIVE_SCOPE if drive else "")
     query = urllib.parse.urlencode({
         "client_id": os.getenv("GOOGLE_CLIENT_ID", ""), "redirect_uri": redirect_uri,
-        "response_type": "code", "scope": "openid email", "state": state,
-        "prompt": "select_account"})
+        "response_type": "code", "scope": scope, "state": state,
+        "prompt": "consent" if drive else "select_account",
+        "access_type": "offline" if drive else "online", "include_granted_scopes": "true"})
     return "https://accounts.google.com/o/oauth2/v2/auth?" + query, state
 
 
@@ -72,7 +82,31 @@ def finish_login(code, redirect_uri):
         raise ValueError("The sign-in was not issued for this app.")
     if info.get("email_verified") not in (True, "true"):
         raise ValueError("That Google email address is not verified.")
-    return info["sub"], info["email"].lower()
+    return info["sub"], info["email"].lower(), tokens.get("refresh_token")
+
+
+def drive_access_token(refresh_token):
+    """A short-lived access token for the user's Drive, from the refresh token kept for them."""
+    data = urllib.parse.urlencode({
+        "client_id": os.getenv("GOOGLE_CLIENT_ID", ""), "client_secret": os.getenv("GOOGLE_CLIENT_SECRET", ""),
+        "refresh_token": refresh_token, "grant_type": "refresh_token"}).encode()
+    with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data), timeout=20) as r:
+        return json.load(r)["access_token"]
+
+
+def get_documents(user_id):
+    return conn().execute("select kind, drive_file_id, label from user_documents where user_id = %s "
+                          "order by kind", (user_id,)).fetchall()
+
+
+def set_document(user_id, kind, file_id, label):
+    conn().execute("insert into user_documents (user_id, kind, drive_file_id, label) values (%s, %s, %s, %s) "
+                   "on conflict (user_id, kind) do update set drive_file_id = excluded.drive_file_id, "
+                   "label = excluded.label", (user_id, kind, file_id, label))
+
+
+def remove_document(user_id, kind):
+    conn().execute("delete from user_documents where user_id = %s and kind = %s", (user_id, kind))
 
 
 def user_for_login(google_sub, email):
@@ -101,5 +135,6 @@ def delete_account(user_id):
     prefix = f"users/{user_id}/"
     c.execute("delete from bot_files where path like %s", (prefix + "%",))
     c.execute("delete from user_secrets where user_id = %s", (user_id,))
+    c.execute("delete from user_documents where user_id = %s", (user_id,))
     c.execute("delete from jobs where user_id = %s", (user_id,))
     c.execute("delete from users where id = %s", (user_id,))

@@ -111,8 +111,10 @@ class Handler(BaseHTTPRequestHandler):
             if not state_ok or "code" not in params:
                 return self._send(400, {"error": "The sign-in could not be checked. Try again."})
             try:
-                sub, email = auth.finish_login(params["code"][0], self._redirect_uri())
+                sub, email, refresh = auth.finish_login(params["code"][0], self._redirect_uri())
                 user_id = auth.user_for_login(sub, email)
+                if refresh and os.getenv("MASTER_KEY"):
+                    usersecrets.set_secret(user_id, "GOOGLE_REFRESH_TOKEN", refresh)
             except (ValueError, KeyError, OSError) as e:
                 return self._send(400, {"error": f"Sign-in failed: {str(e)[:120]}"})
             row = user_row(user_id)
@@ -122,6 +124,26 @@ class Handler(BaseHTTPRequestHandler):
                                            self._cookie("jb_state", "", 0)])
         if path == "/auth/logout":
             return self._redirect("/", [self._cookie(auth.COOKIE, "", 0)])
+        if path == "/api/drive/connect":
+            user = who(self)
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            target, state = auth.login_url(self._redirect_uri(), drive=True)
+            return self._redirect(target, [self._cookie("jb_state", state, 600)])
+        if path == "/api/drive/token":
+            user = who(self)
+            if not user or user == "owner" or not consented(user):
+                return self._send(401, {"error": "Sign in first."})
+            refresh = usersecrets.user_secrets(user).get("GOOGLE_REFRESH_TOKEN") if os.getenv("MASTER_KEY") else None
+            if not refresh:
+                return self._send(404, {"error": "Connect Google Drive first."})
+            return self._send(200, {"access_token": auth.drive_access_token(refresh),
+                                    "api_key": os.getenv("GOOGLE_API_KEY", ""), "app_id": os.getenv("GOOGLE_APP_ID", "")})
+        if path == "/api/documents":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._send(200, [{"kind": k, "file_id": f, "label": l or ""} for k, f, l in auth.get_documents(user)])
         if path == "/api/me":
             user = who(self)
             if not user:
@@ -176,6 +198,19 @@ class Handler(BaseHTTPRequestHandler):
             except ValueError as e:
                 return self._send(400, {"error": str(e)})
             return self._send(200, {"message": f"{body.get('name')} saved. The value is stored encrypted and is not shown again."})
+        if path == "/api/documents":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            if body.get("remove"):
+                auth.remove_document(user, str(body["remove"]))
+                return self._send(200, {"message": "Removed. The file itself stays in your Drive."})
+            kind = str(body.get("kind", ""))
+            file_id = str(body.get("file_id", ""))
+            if kind not in ("cv", "nin", "wassce", "leaving", "nysc", "oau_result", "transcript", "other") or not file_id:
+                return self._send(400, {"error": "Choose a document type and a file."})
+            auth.set_document(user, kind, file_id, str(body.get("label", ""))[:120])
+            return self._send(200, {"message": "Document saved. The bot uses it from your next job search."})
         if path == "/api/delete-account":
             user = who(self, body.get("password"))
             if not user:

@@ -56,6 +56,9 @@ def run(job):
     env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
     with jq.state_lock(user):
         before = store.pull_into(folder, prefix)
+        if user != "owner":
+            import drive
+            drive.fetch_documents(user, folder)
         try:
             res = subprocess.run(cmd, cwd=folder, env=env, capture_output=True, text=True, timeout=TIMEOUT)
         finally:
