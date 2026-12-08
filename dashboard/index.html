@@ -248,6 +248,11 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p><button class="btn" id="kwSave" type="button">Save keywords</button></p>
     <p class="muted" id="kwMsg"></p>
   </div>
+  <div class="sub">Industries</div>
+  <div class="clay" id="industries"></div>
+  <p><button class="btn" id="suggestBtn" type="button">Suggest keywords from my CV and industries</button></p>
+  <div class="sub">Suggestions (nothing is used until you add it)</div>
+  <div id="suggestions"></div>
   <h2>Technical log</h2>
   <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
 </section>
@@ -327,6 +332,49 @@ document.getElementById('kwSave').addEventListener('click', async () => {
   msg.textContent = 'Saving...';
   const r = await outreachPost({ password: savedPassword(), action: 'keywords', payload: { search_terms: terms, title_words: titles } });
   msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+});
+
+function renderSuggestions(f) {
+  const kw = f.keywords || {};
+  const box = document.getElementById('industries'); box.replaceChildren();
+  const chosen = new Set(kw.industries || []);
+  (f.industry_names || []).forEach(name => {
+    const lab = document.createElement('label'); lab.style.display = 'block';
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = name; cb.checked = chosen.has(name);
+    cb.addEventListener('change', () => saveLists(f, { industries: [...box.querySelectorAll('input:checked')].map(i => i.value) }));
+    lab.append(cb, ' ' + name); box.append(lab);
+  });
+  const list = document.getElementById('suggestions'); list.replaceChildren();
+  const items = f.suggestions || [];
+  if (!items.length) { list.append(note('No suggestions yet. Tap the button above.')); return; }
+  items.forEach(s => {
+    const c = card();
+    c.append(el('b', null, s.term), el('div', 'muted', (s.kind === 'title' ? 'title word' : 'search term') + ' \u00b7 from ' + s.source));
+    const add = el('button', 'btn', 'Add'); add.type = 'button'; add.style.marginRight = '8px';
+    const skip = el('button', 'btn', 'Skip'); skip.type = 'button';
+    add.addEventListener('click', () => {
+      const terms = (kw.search_terms || []).slice(); const words = (kw.title_words || []).slice();
+      if (s.kind === 'title') words.push(s.term); else terms.push(s.term);
+      saveLists(f, { search_terms: terms, title_words: words });
+    });
+    skip.addEventListener('click', () => saveLists(f, { declined: [...(kw.declined || []), s.term] }));
+    c.append(add, skip); list.append(c);
+  });
+}
+function saveLists(f, change) {
+  const kw = f.keywords || {};
+  const payload = Object.assign({
+    search_terms: kw.search_terms || [], title_words: kw.title_words || [],
+    opentrain_queries: kw.opentrain_queries || [], industries: kw.industries || [], declined: kw.declined || []
+  }, change);
+  document.getElementById('kwMsg').textContent = 'Saving...';
+  outreachPost({ password: savedPassword(), action: 'keywords', payload }).then(r => {
+    document.getElementById('kwMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+}
+document.getElementById('suggestBtn').addEventListener('click', async () => {
+  const r = await outreachPost({ password: savedPassword(), action: 'suggest' });
+  document.getElementById('kwMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
 });
 
 function renderPause(f) {
@@ -714,6 +762,7 @@ function showFeed(feed) {
     renderUsage(f);
     renderPause(f);
     renderKeywords(f);
+    renderSuggestions(f);
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);

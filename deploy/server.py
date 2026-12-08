@@ -117,6 +117,8 @@ class Handler(BaseHTTPRequestHandler):
             with open(os.path.join(ROOT, "keywords.json"), "w", encoding="utf-8") as f:
                 json.dump(clean, f, indent=1, ensure_ascii=False)
             return self._json(200, {"message": "Keywords saved. The next job search uses them."})
+        if action == "suggest":
+            return self._json(200, {"message": start("suggest", ["python3", "-u", "suggest.py"])})
         if action == "run":
             return self._json(200, {"message": start("run", ["bash", "deploy/run_pipeline.sh"])})
         if action == "boards":

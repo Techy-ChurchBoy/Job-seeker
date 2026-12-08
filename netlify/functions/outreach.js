@@ -57,6 +57,10 @@ exports.handler = async (event) => {
     message = state === "paused"
       ? "Pausing the bot. Sending and scouting stop; the dashboard keeps working."
       : "Resuming the bot. Sending and scouting start again on the next run.";
+  } else if (data.action === "suggest") {
+    workflow = "suggest.yml";
+    inputs = {};
+    message = "Working out suggestions from your CV and industries. They appear on the Settings tab in about a minute.";
   } else if (data.action === "keywords") {
     const payload = data.payload;
     if (!payload || typeof payload !== "object") return reply(400, { error: "Keywords must be sent as an object." });

@@ -266,6 +266,8 @@ def build():
         "drafts": build_drafts(),
         "paused": __import__("paused").is_paused(),
         "keywords": (json.load(open("keywords.json", encoding="utf-8")) if os.path.exists("keywords.json") else {}),
+        "suggestions": (json.load(open("suggestions.json", encoding="utf-8")) if os.path.exists("suggestions.json") else []),
+        "industry_names": sorted(__import__("keywords").INDUSTRY_NAMES),
         "replies": [dict(r, recent=recent(r.get("received"))) for r in (load_replies() if SHOW_REPLIES else [])],
         "replies_hidden": (not SHOW_REPLIES) and os.path.exists("replies.json"),
         "alerts": (json.load(open("job_alerts.json", encoding="utf-8")) if os.path.exists("job_alerts.json") else []),

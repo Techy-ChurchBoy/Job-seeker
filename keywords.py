@@ -11,6 +11,26 @@ PATH = "keywords.json"
 DEFAULT_SEARCH = ["accountant", "finance officer", "graduate trainee accountant", "accounts assistant"]
 DEFAULT_OPENTRAIN = ["finance", "accounting", "legal and finance evaluation"]
 MAX_TERMS, MAX_TITLE_WORDS, MAX_LEN = 40, 300, 60
+# Curated industries: each has search terms and title words that a posting in that industry would use.
+INDUSTRIES = {
+    "fintech": {"terms": ["fintech accountant", "payments analyst", "financial controller"],
+                "title_words": ["fintech", "payments", "treasury", "reconciliation"]},
+    "banking": {"terms": ["bank accountant", "credit analyst", "branch accountant"],
+                "title_words": ["bank", "banking", "credit", "loan"]},
+    "hospitality": {"terms": ["restaurant accountant", "hotel accountant", "kitchen accountant"],
+                    "title_words": ["restaurant", "hotel", "hospitality", "food"]},
+    "oil and gas": {"terms": ["oil and gas accountant", "joint venture accountant", "cost accountant"],
+                    "title_words": ["oil", "gas", "energy", "petroleum"]},
+    "telecoms": {"terms": ["telecom accountant", "revenue assurance analyst"],
+                 "title_words": ["telecom", "telecommunications", "revenue"]},
+    "healthcare": {"terms": ["hospital accountant", "healthcare finance officer"],
+                   "title_words": ["hospital", "health", "clinic", "pharmacy"]},
+    "logistics": {"terms": ["logistics accountant", "supply chain accountant"],
+                  "title_words": ["logistics", "supply chain", "shipping", "freight"]},
+    "ngo and development": {"terms": ["grants accountant", "programme finance officer"],
+                            "title_words": ["grant", "donor", "programme", "ngo"]},
+}
+INDUSTRY_NAMES = set(INDUSTRIES)
 
 
 def _load():
@@ -33,6 +53,14 @@ def title_words(default):
 def web_queries(default):
     terms = search_terms()
     return [f"{t} job Nigeria 2026 apply" for t in terms] or default
+
+
+def industries():
+    return _load().get("industries", [])
+
+
+def declined():
+    return _load().get("declined", [])
 
 
 def opentrain_queries(default):
@@ -65,7 +93,10 @@ def validate(payload):
         raise ValueError("Keep at least one search term.")
     words = _clean_list(payload.get("title_words", []), MAX_TITLE_WORDS, "title word")
     ot = _clean_list(payload.get("opentrain_queries", DEFAULT_OPENTRAIN), 10, "OpenTrain query")
-    return {"search_terms": terms, "title_words": words, "opentrain_queries": ot}
+    industries = [i for i in _clean_list(payload.get("industries", []), 12, "industry") if i in INDUSTRY_NAMES]
+    declined = _clean_list(payload.get("declined", []), 200, "declined suggestion")
+    return {"search_terms": terms, "title_words": words, "opentrain_queries": ot,
+            "industries": industries, "declined": declined}
 
 
 if __name__ == "__main__":

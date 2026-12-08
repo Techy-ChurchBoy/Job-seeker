@@ -1,0 +1,32 @@
+name: suggest
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobbot
+  cancel-in-progress: false
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_KEY_SUGGESTIONS: ${{ secrets.GEMINI_KEY_SUGGESTIONS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -u suggest.py
+      - run: python -u dashboard.py
+      - name: Save results
+        run: |
+          git config user.name "jobbot"
+          git config user.email "jobbot@users.noreply.github.com"
+          for p in suggestions.json feed; do [ -e "$p" ] && git add "$p"; done
+          git diff --staged --quiet || git commit -m "suggestions"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 10; done
