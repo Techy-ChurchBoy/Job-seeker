@@ -1,0 +1,119 @@
+"""
+Keeps the bot's state files in Render's Postgres database, so they survive restarts and can be shared between
+the scheduled job and the dashboard web service.
+
+  python deploy/store.py pull   copy every saved file from the database into the working folder
+  python deploy/store.py push   save the files that changed during the run back to the database
+  python deploy/store.py seed   upload the local files listed in SEED_PATTERNS (run once, from your own machine)
+  python deploy/store.py get PATH   print one saved file (used by the dashboard server)
+
+Needs env DATABASE_URL. Files are never stored in the container image.
+"""
+import fnmatch, hashlib, json, os, sys
+import psycopg
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+MANIFEST = os.path.join(ROOT, ".store_manifest.json")
+# Files the bot keeps between runs. Anything not matching is ignored.
+STATE_PATTERNS = ["*.json", "*.csv", "*.txt", "*.jsonl", "feed/*", "applications/*.md", "cv/*.txt",
+                  "applications/prep/*.md", "logs/*.log"]
+SEED_PATTERNS = ["profile.txt", "cv/cv.txt", "cv/cv.pdf", "documents/*"]
+MAX_BYTES = 5 * 1024 * 1024
+
+
+def conn():
+    url = os.getenv("DATABASE_URL", "").strip()
+    if not url:
+        sys.exit("DATABASE_URL is not set.")
+    c = psycopg.connect(url, autocommit=True)
+    c.execute("create table if not exists bot_files (path text primary key, content bytea not null, "
+              "sha text not null, updated_at timestamptz not null default now())")
+    return c
+
+
+def rel_files(patterns):
+    out = []
+    for dirpath, _, names in os.walk(ROOT):
+        if os.sep + ".git" in dirpath:
+            continue
+        for n in names:
+            full = os.path.join(dirpath, n)
+            rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+            if rel.startswith(".git/") or rel == ".store_manifest.json":
+                continue
+            if any(fnmatch.fnmatch(rel, p) for p in patterns):
+                out.append(rel)
+    return out
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def pull():
+    c = conn()
+    manifest = {}
+    for path, content in c.execute("select path, content from bot_files"):
+        full = os.path.join(ROOT, path)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        data = bytes(content)
+        open(full, "wb").write(data)
+        manifest[path] = sha(data)
+    json.dump(manifest, open(MANIFEST, "w"))
+    print(f"Pulled {len(manifest)} files.")
+
+
+def push():
+    c = conn()
+    before = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
+    saved = 0
+    for path in rel_files(STATE_PATTERNS):
+        data = open(os.path.join(ROOT, path), "rb").read()
+        if len(data) > MAX_BYTES:
+            print(f"skipped (too large): {path}")
+            continue
+        digest = sha(data)
+        if before.get(path) == digest:
+            continue
+        c.execute("insert into bot_files (path, content, sha, updated_at) values (%s, %s, %s, now()) "
+                  "on conflict (path) do update set content = excluded.content, sha = excluded.sha, "
+                  "updated_at = now()", (path, data, digest))
+        saved += 1
+    print(f"Saved {saved} changed files.")
+
+
+def seed():
+    c = conn()
+    count = 0
+    for path in rel_files(SEED_PATTERNS):
+        data = open(os.path.join(ROOT, path), "rb").read()
+        c.execute("insert into bot_files (path, content, sha) values (%s, %s, %s) on conflict (path) "
+                  "do update set content = excluded.content, sha = excluded.sha, updated_at = now()",
+                  (path, data, sha(data)))
+        count += 1
+    print(f"Seeded {count} personal files into the database.")
+
+
+def get(path):
+    c = conn()
+    row = c.execute("select content from bot_files where path = %s", (path,)).fetchone()
+    if not row:
+        return None
+    return bytes(row[0])
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "pull":
+        pull()
+    elif cmd == "push":
+        push()
+    elif cmd == "seed":
+        seed()
+    elif cmd == "get" and len(sys.argv) > 2:
+        data = get(sys.argv[2])
+        if data is None:
+            sys.exit(1)
+        sys.stdout.buffer.write(data)
+    else:
+        sys.exit("Use: pull | push | seed | get PATH")

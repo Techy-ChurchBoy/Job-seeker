@@ -1,0 +1,18 @@
+.git
+# personal data never goes into the image: it is seeded into the database instead
+cv/
+documents/
+applications/
+feed/
+logs/
+*.csv
+*.jsonl
+profile.txt
+*.pdf
+*.png
+*.jpg
+# state files: pulled from the database at run time
+*.json
+!companies.json
+!companies_to_find.json
+!requirements.txt

@@ -1,0 +1,66 @@
+# Render Blueprint: the dashboard web service, the scheduled pipeline, and the Postgres database.
+# Plan names change on Render; check them on its pricing page before you deploy.
+services:
+  - type: web
+    name: jobbot-dashboard
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile
+    dockerCommand: python -u deploy/server.py
+    plan: starter
+    healthCheckPath: /api/feed
+    envVars:
+      - key: APPLY_PASSWORD
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: jobbot-db
+          property: connectionString
+
+  - type: cron
+    name: jobbot-pipeline
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile
+    dockerCommand: bash deploy/run_pipeline.sh
+    schedule: "0 */6 * * *"
+    plan: starter
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: jobbot-db
+          property: connectionString
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_KEY_SCORING
+        sync: false
+      - key: GEMINI_KEY_LETTERS
+        sync: false
+      - key: GEMINI_KEY_DEADLINES
+        sync: false
+      - key: GEMINI_KEY_WEB_SEARCH
+        sync: false
+      - key: GEMINI_KEY_BOARD_FINDER
+        sync: false
+      - key: GEMINI_KEY_SUGGESTIONS
+        sync: false
+      - key: GMAIL_ADDRESS
+        sync: false
+      - key: GMAIL_APP_PASSWORD
+        sync: false
+      - key: CANDIDATE_NAME
+        sync: false
+      - key: CANDIDATE_PHONE
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: JOOBLE_KEY
+        sync: false
+      - key: THE_MUSE_KEY
+        sync: false
+      - key: OPENTRAIN_API_KEY
+        sync: false
+
+databases:
+  - name: jobbot-db
+    plan: basic-256mb   # verify on Render's pricing page

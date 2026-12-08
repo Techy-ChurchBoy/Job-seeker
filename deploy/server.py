@@ -50,9 +50,18 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/feed":
             if not ok_password(self.headers.get("x-dashboard-password")):
                 return self._json(401, {"error": "Wrong password."})
-            try:
-                data = open(os.path.join(ROOT, "feed", "feed.json"), "rb").read()
-            except OSError:
+            data = None
+            if os.getenv("DATABASE_URL"):
+                import sys
+                sys.path.insert(0, os.path.join(ROOT, "deploy"))
+                import store
+                data = store.get("feed/feed.json")
+            else:
+                try:
+                    data = open(os.path.join(ROOT, "feed", "feed.json"), "rb").read()
+                except OSError:
+                    data = None
+            if data is None:
                 return self._json(502, {"error": "The feed has not been built yet."})
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
