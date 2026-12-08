@@ -48,9 +48,12 @@ def persist(rel, data):
 
 
 def start_shell(name, shell):
-    """Background task. With a database, it pulls the state first and pushes the changes afterwards."""
+    """Background task. With a database, it is queued for the worker instead of run inside the web server."""
     if os.getenv("DATABASE_URL"):
-        shell = f"python deploy/store.py pull; {shell}; python deploy/store.py push"
+        sys.path.insert(0, os.path.join(ROOT, "deploy"))
+        import queue as jq
+        jq.enqueue(name)
+        return f"{name} queued. The worker picks it up within a minute."
     return start(name, ["bash", "-lc", shell])
 
 
@@ -132,6 +135,11 @@ class Handler(BaseHTTPRequestHandler):
             url = str(body.get("url", "")).strip()
             if not url.startswith("http"):
                 return self._json(400, {"error": "That draft has no link to retry."})
+            if os.getenv("DATABASE_URL"):
+                sys.path.insert(0, os.path.join(ROOT, "deploy"))
+                import queue as jq
+                jq.enqueue("retry", {"url": url})
+                return self._json(200, {"message": "Retry queued. The worker fetches the posting and sends if it finds a contact."})
             return self._json(200, {"message": start("retry", ["python3", "-u", "retry.py"], {"JOB_URL": url})})
         if action == "keywords":
             sys.path.insert(0, ROOT)
