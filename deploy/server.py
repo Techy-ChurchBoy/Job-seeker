@@ -150,6 +150,16 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(400, {"error": str(e)})
             persist("keywords.json", json.dumps(clean, indent=1, ensure_ascii=False).encode("utf-8"))
             return self._json(200, {"message": "Keywords saved. The next job search uses them."})
+        if action in ("interview_start", "interview_answer", "interview_summary"):
+            job = {"action": action.replace("interview_", ""), "url": str(body.get("url", "")),
+                   "count": body.get("count"), "session": str(body.get("session", "")),
+                   "index": body.get("index", 0), "text": str(body.get("text", ""))[:3000]}
+            if not os.getenv("DATABASE_URL"):
+                return self._json(400, {"error": "Interviews run on the server with a database."})
+            sys.path.insert(0, os.path.join(ROOT, "deploy"))
+            import jobqueue as jq
+            jq.enqueue("interview", job)
+            return self._json(200, {"message": "Queued. The result appears on the Interview tab in about a minute."})
         if action == "suggest":
             return self._json(200, {"message": start_shell("suggest", "python3 -u suggest.py")})
         if action == "run":
