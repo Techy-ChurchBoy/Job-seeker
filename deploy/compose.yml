@@ -10,3 +10,15 @@ services:
     restart: unless-stopped
     command: >
       sh -c 'while true; do bash deploy/run_pipeline.sh; sleep 21600; done'
+
+  dashboard:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ./secrets.env
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8080:8080"                  # put a reverse proxy with HTTPS in front of this
+    restart: unless-stopped
+    command: ["python3", "-u", "deploy/server.py"]

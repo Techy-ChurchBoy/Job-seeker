@@ -16,4 +16,6 @@ This runs the same steps as the GitHub workflow, in a container, on a schedule o
 - The pause switch (`paused.json`) still stops every sending step.
 - Outbound email uses Gmail over SMTP port 465. Check that the server allows it.
 - Back up `deploy/data` off the server. Oracle's free disk can be lost if the instance is reclaimed.
-- The dashboard and Telegram webhook still run on their own hosts for now.
+- The dashboard runs as its own service (`dashboard`, port 8080). Put HTTPS in front of it, for example with Caddy, before opening it to the internet.
+- Actions available on the server: pause, mark handled, retry, run now and find boards. Refresh and replies are not yet on the server.
+- The Telegram webhook still runs on its current host.
