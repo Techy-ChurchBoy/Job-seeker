@@ -28,7 +28,8 @@ HANDLERS = {
     "retry": (["python3", "-u", "retry.py"], lambda p: {"JOB_URL": p.get("url", "")}),
     "boards": (["python3", "-u", "board_finder.py"], None),
     "suggest": (["python3", "-u", "suggest.py"], None),
-    "interview": (["python3", "-u", "interview.py"], lambda p: {"INTERVIEW_JOB": __import__("json").dumps(p)}),
+    "interview": (["bash", "-lc", "python3 -u interview.py; rc=$?; python3 -u dashboard.py; exit $rc"],
+                  lambda p: {"INTERVIEW_JOB": __import__("json").dumps(p)}),
 }
 
 

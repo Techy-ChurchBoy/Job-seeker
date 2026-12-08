@@ -139,6 +139,18 @@ def requirement_summary(url, cache):
     return lines
 
 
+def load_interviews():
+    import glob
+    out = []
+    for path in glob.glob("interview_sessions/*.json"):
+        try:
+            s = json.load(open(path, encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        out.append(s)
+    return sorted(out, key=lambda s: s.get("created", ""), reverse=True)
+
+
 def build_drafts():
     """Every draft-ready opportunity, read from the draft files written by the letter step."""
     import glob
@@ -268,6 +280,7 @@ def build():
         "keywords": (json.load(open("keywords.json", encoding="utf-8")) if os.path.exists("keywords.json") else {}),
         "suggestions": (json.load(open("suggestions.json", encoding="utf-8")) if os.path.exists("suggestions.json") else []),
         "industry_names": sorted(__import__("keywords").INDUSTRY_NAMES),
+        "interviews": load_interviews(),
         "replies": [dict(r, recent=recent(r.get("received"))) for r in (load_replies() if SHOW_REPLIES else [])],
         "replies_hidden": (not SHOW_REPLIES) and os.path.exists("replies.json"),
         "alerts": (json.load(open("job_alerts.json", encoding="utf-8")) if os.path.exists("job_alerts.json") else []),

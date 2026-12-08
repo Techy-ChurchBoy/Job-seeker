@@ -78,6 +78,7 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <button class="tab" data-tab="overview">Overview</button>
     <button class="tab" data-tab="jobs">Jobs<span class="badge" id="badgeJobs" hidden></span></button>
     <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
+    <button class="tab" data-tab="interview">Interview</button>
     <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
     <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
     <button class="tab" data-tab="outreach">Outreach</button>
@@ -133,6 +134,21 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <div id="drafts-open"></div>
   <div class="sub">Handled</div>
   <div id="drafts-done"></div>
+</section>
+
+<section class="page" id="page-interview">
+  <h2>Mock interview</h2>
+  <p class="muted">Practise for a role you're interested in. Questions come from the posting and your CV. Each answer is marked honestly.</p>
+  <div class="clay">
+    <div class="sub">Posting to practise for</div>
+    <select id="ivPosting" class="field" style="width:100%"></select>
+    <div class="sub">How many questions (3 to 10)</div>
+    <input id="ivCount" class="field" type="number" min="3" max="10" value="5" style="width:100%">
+    <p><button class="btn" id="ivStart" type="button">Start a session</button></p>
+    <p class="muted" id="ivMsg"></p>
+  </div>
+  <div class="sub">Your sessions</div>
+  <div id="ivSessions"></div>
 </section>
 
 <section class="page" id="page-jobs">
@@ -375,6 +391,62 @@ function saveLists(f, change) {
 document.getElementById('suggestBtn').addEventListener('click', async () => {
   const r = await outreachPost({ password: savedPassword(), action: 'suggest' });
   document.getElementById('kwMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+});
+
+function renderInterview(f) {
+  const sel = document.getElementById('ivPosting');
+  if (!sel.options.length) {
+    const seen = new Set();
+    (f.drafts || []).concat(f.jobs || []).forEach(j => {
+      if (!j.url || seen.has(j.url)) return; seen.add(j.url);
+      const o = document.createElement('option'); o.value = j.url; o.textContent = (j.title || 'Role') + ' at ' + (j.company || '');
+      sel.append(o);
+    });
+  }
+  const box = document.getElementById('ivSessions'); box.replaceChildren();
+  const list = f.interviews || [];
+  if (!list.length) { box.append(note('No sessions yet.')); return; }
+  list.forEach(sess => {
+    const c = card();
+    c.append(el('b', null, sess.title + (sess.company ? ' at ' + sess.company : '')), el('div', 'muted', (sess.created || '').replace('T', ' ') + ' UTC'));
+    sess.questions.forEach((q, i) => {
+      const block = el('div'); block.style.marginTop = '10px';
+      block.append(el('div', null, (i + 1) + '. ' + q.q));
+      if (q.feedback) {
+        const fb = q.feedback;
+        block.append(el('div', 'muted', 'Your answer: ' + (q.answer || '')));
+        block.append(el('div', 'muted', 'Score ' + fb.score + ' of 5. ' + (fb.strengths ? 'Strong: ' + fb.strengths + '. ' : '') + (fb.missing ? 'Missing: ' + fb.missing + '.' : '')));
+        if (fb.better_outline) block.append(el('div', 'muted', 'A stronger answer: ' + fb.better_outline));
+        if ((fb.claims_not_in_cv || []).length) block.append(el('div', 'muted', 'Not in your CV, so do not say it: ' + fb.claims_not_in_cv.join('; ')));
+      } else {
+        const ta = document.createElement('textarea'); ta.rows = 4; ta.className = 'field'; ta.style.width = '100%';
+        const go = el('button', 'btn', 'Mark my answer'); go.type = 'button'; go.style.marginTop = '6px';
+        go.addEventListener('click', () => ivPost({ action: 'interview_answer', session: sess.id, index: i, text: ta.value }));
+        block.append(ta, go);
+      }
+      c.append(block);
+    });
+    if (sess.summary) {
+      c.append(el('div', null, 'Summary: ' + sess.summary.overall));
+      (sess.summary.weak_areas || []).forEach(w => c.append(el('div', 'muted', 'Weak area: ' + w)));
+      (sess.summary.practise_next || []).forEach(w => c.append(el('div', 'muted', 'Practise: ' + w)));
+    } else if ((sess.questions || []).some(q => q.feedback)) {
+      const sb = el('button', 'btn', 'Summarise this session'); sb.type = 'button'; sb.style.marginTop = '10px';
+      sb.addEventListener('click', () => ivPost({ action: 'interview_summary', session: sess.id }));
+      c.append(sb);
+    }
+    box.append(c);
+  });
+}
+function ivPost(body) {
+  const msg = document.getElementById('ivMsg');
+  msg.textContent = 'Working...';
+  outreachPost(Object.assign({ password: savedPassword() }, body)).then(r => {
+    msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+}
+document.getElementById('ivStart').addEventListener('click', () => {
+  ivPost({ action: 'interview_start', url: document.getElementById('ivPosting').value, count: document.getElementById('ivCount').value });
 });
 
 function renderPause(f) {
@@ -763,6 +835,7 @@ function showFeed(feed) {
     renderPause(f);
     renderKeywords(f);
     renderSuggestions(f);
+    renderInterview(f);
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);
