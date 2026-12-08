@@ -37,6 +37,25 @@ def conn():
     return c
 
 
+import contextlib
+
+STATE_LOCK_ID = 727272
+
+
+@contextlib.contextmanager
+def state_lock():
+    """One job at a time touches the shared state files. Other workers wait here instead of overwriting them."""
+    c = psycopg.connect(os.getenv("DATABASE_URL", "").strip(), autocommit=True)
+    try:
+        c.execute("select pg_advisory_lock(%s)", (STATE_LOCK_ID,))
+        yield
+    finally:
+        try:
+            c.execute("select pg_advisory_unlock(%s)", (STATE_LOCK_ID,))
+        finally:
+            c.close()
+
+
 def enqueue(kind, payload=None):
     c = conn()
     row = c.execute("insert into jobs (kind, payload) values (%s, %s) returning id",

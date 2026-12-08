@@ -22,7 +22,9 @@ def run(job):
         raise ValueError(f"unknown job kind: {job['kind']}")
     cmd, env_for = HANDLERS[job["kind"]]
     env = dict(os.environ, **(env_for(job["payload"]) if env_for else {}))
-    res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=TIMEOUT)
+    # the state files are shared, so only one job runs at a time
+    with jq.state_lock():
+        res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=TIMEOUT)
     if res.returncode != 0:
         raise RuntimeError((res.stderr or res.stdout)[-400:])
     return res.stdout[-400:]
