@@ -1,0 +1,12 @@
+# Runs the job engine on a schedule. Secrets come from an env file on the host, never from the repo.
+services:
+  jobbot:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    env_file: ./secrets.env          # created on the host, not committed
+    volumes:
+      - ./data:/app/data             # run data kept on the host disk, outside the image
+    restart: unless-stopped
+    command: >
+      sh -c 'while true; do bash deploy/run_pipeline.sh; sleep 21600; done'
