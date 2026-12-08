@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
 import jobqueue as jq
-import store
+import store  # noqa: E402
 
 TIMEOUT = 3600
 WORK = os.path.join(ROOT, "work")
@@ -48,8 +48,10 @@ def run(job):
     prefix = store.prefix_for(user)
     cmd, env_for = HANDLERS[job["kind"]]
     folder = workdir_for(user)
-    env = dict(os.environ, **(env_for(job["payload"]) if env_for else {}),
-               WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
+    import secrets as usec
+    env = usec.build_env(user)
+    env.update(env_for(job["payload"]) if env_for else {})
+    env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
     with jq.state_lock(user):
         before = store.pull_into(folder, prefix)
         try:

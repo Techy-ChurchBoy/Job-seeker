@@ -1,3 +1,4 @@
 requests
 pypdf
 fpdf2
+cryptography
