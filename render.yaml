@@ -1,94 +1,89 @@
-# Render Blueprint: the dashboard web service, the scheduled pipeline, and the Postgres database.
-# Plan names change on Render; check them on its pricing page before you deploy.
 services:
-  - type: web
-    name: jobbot-dashboard
-    runtime: docker
-    dockerfilePath: ./deploy/Dockerfile
-    dockerCommand: python -u deploy/server.py
-    plan: free   # sleeps after 15 minutes idle; the first load after a quiet spell takes about a minute
-    healthCheckPath: /api/feed
-    envVars:
-      - key: APPLY_PASSWORD
-        sync: false
-      - key: DATABASE_URL
-        fromDatabase:
-          name: jobbot-db
-          property: connectionString
-
-  - type: cron
-    name: jobbot-pipeline
-    runtime: docker
-    dockerfilePath: ./deploy/Dockerfile
-    dockerCommand: bash deploy/run_pipeline.sh
-    schedule: "0 */6 * * *"
-    plan: starter
-    envVars:
-      - key: DATABASE_URL
-        fromDatabase:
-          name: jobbot-db
-          property: connectionString
-      - key: GEMINI_API_KEY
-        sync: false
-      - key: GEMINI_KEY_SCORING
-        sync: false
-      - key: GEMINI_KEY_LETTERS
-        sync: false
-      - key: GEMINI_KEY_DEADLINES
-        sync: false
-      - key: GEMINI_KEY_WEB_SEARCH
-        sync: false
-      - key: GEMINI_KEY_BOARD_FINDER
-        sync: false
-      - key: GEMINI_KEY_SUGGESTIONS
-        sync: false
-      - key: GMAIL_ADDRESS
-        sync: false
-      - key: GMAIL_APP_PASSWORD
-        sync: false
-      - key: CANDIDATE_NAME
-        sync: false
-      - key: CANDIDATE_PHONE
-        sync: false
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false
-      - key: TELEGRAM_CHAT_ID
-        sync: false
-      - key: JOOBLE_KEY
-        sync: false
-      - key: THE_MUSE_KEY
-        sync: false
-      - key: OPENTRAIN_API_KEY
-        sync: false
-
+- type: web
+  name: jobbot-dashboard
+  runtime: docker
+  dockerfilePath: ./deploy/Dockerfile
+  dockerCommand: python -u deploy/server.py
+  plan: free
+  healthCheckPath: /api/feed
+  envVars:
+  - key: APPLY_PASSWORD
+    sync: false
+  - key: DATABASE_URL
+    fromDatabase:
+      name: jobbot-db
+      property: connectionString
+- type: cron
+  name: jobbot-pipeline
+  runtime: docker
+  dockerfilePath: ./deploy/Dockerfile
+  dockerCommand: bash deploy/run_pipeline.sh
+  schedule: 0 */6 * * *
+  plan: starter
+  envVars:
+  - key: DATABASE_URL
+    fromDatabase:
+      name: jobbot-db
+      property: connectionString
+  - key: GEMINI_API_KEY
+    sync: false
+  - key: GEMINI_KEY_SCORING
+    sync: false
+  - key: GEMINI_KEY_LETTERS
+    sync: false
+  - key: GEMINI_KEY_DEADLINES
+    sync: false
+  - key: GEMINI_KEY_WEB_SEARCH
+    sync: false
+  - key: GEMINI_KEY_BOARD_FINDER
+    sync: false
+  - key: GEMINI_KEY_SUGGESTIONS
+    sync: false
+  - key: GMAIL_ADDRESS
+    sync: false
+  - key: GMAIL_APP_PASSWORD
+    sync: false
+  - key: CANDIDATE_NAME
+    sync: false
+  - key: CANDIDATE_PHONE
+    sync: false
+  - key: TELEGRAM_BOT_TOKEN
+    sync: false
+  - key: TELEGRAM_CHAT_ID
+    sync: false
+  - key: JOOBLE_KEY
+    sync: false
+  - key: THE_MUSE_KEY
+    sync: false
+  - key: OPENTRAIN_API_KEY
+    sync: false
+- type: worker
+  name: jobbot-worker
+  runtime: docker
+  dockerfilePath: ./deploy/Dockerfile
+  dockerCommand: python -u deploy/worker.py
+  plan: starter
+  envVars:
+  - key: DATABASE_URL
+    fromDatabase:
+      name: jobbot-db
+      property: connectionString
+  - key: WORKER_THREADS
+    value: '2'
+  - key: GEMINI_API_KEY
+    sync: false
+  - key: GMAIL_ADDRESS
+    sync: false
+  - key: GMAIL_APP_PASSWORD
+    sync: false
+  - key: CANDIDATE_NAME
+    sync: false
+  - key: CANDIDATE_PHONE
+    sync: false
+  - key: TELEGRAM_BOT_TOKEN
+    sync: false
+  - key: TELEGRAM_CHAT_ID
+    sync: false
 databases:
-  - name: jobbot-db
-    plan: free   # expires 30 days after creation; export a backup before then (deploy/store.py backup)
-
-  - type: worker
-    name: jobbot-worker
-    runtime: docker
-    dockerfilePath: ./deploy/Dockerfile
-    dockerCommand: python -u deploy/worker.py
-    plan: starter   # always-on background worker; check the plan name on Render's pricing page
-    envVars:
-      - key: DATABASE_URL
-        fromDatabase:
-          name: jobbot-db
-          property: connectionString
-      - key: WORKER_THREADS
-        value: "2"
-      - key: GEMINI_API_KEY
-        sync: false
-      - key: GMAIL_ADDRESS
-        sync: false
-      - key: GMAIL_APP_PASSWORD
-        sync: false
-      - key: CANDIDATE_NAME
-        sync: false
-      - key: CANDIDATE_PHONE
-        sync: false
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false
-      - key: TELEGRAM_CHAT_ID
-        sync: false
+- name: jobbot-db
+  plan: free

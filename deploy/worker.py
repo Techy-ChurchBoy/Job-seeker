@@ -4,7 +4,7 @@ Each job kind maps to one existing script. Nothing here runs from a web request.
 """
 import os, subprocess, sys, threading, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import queue as jq
+import jobqueue as jq
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TIMEOUT = 3600
