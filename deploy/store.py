@@ -110,6 +110,19 @@ def get(path):
     return bytes(row[0])
 
 
+def backup(folder="backups"):
+    """Writes every saved file to a local folder, so the state survives the database expiring."""
+    c = conn()
+    os.makedirs(folder, exist_ok=True)
+    count = 0
+    for path, content in c.execute("select path, content from bot_files"):
+        full = os.path.join(folder, path)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        open(full, "wb").write(bytes(content))
+        count += 1
+    print(f"Backed up {count} files to {folder}/")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "pull":
@@ -118,10 +131,12 @@ if __name__ == "__main__":
         push()
     elif cmd == "seed":
         seed()
+    elif cmd == "backup":
+        backup()
     elif cmd == "get" and len(sys.argv) > 2:
         data = get(sys.argv[2])
         if data is None:
             sys.exit(1)
         sys.stdout.buffer.write(data)
     else:
-        sys.exit("Use: pull | push | seed | get PATH")
+        sys.exit("Use: pull | push | seed | backup | get PATH")

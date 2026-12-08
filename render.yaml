@@ -6,7 +6,7 @@ services:
     runtime: docker
     dockerfilePath: ./deploy/Dockerfile
     dockerCommand: python -u deploy/server.py
-    plan: starter
+    plan: free   # sleeps after 15 minutes idle; the first load after a quiet spell takes about a minute
     healthCheckPath: /api/feed
     envVars:
       - key: APPLY_PASSWORD
@@ -63,4 +63,4 @@ services:
 
 databases:
   - name: jobbot-db
-    plan: basic-256mb   # verify on Render's pricing page
+    plan: free   # expires 30 days after creation; export a backup before then (deploy/store.py backup)
