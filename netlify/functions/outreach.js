@@ -57,6 +57,14 @@ exports.handler = async (event) => {
     message = state === "paused"
       ? "Pausing the bot. Sending and scouting stop; the dashboard keeps working."
       : "Resuming the bot. Sending and scouting start again on the next run.";
+  } else if (data.action === "keywords") {
+    const payload = data.payload;
+    if (!payload || typeof payload !== "object") return reply(400, { error: "Keywords must be sent as an object." });
+    const text = JSON.stringify(payload);
+    if (text.length > 20000) return reply(400, { error: "That list is too long." });
+    workflow = "keywords.yml";
+    inputs = { payload: text };
+    message = "Saving keywords. The next job search uses them. Check the dashboard in about a minute.";
   } else if (data.action === "boards") {
     workflow = "board-finder.yml";
     inputs = {};

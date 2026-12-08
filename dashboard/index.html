@@ -238,6 +238,16 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <h2>Usage</h2>
   <p class="muted" id="usageNote"></p>
   <div id="usage"></div>
+  <h2>Search keywords</h2>
+  <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
+  <div class="clay">
+    <div class="sub">Search terms</div>
+    <textarea id="kwTerms" rows="6" class="field" style="width:100%"></textarea>
+    <div class="sub">Title words (separate with commas)</div>
+    <textarea id="kwTitles" rows="6" class="field" style="width:100%"></textarea>
+    <p><button class="btn" id="kwSave" type="button">Save keywords</button></p>
+    <p class="muted" id="kwMsg"></p>
+  </div>
   <h2>Technical log</h2>
   <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
 </section>
@@ -301,6 +311,22 @@ document.getElementById('boardsBtn').addEventListener('click', async () => {
   const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password, action: 'boards' }) });
   const d = await res.json().catch(() => ({}));
   msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+});
+
+function renderKeywords(f) {
+  const kw = f.keywords || {};
+  const terms = document.getElementById('kwTerms');
+  const titles = document.getElementById('kwTitles');
+  if (!terms.value && kw.search_terms) terms.value = kw.search_terms.join('\n');
+  if (!titles.value && kw.title_words) titles.value = kw.title_words.join(', ');
+}
+document.getElementById('kwSave').addEventListener('click', async () => {
+  const msg = document.getElementById('kwMsg');
+  const terms = document.getElementById('kwTerms').value.split('\n').map(t => t.trim()).filter(Boolean);
+  const titles = document.getElementById('kwTitles').value.split(',').map(t => t.trim()).filter(Boolean);
+  msg.textContent = 'Saving...';
+  const r = await outreachPost({ password: savedPassword(), action: 'keywords', payload: { search_terms: terms, title_words: titles } });
+  msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
 });
 
 function renderPause(f) {
@@ -687,6 +713,7 @@ function showFeed(feed) {
     renderTracker(f);
     renderUsage(f);
     renderPause(f);
+    renderKeywords(f);
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);

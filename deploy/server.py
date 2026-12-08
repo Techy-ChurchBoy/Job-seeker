@@ -8,7 +8,7 @@ Serves dashboard/ as the site, and these endpoints (same request shapes as the o
        action = pause (state), handled (url, state), retry (url), run, boards
 Needs env: APPLY_PASSWORD. Optional: PORT (default 8080).
 """
-import hmac, json, os, subprocess, threading
+import hmac, json, os, subprocess, sys, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
@@ -107,6 +107,16 @@ class Handler(BaseHTTPRequestHandler):
             if not url.startswith("http"):
                 return self._json(400, {"error": "That draft has no link to retry."})
             return self._json(200, {"message": start("retry", ["python3", "-u", "retry.py"], {"JOB_URL": url})})
+        if action == "keywords":
+            sys.path.insert(0, ROOT)
+            import keywords
+            try:
+                clean = keywords.validate(body.get("payload"))
+            except ValueError as e:
+                return self._json(400, {"error": str(e)})
+            with open(os.path.join(ROOT, "keywords.json"), "w", encoding="utf-8") as f:
+                json.dump(clean, f, indent=1, ensure_ascii=False)
+            return self._json(200, {"message": "Keywords saved. The next job search uses them."})
         if action == "run":
             return self._json(200, {"message": start("run", ["bash", "deploy/run_pipeline.sh"])})
         if action == "boards":
