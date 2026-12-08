@@ -1,172 +1,254 @@
 """
-Self-hosted dashboard server. Replaces the Netlify and Vercel functions, so actions run on this server's own
-files instead of starting GitHub workflows. Standard library only.
-
-Serves dashboard/ as the site, and these endpoints (same request shapes as the old functions):
-  GET  /api/feed                      header x-dashboard-password  -> feed/feed.json
-  POST /api/outreach  {password, action, ...}
-       action = pause (state), handled (url, state), retry (url), run, boards
-Needs env: APPLY_PASSWORD. Optional: PORT (default 8080).
+Web server for the dashboard and its actions. Every request is tied to a user:
+  * signed in with Google (a session cookie), or
+  * the owner's password (x-dashboard-password), for the owner's own dashboard.
+Each user sees only their own feed, settings and jobs. Standard library HTTP server plus the sign-in module.
 """
-import hmac, json, os, subprocess, sys, threading
+import hmac, json, os, sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urlparse
+from http.cookies import SimpleCookie
+from urllib.parse import urlparse, parse_qs
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DASH = os.path.join(ROOT, "dashboard")
+sys.path.insert(0, os.path.join(ROOT, "deploy"))
+import auth
+import store
+import jobqueue as jq
+import usersecrets
+
 PASSWORD = os.getenv("APPLY_PASSWORD", "")
-_busy = {}
-_lock = threading.Lock()
+PUBLIC_URL = os.getenv("PUBLIC_URL", "http://localhost:8080").rstrip("/")
+SECURE = PUBLIC_URL.startswith("https://")
+ACTIONS = {"run", "retry", "boards", "suggest", "interview_start", "interview_answer", "interview_summary"}
 
 
 def ok_password(value):
     return bool(PASSWORD) and hmac.compare_digest(str(value or ""), PASSWORD)
 
 
-def start(name, cmd, env_extra=None):
-    """Runs one long task in the background, one at a time per kind, with its output in logs/."""
-    with _lock:
-        if _busy.get(name) and _busy[name].poll() is None:
-            return f"{name} is already running."
-        os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
-        log = open(os.path.join(ROOT, "logs", f"{name}.log"), "a", encoding="utf-8")
-        env = dict(os.environ, **(env_extra or {}))
-        _busy[name] = subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=env)
-        return f"{name} started."
+def cookies(handler):
+    jar = SimpleCookie()
+    jar.load(handler.headers.get("Cookie", ""))
+    return {k: m.value for k, m in jar.items()}
 
 
-def persist(rel, data):
-    """Writes a state file locally, and to the database when one is configured."""
-    full = os.path.join(ROOT, rel)
-    os.makedirs(os.path.dirname(full), exist_ok=True)
-    with open(full, "wb") as f:
-        f.write(data)
-    if os.getenv("DATABASE_URL"):
-        sys.path.insert(0, os.path.join(ROOT, "deploy"))
-        import store
-        store.put(rel, data)
+def who(handler, password=None):
+    """The user making the request, or None. Owner password counts as the owner."""
+    if password is not None and ok_password(password):
+        return "owner"
+    token = cookies(handler).get(auth.COOKIE)
+    user = auth.read_session(token) if token else None
+    if not user:
+        return None
+    return user
 
 
-def start_shell(name, shell):
-    """Background task. With a database, it is queued for the worker instead of run inside the web server."""
-    if os.getenv("DATABASE_URL"):
-        sys.path.insert(0, os.path.join(ROOT, "deploy"))
-        import jobqueue as jq
-        jq.enqueue(name)
-        return f"{name} queued. The worker picks it up within a minute."
-    return start(name, ["bash", "-lc", shell])
+def user_row(user_id):
+    c = auth.conn()
+    return c.execute("select id, email, paused, consented_at, deleted_at from users where id = %s",
+                     (user_id,)).fetchone()
+
+
+def consented(user_id):
+    row = user_row(user_id)
+    return bool(row and row[3] and row[4] is None)
+
+
+def persist(user_id, rel, data):
+    """Saves a state file for this user: to the database, and to the local folder for the owner."""
+    prefix = store.prefix_for(user_id)
+    store.put(prefix + rel, data)
+    if user_id == "owner":
+        full = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        open(full, "wb").write(data)
 
 
 class Handler(BaseHTTPRequestHandler):
-    def _json(self, code, obj):
-        body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
+    def _send(self, code, body, ctype="application/json", headers=None):
+        data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
-        self.send_header("Content-Type", "application/json")
-        self.send_header("Cache-Control", "no-store")
-        self.send_header("Content-Length", str(len(body)))
-        self.end_headers()
-        self.wfile.write(body)
-
-    def do_GET(self):
-        path = urlparse(self.path).path
-        if path == "/api/feed":
-            if not ok_password(self.headers.get("x-dashboard-password")):
-                return self._json(401, {"error": "Wrong password."})
-            data = None
-            if os.getenv("DATABASE_URL"):
-                import sys
-                sys.path.insert(0, os.path.join(ROOT, "deploy"))
-                import store
-                data = store.get("feed/feed.json")
-            else:
-                try:
-                    data = open(os.path.join(ROOT, "feed", "feed.json"), "rb").read()
-                except OSError:
-                    data = None
-            if data is None:
-                return self._json(502, {"error": "The feed has not been built yet."})
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.send_header("Cache-Control", "no-store")
-            self.send_header("Content-Length", str(len(data)))
-            self.end_headers()
-            self.wfile.write(data)
-            return
-        # everything else: the dashboard files
-        rel = "index.html" if path in ("", "/") else path.lstrip("/")
-        full = os.path.abspath(os.path.join(DASH, rel))
-        if not full.startswith(DASH) or not os.path.isfile(full):
-            self.send_response(404)
-            self.end_headers()
-            return
-        ctype = {"html": "text/html", "js": "text/javascript", "json": "application/json",
-                 "css": "text/css", "png": "image/png"}.get(full.rsplit(".", 1)[-1], "application/octet-stream")
-        data = open(full, "rb").read()
-        self.send_response(200)
         self.send_header("Content-Type", ctype)
+        self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(data)))
+        for k, v in (headers or []):
+            self.send_header(k, v)
         self.end_headers()
         self.wfile.write(data)
 
-    def do_POST(self):
-        if urlparse(self.path).path != "/api/outreach":
-            return self._json(404, {"error": "Not found."})
+    def _redirect(self, location, headers=None):
+        self.send_response(302)
+        self.send_header("Location", location)
+        for k, v in (headers or []):
+            self.send_header(k, v)
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+
+    def _body(self):
         try:
-            body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
+            return json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
         except ValueError:
-            return self._json(400, {"error": "Bad request."})
-        if not ok_password(body.get("password")):
-            return self._json(401, {"error": "Wrong password."})
+            return None
+
+    def _cookie(self, name, value, max_age):
+        flags = f"{name}={value}; Path=/; HttpOnly; SameSite=Lax; Max-Age={max_age}"
+        return ("Set-Cookie", flags + ("; Secure" if SECURE else ""))
+
+    def _redirect_uri(self):
+        return f"{PUBLIC_URL}/auth/callback"
+
+    # ----- GET -----
+    def do_GET(self):
+        url = urlparse(self.path)
+        path = url.path
+        if path == "/auth/login":
+            target, state = auth.login_url(self._redirect_uri())
+            return self._redirect(target, [self._cookie("jb_state", state, 600)])
+        if path == "/auth/callback":
+            params = parse_qs(url.query)
+            state_ok = hmac.compare_digest(cookies(self).get("jb_state", ""), (params.get("state") or [""])[0])
+            if not state_ok or "code" not in params:
+                return self._send(400, {"error": "The sign-in could not be checked. Try again."})
+            try:
+                sub, email = auth.finish_login(params["code"][0], self._redirect_uri())
+                user_id = auth.user_for_login(sub, email)
+            except (ValueError, KeyError, OSError) as e:
+                return self._send(400, {"error": f"Sign-in failed: {str(e)[:120]}"})
+            row = user_row(user_id)
+            session = auth.make_session(user_id)
+            target = "/" if row and row[3] else "/consent.html"
+            return self._redirect(target, [self._cookie(auth.COOKIE, session, auth.SESSION_DAYS * 86400),
+                                           self._cookie("jb_state", "", 0)])
+        if path == "/auth/logout":
+            return self._redirect("/", [self._cookie(auth.COOKIE, "", 0)])
+        if path == "/api/me":
+            user = who(self)
+            if not user:
+                return self._send(401, {"error": "Not signed in."})
+            row = user_row(user)
+            prefix = store.prefix_for(user)
+            names = sorted(usersecrets.user_secrets(user).keys()) if os.getenv("MASTER_KEY") else []
+            return self._send(200, {"owner": user == "owner", "email": row[1] if row else "",
+                                    "consented": bool(row and row[3]), "paused": bool(row and row[2]),
+                                    "settings_set": names, "prefix": prefix})
+        if path == "/api/feed":
+            user = who(self, self.headers.get("x-dashboard-password"))
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            if user != "owner" and not consented(user):
+                return self._send(403, {"error": "Accept the privacy terms first."})
+            data = store.get(store.prefix_for(user) + "feed/feed.json")
+            if data is None:
+                return self._send(502, {"error": "Your job feed has not been built yet. It appears after the next run."})
+            return self._send(200, data)
+        # the dashboard files
+        rel = "index.html" if path in ("", "/") else path.lstrip("/")
+        full = os.path.abspath(os.path.join(DASH, rel))
+        if not full.startswith(DASH) or not os.path.isfile(full):
+            return self._send(404, {"error": "Not found."})
+        ctype = {"html": "text/html", "js": "text/javascript", "json": "application/json",
+                 "css": "text/css", "png": "image/png"}.get(full.rsplit(".", 1)[-1], "application/octet-stream")
+        return self._send(200, open(full, "rb").read(), ctype)
+
+    # ----- POST -----
+    def do_POST(self):
+        path = urlparse(self.path).path
+        body = self._body()
+        if body is None:
+            return self._send(400, {"error": "Bad request."})
+        if path == "/auth/consent":
+            user = who(self)
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            auth.record_consent(user)
+            return self._redirect("/")
+        if path == "/api/secrets":
+            user = who(self, body.get("password"))
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            if user != "owner" and not consented(user):
+                return self._send(403, {"error": "Accept the privacy terms first."})
+            if not os.getenv("MASTER_KEY"):
+                return self._send(500, {"error": "The server is not set up to store settings yet."})
+            try:
+                usersecrets.set_secret(user, str(body.get("name", "")), str(body.get("value", "")))
+            except ValueError as e:
+                return self._send(400, {"error": str(e)})
+            return self._send(200, {"message": f"{body.get('name')} saved. The value is stored encrypted and is not shown again."})
+        if path == "/api/delete-account":
+            user = who(self, body.get("password"))
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            if body.get("confirm") != "DELETE":
+                return self._send(400, {"error": 'Type DELETE to confirm.'})
+            try:
+                auth.delete_account(user)
+            except ValueError as e:
+                return self._send(400, {"error": str(e)})
+            return self._send(200, {"message": "Your account and its data have been deleted."},
+                              headers=[self._cookie(auth.COOKIE, "", 0)])
+        if path == "/api/outreach":
+            user = who(self, body.get("password"))
+            if not user:
+                return self._send(401, {"error": "Sign in first."})
+            if user != "owner":
+                row = user_row(user)
+                if not row or row[3] is None or row[4] is not None:
+                    return self._send(403, {"error": "Accept the privacy terms first."})
+            return self._action(user, body)
+        return self._send(404, {"error": "Not found."})
+
+    def _action(self, user, body):
         action = body.get("action")
         if action == "pause":
-            state = "paused" if body.get("state") != "running" else "running"
-            persist("paused.json", json.dumps({"paused": state == "paused"}).encode("utf-8"))
-            return self._json(200, {"message": f"Bot is now {state}."})
+            paused = body.get("state") != "running"
+            c = auth.conn()
+            c.execute("update users set paused = %s where id = %s", (paused, user))
+            persist(user, "paused.json", json.dumps({"paused": paused}).encode("utf-8"))
+            return self._send(200, {"message": f"Bot is now {'paused' if paused else 'running'}."})
         if action == "handled":
             url, state = str(body.get("url", "")).strip(), body.get("state")
             if not url.startswith("http") or state not in ("handled", "open"):
-                return self._json(400, {"error": "Need a draft link and a state."})
-            path = os.path.join(ROOT, "handled.json")
-            items = set(json.load(open(path))) if os.path.exists(path) else set()
+                return self._send(400, {"error": "Need a draft link and a state."})
+            current = store.get(store.prefix_for(user) + "handled.json")
+            items = set(json.loads(current)) if current else set()
             items.add(url) if state == "handled" else items.discard(url)
-            persist("handled.json", json.dumps(sorted(items), indent=1).encode("utf-8"))
-            return self._json(200, {"message": "Saved. Refresh to see it in its new list."})
+            persist(user, "handled.json", json.dumps(sorted(items), indent=1).encode("utf-8"))
+            return self._send(200, {"message": "Saved. Refresh to see it in its new list."})
+        if action == "keywords":
+            try:
+                sys.path.insert(0, ROOT)
+                import keywords
+                clean = keywords.validate(body.get("payload"))
+            except ValueError as e:
+                return self._send(400, {"error": str(e)})
+            persist(user, "keywords.json", json.dumps(clean, indent=1, ensure_ascii=False).encode("utf-8"))
+            return self._send(200, {"message": "Keywords saved. The next job search uses them."})
+        if action == "suggest":
+            jq.enqueue("suggest", {}, user_id=user)
+            return self._send(200, {"message": "Working out suggestions. They appear in about a minute."})
+        if action == "run":
+            jq.enqueue("pipeline", {}, user_id=user)
+            return self._send(200, {"message": "Job search queued. Results appear in the feed when it finishes."})
+        if action == "boards":
+            if user != "owner":
+                return self._send(403, {"error": "Finding company boards is for the owner's account."})
+            jq.enqueue("boards", {}, user_id=user)
+            return self._send(200, {"message": "Board finder queued."})
         if action == "retry":
             url = str(body.get("url", "")).strip()
             if not url.startswith("http"):
-                return self._json(400, {"error": "That draft has no link to retry."})
-            if os.getenv("DATABASE_URL"):
-                sys.path.insert(0, os.path.join(ROOT, "deploy"))
-                import jobqueue as jq
-                jq.enqueue("retry", {"url": url})
-                return self._json(200, {"message": "Retry queued. The worker fetches the posting and sends if it finds a contact."})
-            return self._json(200, {"message": start("retry", ["python3", "-u", "retry.py"], {"JOB_URL": url})})
-        if action == "keywords":
-            sys.path.insert(0, ROOT)
-            import keywords
-            try:
-                clean = keywords.validate(body.get("payload"))
-            except ValueError as e:
-                return self._json(400, {"error": str(e)})
-            persist("keywords.json", json.dumps(clean, indent=1, ensure_ascii=False).encode("utf-8"))
-            return self._json(200, {"message": "Keywords saved. The next job search uses them."})
+                return self._send(400, {"error": "That draft has no link to retry."})
+            jq.enqueue("retry", {"url": url}, user_id=user)
+            return self._send(200, {"message": "Retry queued. The worker fetches the posting and sends if it finds a contact."})
         if action in ("interview_start", "interview_answer", "interview_summary"):
             job = {"action": action.replace("interview_", ""), "url": str(body.get("url", "")),
                    "count": body.get("count"), "session": str(body.get("session", "")),
                    "index": body.get("index", 0), "text": str(body.get("text", ""))[:3000]}
-            if not os.getenv("DATABASE_URL"):
-                return self._json(400, {"error": "Interviews run on the server with a database."})
-            sys.path.insert(0, os.path.join(ROOT, "deploy"))
-            import jobqueue as jq
-            jq.enqueue("interview", job)
-            return self._json(200, {"message": "Queued. The result appears on the Interview tab in about a minute."})
-        if action == "suggest":
-            return self._json(200, {"message": start_shell("suggest", "python3 -u suggest.py")})
-        if action == "run":
-            return self._json(200, {"message": start_shell("run", "bash deploy/run_pipeline.sh")})
-        if action == "boards":
-            return self._json(200, {"message": start_shell("boards", "python3 -u board_finder.py")})
-        return self._json(400, {"error": "Action not available on the self-hosted server yet."})
+            jq.enqueue("interview", job, user_id=user)
+            return self._send(200, {"message": "Queued. The result appears on the Interview tab in about a minute."})
+        return self._send(400, {"error": "Action not available."})
 
 
 if __name__ == "__main__":

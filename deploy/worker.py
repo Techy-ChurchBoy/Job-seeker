@@ -50,7 +50,7 @@ def run(job):
     prefix = store.prefix_for(user)
     cmd, env_for = HANDLERS[job["kind"]]
     folder = workdir_for(user)
-    import secrets as usec
+    import usersecrets as usec
     env = usec.build_env(user)
     env.update(env_for(job["payload"]) if env_for else {})
     env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
@@ -80,7 +80,44 @@ def loop(name):
             print(f"[{name}] failed #{job['id']} {job['kind']} ({job['user_id']}): {str(e)[:120]}", flush=True)
 
 
+SCHEDULE_HOURS = int(os.getenv("SCHEDULE_HOURS", "6"))
+
+
+def schedule_once():
+    """Queues one job search for each user who may run: consented, not deleted, not paused, and with a Gmail
+    address set (the owner's comes from the server). Skips a user who already has one waiting or running."""
+    c = jq.conn()
+    users = c.execute("select id from users where consented_at is not null and deleted_at is null "
+                      "and paused = false").fetchall()
+    queued = 0
+    for (uid,) in users:
+        if uid != "owner":
+            import usersecrets as usec
+            try:
+                if "GMAIL_ADDRESS" not in usec.user_secrets(uid):
+                    continue
+            except Exception:
+                continue
+        busy = c.execute("select 1 from jobs where user_id = %s and kind = 'pipeline' "
+                         "and status in ('queued','running')", (uid,)).fetchone()
+        if busy:
+            continue
+        jq.enqueue("pipeline", {}, user_id=uid)
+        queued += 1
+    print(f"[scheduler] queued {queued} job searches for {len(users)} active accounts.", flush=True)
+
+
+def scheduler_loop():
+    while True:
+        try:
+            schedule_once()
+        except Exception as e:
+            print(f"[scheduler] failed: {str(e)[:150]}", flush=True)
+        time.sleep(SCHEDULE_HOURS * 3600)
+
+
 if __name__ == "__main__":
+    threading.Thread(target=scheduler_loop, daemon=True).start()
     threads = int(os.getenv("WORKER_THREADS", "2"))
     for i in range(threads):
         threading.Thread(target=loop, args=(f"worker-{i + 1}",), daemon=True).start()

@@ -6,7 +6,7 @@ Encryption key: MASTER_KEY, a Fernet key held as a server secret, never in the d
 Create one with:  python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
 
 Set a value (the value is read from the keyboard, not typed on the command line):
-  python deploy/secrets.py set <user-id> <NAME>
+  python deploy/usersecrets.py set <user-id> <NAME>
 """
 import os, sys
 import psycopg
@@ -67,7 +67,7 @@ def build_env(user_id):
 if __name__ == "__main__":
     import getpass
     if len(sys.argv) != 4 or sys.argv[1] != "set":
-        sys.exit("Use: python deploy/secrets.py set <user-id> <NAME>")
+        sys.exit("Use: python deploy/usersecrets.py set <user-id> <NAME>")
     value = getpass.getpass(f"Value for {sys.argv[3]}: ")
     set_secret(sys.argv[2], sys.argv[3], value)
     print(f"Saved {sys.argv[3]} for {sys.argv[2]}.")

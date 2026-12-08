@@ -90,7 +90,9 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
 <section id="lock" hidden style="padding:24px;max-width:420px;margin:40px auto">
   <div class="clay">
     <h2>Dashboard</h2>
-    <p class="muted">Enter the dashboard password to see your job search.</p>
+    <p class="muted">Sign in to see your job search.</p>
+    <p><a class="btn" href="/auth/login">Sign in with Google</a></p>
+    <p class="muted">Or enter the owner password:</p>
     <input id="lockPw" class="field" type="password" placeholder="Password" autocomplete="current-password">
     <button class="btn" id="lockBtn" type="button">Open</button>
     <p class="muted" id="lockMsg"></p>
@@ -269,6 +271,30 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <p><button class="btn" id="suggestBtn" type="button">Suggest keywords from my CV and industries</button></p>
   <div class="sub">Suggestions (nothing is used until you add it)</div>
   <div id="suggestions"></div>
+  <h2>My settings</h2>
+  <p class="muted">Stored encrypted. Used only for your own jobs. Values are never shown again after saving.</p>
+  <div class="clay">
+    <div class="sub">Setting</div>
+    <select id="setName" class="field" style="width:100%">
+      <option value="GMAIL_ADDRESS">Gmail address (applications are sent from it)</option>
+      <option value="GMAIL_APP_PASSWORD">Gmail app password</option>
+      <option value="GEMINI_API_KEY">Your AI key (optional)</option>
+      <option value="CANDIDATE_NAME">Your full name</option>
+      <option value="CANDIDATE_PHONE">Your phone number</option>
+    </select>
+    <div class="sub">Value</div>
+    <input id="setValue" class="field" type="password" autocomplete="off" style="width:100%">
+    <p><button class="btn" id="setSave" type="button">Save setting</button></p>
+    <p class="muted" id="setMsg"></p>
+    <p class="muted" id="setList"></p>
+  </div>
+  <div class="clay">
+    <div class="sub">Delete my account</div>
+    <p class="muted">Removes your account, settings, files and queued jobs. This cannot be undone.</p>
+    <input id="delConfirm" class="field" placeholder="Type DELETE" style="width:100%">
+    <p><button class="btn" id="delBtn" type="button">Delete my account</button></p>
+    <p class="muted" id="delMsg"></p>
+  </div>
   <h2>Technical log</h2>
   <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
 </section>
@@ -447,6 +473,24 @@ function ivPost(body) {
 }
 document.getElementById('ivStart').addEventListener('click', () => {
   ivPost({ action: 'interview_start', url: document.getElementById('ivPosting').value, count: document.getElementById('ivCount').value });
+});
+
+document.getElementById('setSave').addEventListener('click', async () => {
+  const msg = document.getElementById('setMsg');
+  msg.textContent = 'Saving...';
+  const res = await fetch('/api/secrets', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: document.getElementById('setName').value, value: document.getElementById('setValue').value, password: savedPassword() }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+  if (res.ok) document.getElementById('setValue').value = '';
+});
+document.getElementById('delBtn').addEventListener('click', async () => {
+  const msg = document.getElementById('delMsg');
+  const res = await fetch('/api/delete-account', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ confirm: document.getElementById('delConfirm').value, password: savedPassword() }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+  if (res.ok) { sessionStorage.clear(); setTimeout(() => location.href = '/', 1500); }
 });
 
 function renderPause(f) {
@@ -815,7 +859,8 @@ makeCollapsible();
 
 /* ---------- load the feed ---------- */
 function loadFeed(password) {
-  return fetch('/api/feed', { cache: 'no-store', headers: { 'x-dashboard-password': password } })
+  const headers = password ? { 'x-dashboard-password': password } : {};
+  return fetch('/api/feed', { cache: 'no-store', headers: headers })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .catch(status => {
       sessionStorage.removeItem('dashboardPassword');
@@ -832,6 +877,7 @@ function showFeed(feed) {
     renderSent(f);
     renderTracker(f);
     renderUsage(f);
+    fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
     renderPause(f);
     renderKeywords(f);
     renderSuggestions(f);
@@ -982,12 +1028,8 @@ document.getElementById('rnRun').addEventListener('click', async () => {
 (function start() {
   document.querySelector('header').hidden = true;
   document.querySelector('main').hidden = true;
-  const saved = sessionStorage.getItem('dashboardPassword');
-  if (saved) {
-    loadFeed(saved).then(feed => { if (feed) showFeed(feed); });
-  } else {
-    document.getElementById('lock').hidden = false;
-  }
+  const saved = sessionStorage.getItem('dashboardPassword') || '';
+  loadFeed(saved).then(feed => { if (feed) showFeed(feed); else document.getElementById('lock').hidden = false; });
 })();
 </script>
 <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
