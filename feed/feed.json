@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 18:55 UTC",
+ "generated": "2026-12-08 06:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,11 +17,11 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 753,
+    "week": 747,
     "limited": 0,
     "overloaded": 9,
-    "tokens_in": 862441,
-    "tokens_out": 61566
+    "tokens_in": 854416,
+    "tokens_out": 61075
    },
    {
     "process": "letters",
@@ -35,8 +35,8 @@
    {
     "process": "web_search",
     "today": 0,
-    "week": 44,
-    "limited": 44,
+    "week": 40,
+    "limited": 40,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -2346,8 +2346,1626 @@
   }
  ],
  "paused": false,
- "replies": [],
- "replies_hidden": true,
+ "keywords": {},
+ "suggestions": [],
+ "industry_names": [
+  "banking",
+  "fintech",
+  "healthcare",
+  "hospitality",
+  "logistics",
+  "ngo and development",
+  "oil and gas",
+  "telecoms"
+ ],
+ "interviews": [],
+ "replies": [
+  {
+   "message_id": "<589307335.173476.1796648860692@email-sender-6988b4c95f-rxn9t>",
+   "received": "2026-12-07T13:07+00:00",
+   "from": "notifications@smartrecruiters.com",
+   "subject": "Re: Restaurant Accountant",
+   "company": "smartrecruiters.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1963387460.9793659.1796629039151@lor1-app170784.prod.linkedin.com>",
+   "received": "2026-12-07T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "WorkForge Solutions is hiring: Junior Accountant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1338914749.6917246.1796549839542@lor1-app158840.prod.linkedin.com>",
+   "received": "2026-12-06T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Rex Forestry Procurement Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<473407469.6606256.1796542640462@lor1-app125081.prod.linkedin.com>",
+   "received": "2026-12-06T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Supply Chain Officer at Danish Refugee Council / Dansk Flygtningehjælp",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<854636660.3284765.1796500011536@lva2-app67416.prod.linkedin.com>",
+   "received": "2026-12-05T19:46+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Senior Planning Officer viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<414130791.5948042.1796492240892@ltx1-app92809.prod.linkedin.com>",
+   "received": "2026-12-05T17:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Management Sciences for Health Finance & Admin. Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1183682183.5016057.1796485038691@ltx1-app36530.prod.linkedin.com>",
+   "received": "2026-12-05T15:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Accounting Officer at RecruitTech HR Solutions",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1820282283.4874007.1796477839481@ltx1-app89049.prod.linkedin.com>",
+   "received": "2026-12-05T13:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Bincom Dev Center .Net C# Developer (Apprentice) job you may be\r\n interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<631911627.4197824.1796470639872@ltx1-app34361.prod.linkedin.com>",
+   "received": "2026-12-05T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Speech Therapy Assistant at Omonx Speech Therapy",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<401505898.3858086.1796463440073@ltx1-app24786.prod.linkedin.com>",
+   "received": "2026-12-05T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Management Sciences for Health is hiring: Finance Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<385992957.3884019.1796456239072@ltx1-app41261.prod.linkedin.com>",
+   "received": "2026-12-05T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "UNOPS Administration Associate",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1631357980.6364231.1796414005321@lva2-app67689.prod.linkedin.com>",
+   "received": "2026-12-04T19:53+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "RECRUITERPLANET recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1495686134.4919916.1796398639234@lva2-app66439.prod.linkedin.com>",
+   "received": "2026-12-04T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Revenue Specialist: Workforce Group hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1125065422.4975345.1796377040799@ltx1-app52652.prod.linkedin.com>",
+   "received": "2026-12-04T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "UNOPS Administration Associate and 26 other jobs you may be\r\n interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<2009757252.4626652.1796369840896@ltx1-app84058.prod.linkedin.com>",
+   "received": "2026-12-04T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "ReliefWeb Administration Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<654014216.1896325.1796319440270@ltx1-app41393.prod.linkedin.com>",
+   "received": "2026-12-03T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Deborah Kadejo",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<239582256.1346621.1796312241433@lva2-app67955.prod.linkedin.com>",
+   "received": "2026-12-03T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Modupe   Ajongbade  and Ayomide Sotonwa are open to work",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1775585707.552154.1796305041472@lva2-app68466.prod.linkedin.com>",
+   "received": "2026-12-03T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Abigail Solomon (GIOMP) at WORKPLACE LEADERSHIP INSTITUTE’s post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<297328700.64519307.1796290639369@ltx1-app87144.prod.linkedin.com>",
+   "received": "2026-12-03T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Choice Talents LTD is hiring: Accounting Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<213335974.4108922.1796290341168@email-sender-5676bfb666-p7d27>",
+   "received": "2026-12-03T09:32+00:00",
+   "from": "notification@smartrecruiters.com",
+   "subject": "Thank you for applying to The Place",
+   "company": "smartrecruiters.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<NMFFDAf5c77c71-2278-4046-93fd-bd26768c2804009457D2lnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-12-03T08:12+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, your profile is getting hits",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1849081090.45974399.1796283439684@ltx1-app88989.prod.linkedin.com>",
+   "received": "2026-12-03T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "ReliefWeb Finance Coordinator - NIGERIA - M/F",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1090231154.65060186.1796247723146@lva2-app69775.prod.linkedin.com>",
+   "received": "2026-12-02T21:42+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "1 person viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1803740741.3792584.1796241537586@lva2-app67492.prod.linkedin.com>",
+   "received": "2026-12-02T19:58+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Careermatters NG recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1813670524.65426560.1796225839956@lva2-app67956.prod.linkedin.com>",
+   "received": "2026-12-02T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Artificial Intelligence, Machine Learning, Data Science: Python, Agentic AI, GenAI, LLM & AI Agents",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<WA0P291MB0056B9614994BB515145ACA6FC4C2@WA0P291MB0056.POLP291.PROD.OUTLOOK.COM>",
+   "received": "2026-12-02T12:13+00:00",
+   "from": "impact@fit.africa",
+   "subject": "Re: Application: F.I.T Analyst Program 2026 for Young Graduates",
+   "company": "Dixcover Hub listing",
+   "application": "F.I.T Analyst Program 2026 for Young Graduates",
+   "recent": true
+  },
+  {
+   "message_id": "<2052957021.53250820.1796204239615@ltx1-app103846.prod.linkedin.com>",
+   "received": "2026-12-02T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Awake to Power Communications Ltd Financial Accountant and 5 other\r\n jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<NMFFDA88e40094-db10-465c-9060-dbab98d7c99b009453ADlnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-12-02T08:14+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, thanks for being a valued member",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1835586820.57364336.1796197039855@ltx1-app110710.prod.linkedin.com>",
+   "received": "2026-12-02T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Awake to Power Communications Ltd Financial Accountant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<c7959c6cdb6d444ba5844f36e3ae1d79@VI0PR04MB12116.eurprd04.prod.outlook.com>",
+   "received": "2026-12-01T18:16+00:00",
+   "from": "accommodationhotline@slb.com",
+   "subject": "Automatic reply: [Ext] Application: Internship Opportunities",
+   "company": "SLB",
+   "application": "Internship Opportunities",
+   "recent": true
+  },
+  {
+   "message_id": "<2076285838.36343295.1796146638638@ltx1-app59334.prod.linkedin.com>",
+   "received": "2026-12-01T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Aderonke Lawal (PhD)",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1723864049.54868006.1796139439727@lva2-app65217.prod.linkedin.com>",
+   "received": "2026-12-01T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in JavaScript",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<2016234173.54273456.1796132241385@lva2-app60931.prod.linkedin.com>",
+   "received": "2026-12-01T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Abigail Solomon (GIOMP) at WORKPLACE LEADERSHIP INSTITUTE’s post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1165241722.40594284.1796127810885@ltx1-app104397.prod.linkedin.com>",
+   "received": "2026-12-01T12:23+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "Fiscal 12 is hiring for a Corporate role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<804493137.51827073.1796117841682@ltx1-app102832.prod.linkedin.com>",
+   "received": "2026-12-01T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Assistant, Logistics at International Medical Corps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<623367421.39640570.1796110641658@ltx1-app120860.prod.linkedin.com>",
+   "received": "2026-12-01T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Abax Professional Services Office Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": true
+  },
+  {
+   "message_id": "<1278412359.53141611.1796069076443@lva2-app67332.prod.linkedin.com>",
+   "received": "2026-11-30T20:04+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "RECRUITERPLANET recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1390557038.29950290.1796062042206@lor1-app163429.prod.linkedin.com>",
+   "received": "2026-11-30T18:07+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "Diego Magalhães commented on Ralph Holm’s post: What a privilege working with…",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<330243721.38374181.1796053040057@ltx1-app86222.prod.linkedin.com>",
+   "received": "2026-11-30T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Mr. Peter Obi is popular in your network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1707645595.29039314.1796024240224@ltx1-app2924.prod.linkedin.com>",
+   "received": "2026-11-30T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Accountant at I-SENSEVILLE CONSULT",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1097875690.43080309.1795952239125@ltx1-app93848.prod.linkedin.com>",
+   "received": "2026-11-29T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Accountant job at Ezekiel Properties Management Co",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1593268649.24703234.1795945038711@ltx1-app88993.prod.linkedin.com>",
+   "received": "2026-11-29T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "ReliefWeb Finance Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<961365843.27896000.1795937840165@ltx1-app91814.prod.linkedin.com>",
+   "received": "2026-11-29T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for ReliefWeb’s Finance Assistant role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<358351610.40217040.1795880241055@ltx1-app29796.prod.linkedin.com>",
+   "received": "2026-11-28T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Faith Olotu",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1317229780.39804979.1795873039568@ltx1-app110710.prod.linkedin.com>",
+   "received": "2026-11-28T13:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Norwegian Refugee Council is hiring: Finance Officer Nigeria\r\n Maiduguri",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1019486242.24862145.1795865840051@ltx1-app46514.prod.linkedin.com>",
+   "received": "2026-11-28T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Prime Orbit Media VIDEOGRAPHY & VIDEO EDITING INTERN",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<559243275.24551517.1795858640773@ltx1-app94321.prod.linkedin.com>",
+   "received": "2026-11-28T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for HiJob.work’s Data Entry Assistant role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<275311968.22581181.1795851439728@ltx1-app103926.prod.linkedin.com>",
+   "received": "2026-11-28T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Hyatt Regency’s Accounts Receivables  role - Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1437476341.39216909.1795810241246@lva2-app66876.prod.linkedin.com>",
+   "received": "2026-11-27T20:10+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "CFD Research Corporation just shared",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<502920638.33762482.1795804329473@ltx1-app24828.prod.linkedin.com>",
+   "received": "2026-11-27T18:32+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "Alexander, your job’s expiring on Dec 4: Junior Accounts Officer at Excel Charis Pharmaceutical Chemical Limited",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1523930936.37202913.1795793839383@lva2-app67332.prod.linkedin.com>",
+   "received": "2026-11-27T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Revenue Specialist: Workforce Group hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1a21d5ed032.321c741765367.957480297020982113@ethicpath.co>",
+   "received": "2026-11-27T14:18+00:00",
+   "from": "careers@ethicpath.co",
+   "subject": "An update on your EthicPath application",
+   "company": "Ethicpath",
+   "application": "Talent &#038; Platform Operations Associate",
+   "recent": false
+  },
+  {
+   "message_id": "<AM0PR03MB43079058434105CA1C186FEAAF412@AM0PR03MB4307.eurprd03.prod.outlook.com>",
+   "received": "2026-11-27T10:28+00:00",
+   "from": "work@theragemediagroup.com",
+   "subject": "Re: Application: Entry-Level and Mid-Level Accountants Needed",
+   "company": "RAGE Media Group",
+   "application": "Entry-Level and Mid-Level Accountants Needed",
+   "recent": false
+  },
+  {
+   "message_id": "<1402672892.32624054.1795772239589@ltx1-app84757.prod.linkedin.com>",
+   "received": "2026-11-27T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Two Mites Professional Services Accounts Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2cddbf88487f1f47556918bd885d9725@frontapp.com>",
+   "received": "2026-11-27T08:22+00:00",
+   "from": "support@weworkremotely.com",
+   "subject": "Re: Application: Medical Virtual Assistant - Reception & Bookkeeping",
+   "company": "D2B",
+   "application": "Medical Virtual Assistant - Reception & Bookkeeping",
+   "recent": false
+  },
+  {
+   "message_id": "<de21aa0e0632d70a292335a860bfe5a3@frontapp.com>",
+   "received": "2026-11-27T07:57+00:00",
+   "from": "support@weworkremotely.com",
+   "subject": "We got your message!",
+   "company": "D2B",
+   "application": "Medical Virtual Assistant - Reception & Bookkeeping",
+   "recent": false
+  },
+  {
+   "message_id": "<95260185.32235140.1795765041590@ltx1-app23840.prod.linkedin.com>",
+   "received": "2026-11-27T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Project Officer job at ReliefWeb",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<CAM76BJHStaYTWSLDBs_qHKM9=KsWZbS50qGr+UNGiKEA=+OR8g@mail.gmail.com>",
+   "received": "2026-11-27T06:57+00:00",
+   "from": "extrememindsofficialmail@gmail.com",
+   "subject": "APPLICATION UPDATE Re: Application: Administrative Assistant",
+   "company": "Extreme Minds Artistry",
+   "application": "Administrative Assistant",
+   "recent": false
+  },
+  {
+   "message_id": "<1003036854.18482430.1795757839853@ltx1-app23958.prod.linkedin.com>",
+   "received": "2026-11-27T05:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Ibukunoluwapo Ogundeji ACA",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1613492547.33140119.1795743441051@lva2-app62962.prod.linkedin.com>",
+   "received": "2026-11-27T01:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Abdul Afeez and Ijeoma Onuaju are open to work",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<924498081.18063710.1795695810063@lva2-app69607.prod.linkedin.com>",
+   "received": "2026-11-26T12:23+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "FlexiSAF Edusoft Limited is hiring a AI Native Backend Development\r\n Intern",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1553469094.28147757.1795685839449@lva2-app67645.prod.linkedin.com>",
+   "received": "2026-11-26T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "International Institute of Tropical Agriculture (IITA) Program\r\n Support Officer - Adamawa (REAP) and 22 other jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1478634243.27749150.1795678640871@lva2-app66185.prod.linkedin.com>",
+   "received": "2026-11-26T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "DonJed Energy Student Intern",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<df3de1886e054d6692cac4255c6735bc@VI1PR04MB4493.eurprd04.prod.outlook.com>",
+   "received": "2026-11-26T06:24+00:00",
+   "from": "hr@sop-consulting.com",
+   "subject": "Automatic reply: Application: Job posting",
+   "company": "example.com",
+   "application": "Job posting",
+   "recent": false
+  },
+  {
+   "message_id": "<198324463.26875218.1795643437021@lva2-app66876.prod.linkedin.com>",
+   "received": "2026-11-25T21:50+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "1 person viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1422509588.25232964.1795636744263@lva2-app65002.prod.linkedin.com>",
+   "received": "2026-11-25T19:59+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "CFD Research Corporation just shared",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1835412166.403337.1795629807217@email-sender-5676bfb666-wgrbz>",
+   "received": "2026-11-25T18:03+00:00",
+   "from": "notification@smartrecruiters.com",
+   "subject": "Thank you for applying to Fintrak Software Co. Ltd",
+   "company": "smartrecruiters.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1026598039.23729072.1795613371113@lva1-app164571.prod.linkedin.com>",
+   "received": "2026-11-25T13:29+00:00",
+   "from": "games-discovery-noreply@linkedin.com",
+   "subject": "Nigerian College of Aviation Technology, Zaria has some competitive Zip solvers 🧠",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<CW1P265MB524262036F05B0D1DA57284645CF432@CW1P265MB524262.GBRP265.PROD.OUTLOOK.COM>",
+   "received": "2026-11-25T10:52+00:00",
+   "from": "oyindamola@prioclen.cc",
+   "subject": "Interview - Alexander Bolaji",
+   "company": "prioclen.cc",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<935127223.1621217.1795599439440@lor1-app139100.prod.linkedin.com>",
+   "received": "2026-11-25T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for remoting.work’s Executive Assistant role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<515893442.1241583.1795592238718@lor1-app150009.prod.linkedin.com>",
+   "received": "2026-11-25T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Software Intern (Mobile Platform) at Jaza",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<183312100.8420958.1795534639495@lva2-app68429.prod.linkedin.com>",
+   "received": "2026-11-24T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in JavaScript",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<250728623.17678199.1795520240299@lor1-app105642.prod.linkedin.com>",
+   "received": "2026-11-24T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Conclase’s React Native Developer role - Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<982999231.18705190.1795513038448@lor1-app138842.prod.linkedin.com>",
+   "received": "2026-11-24T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Web content uploading Internship at GAOTek Inc.",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<636696625.16914570.1795505839997@lor1-app161550.prod.linkedin.com>",
+   "received": "2026-11-24T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for BBC’s Partnership Coordinator role - 1 company alum",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1205590800.12967429.1795464767414@lva2-app66861.prod.linkedin.com>",
+   "received": "2026-11-23T20:12+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Sharmishtha R. - Leader - Talent Acquisition just shared",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1771090342.13402131.1795457265025@lor1-app91601.prod.linkedin.com>",
+   "received": "2026-11-23T18:07+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "Michael Ojo posted: You probably know that many women do sex before marriage.…",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<764194557.8839275.1795419439203@ltx1-app85009.prod.linkedin.com>",
+   "received": "2026-11-23T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Darling Ingredients’ Auxiliar Producao role - Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1537500226.6027933.1795333040772@lva2-app67149.prod.linkedin.com>",
+   "received": "2026-11-22T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Fiscal 12’s Junior Analyst – Manufacturing Accounting & Financial Operations role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2082649636.4540721.1795297039820@ltx1-app94744.prod.linkedin.com>",
+   "received": "2026-11-21T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Favour M.",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1041126679.3502528.1795253840936@lor1-app141101.prod.linkedin.com>",
+   "received": "2026-11-21T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for EvolvateHR Consulting’s Facility Officer (NYSC/Intern) role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<425797623.3449456.1795246639320@lor1-app144243.prod.linkedin.com>",
+   "received": "2026-11-21T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Assistant Management Accountant job at ACCA Careers",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<430018055.12769232.1795210639067@lva2-app64151.prod.linkedin.com>",
+   "received": "2026-11-20T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Sean Marshall recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<130056930.10696789.1795197967215@lor1-app147707.prod.linkedin.com>",
+   "received": "2026-11-20T18:06+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "Tunji Franklyn posted: We are actively #hiring! Know anyone who might be…",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1286411646.9967913.1795189039558@lva2-app67995.prod.linkedin.com>",
+   "received": "2026-11-20T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Revenue Specialist: Workforce Group hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<478805216.7888083.1795167440767@lor1-app140158.prod.linkedin.com>",
+   "received": "2026-11-20T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Squemita (SQM) is hiring a Content Creator",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<849628778.5910009.1795163176472@ltx1-app38140.prod.linkedin.com>",
+   "received": "2026-11-20T08:26+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "Research Is the Answer: Stay in That Loop",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1008937490.1253794.1795160238517@lor1-app141730.prod.linkedin.com>",
+   "received": "2026-11-20T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Junior Accountant at Imoniyame Holdings Limited",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<800754809.6701383.1795145839857@ltx1-app95521.prod.linkedin.com>",
+   "received": "2026-11-20T03:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Salem King, Co-Founder, Chief Community Officer , is popular in your\r\n network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1558338476.6392907.1795138638704@ltx1-app46615.prod.linkedin.com>",
+   "received": "2026-11-20T01:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Jereh Lomak",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1037405788.6333876.1795131439620@lva2-app67466.prod.linkedin.com>",
+   "received": "2026-11-19T23:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Ashish Lavania recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1260682288.6077164.1795124240329@lva2-app68473.prod.linkedin.com>",
+   "received": "2026-11-19T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "1 person viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<iEUabeTYTDmazhZ60aMwAw@geopod-ismtpd-9>",
+   "received": "2026-11-19T14:11+00:00",
+   "from": "hello@paidhr.com",
+   "subject": "We have your application for Management Accountant",
+   "company": "paidhr.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<258578766.3471148.1795081039890@lor1-app114820.prod.linkedin.com>",
+   "received": "2026-11-19T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "HillBridge Consulting is hiring: Graduate Intern",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1758625545.2808315.1795073839600@lor1-app159543.prod.linkedin.com>",
+   "received": "2026-11-19T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "SKYWORTH Solar is hiring: Finance Specialist",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<NMFFDAa5502653-96a3-4d54-9a50-814df687e0ee00941AA9lnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-11-18T18:05+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "4 job search filters that give you an edge.",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<702215233.1411159.1795001840619@lva2-app60999.prod.linkedin.com>",
+   "received": "2026-11-18T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Reckitt R & D Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<520871455.2840825.1794994641176@lva2-app62502.prod.linkedin.com>",
+   "received": "2026-11-18T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Mobile App Developer Trainee (Apprentice) at Bincom Dev Center",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<NMFFDAabaad3b1-4153-41b7-8027-4d7e47544ac300941342lnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-11-18T09:09+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, thanks for checking us out",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1257527535.2594723.1794987440260@lva2-app68240.prod.linkedin.com>",
+   "received": "2026-11-18T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "GAOTek Inc. Data Mining and 2 other jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1526820035.4058867.1794978379516@email-sender-66f4f774d8-9zfch>",
+   "received": "2026-11-18T05:06+00:00",
+   "from": "notification@smartrecruiters.com",
+   "subject": "Thank you for your application with Deloitte",
+   "company": "smartrecruiters.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1068136768.32909304.1794908240545@lva2-app67688.prod.linkedin.com>",
+   "received": "2026-11-17T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "OLAEDO is hiring a Creative Operations Coordinator",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1825762000.429516.1794901041039@lva2-app63318.prod.linkedin.com>",
+   "received": "2026-11-17T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Wave Gaming HUB Matchday Admin Volunteer or Intern",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1080575070.27623195.1794859837211@lva2-app68823.prod.linkedin.com>",
+   "received": "2026-11-16T20:10+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Alexander, Reliance Health has a new post for you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<423704405.28779698.1794852685714@lor1-app166043.prod.linkedin.com>",
+   "received": "2026-11-16T18:11+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "You have 1 new message",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1794835778.24728151.1794843439026@ltx1-app99478.prod.linkedin.com>",
+   "received": "2026-11-16T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Diogo Aniekwe",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<139104452.26206294.1794821839942@lor1-app126201.prod.linkedin.com>",
+   "received": "2026-11-16T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Abdu Ahmed manga farm Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<505743440.13621442.1794814640014@lor1-app163380.prod.linkedin.com>",
+   "received": "2026-11-16T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Visuals by Pegs is hiring a Social Media Marketing Intern",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<432980775.23411101.1794749841286@lva2-app67688.prod.linkedin.com>",
+   "received": "2026-11-15T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Junior Accountant at Shuttlers and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1602142050.19400029.1794728240483@ltx1-app52653.prod.linkedin.com>",
+   "received": "2026-11-15T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Social Media & Marketing Intern (Agritech & CAD Design) at Rentò Farms",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2089846304.15797823.1794713840758@lva2-app65245.prod.linkedin.com>",
+   "received": "2026-11-15T03:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Junior Accountant at Shuttlers and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1965818490.17084139.1794670649341@ltx1-app45668.prod.linkedin.com>",
+   "received": "2026-11-14T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Foluke Olubode",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<290260868.16002833.1794649039047@ltx1-app94446.prod.linkedin.com>",
+   "received": "2026-11-14T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Software Engineer job at Tern & Loom",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<389652821.15654942.1794641839424@ltx1-app96103.prod.linkedin.com>",
+   "received": "2026-11-14T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Assistant Technical Officer-Monitoring & Evaluation job at FHI 360 -\r\n Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2111183292.13268112.1794605841686@ltx1-app70413.prod.linkedin.com>",
+   "received": "2026-11-13T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Precious Kamalu,  ACIB",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<422169397.4087880.1794600397976@lva2-app68274.prod.linkedin.com>",
+   "received": "2026-11-13T20:06+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "👨‍💻Roberto Mason recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1111929086.14805861.1794584239784@lva2-app64025.prod.linkedin.com>",
+   "received": "2026-11-13T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Revenue Specialist: Self Employed hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1259039206.12965142.1794562639287@lva2-app59234.prod.linkedin.com>",
+   "received": "2026-11-13T09:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "1 person viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1010812098.10289497.1794506754825@lor1-app169454.prod.linkedin.com>",
+   "received": "2026-11-12T18:05+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "You have 1 new message",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<5dea5775bf564db9b2359b374171bc11@DU4PR04MB12149.eurprd04.prod.outlook.com>",
+   "received": "2026-11-12T08:44+00:00",
+   "from": "career@zenithinsurance.com.ng",
+   "subject": "Automatic reply: Application – Graduate Technical Trainee Programme 2026",
+   "company": "zenithinsurance.com.ng",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<e1148c9d68354777a9c6278ad8b349a6@DU4PR04MB12149.eurprd04.prod.outlook.com>",
+   "received": "2026-11-12T08:09+00:00",
+   "from": "career@zenithinsurance.com.ng",
+   "subject": "Automatic reply: Application – Graduate Technical Trainee Programme 2026",
+   "company": "zenithinsurance.com.ng",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<190252690.7965930.1794469039279@lor1-app124713.prod.linkedin.com>",
+   "received": "2026-11-12T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "SCM Capital Limited Special Assistant to the GMD/CEO and 6 other jobs\r\n you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1361920173.5420385.1794426714636@lva2-app64959.prod.linkedin.com>",
+   "received": "2026-11-11T19:51+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Esther Enukorah - Audit Analyst posted: Two graduate opportunities with deadlines just around the corner! \n\nI've…",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<374620958.2697605.1794397039367@lor1-app123675.prod.linkedin.com>",
+   "received": "2026-11-11T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles\r\n and seniority levels) at Canonical",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1750675754.2381146.1794389840213@lor1-app163419.prod.linkedin.com>",
+   "received": "2026-11-11T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Executive Assistant to the CEO at Filmhouse Edinburgh Scotland",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2054078312.2075939.1794382641178@lor1-app153799.prod.linkedin.com>",
+   "received": "2026-11-11T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Talent Acquisition Intern job at Jaza - 4 school alumni",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1521445337.36106942.1794334119376@lva2-app65046.prod.linkedin.com>",
+   "received": "2026-11-10T18:08+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "You have 1 new message",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<474607213.2827325.1794332239480@ltx1-app83720.prod.linkedin.com>",
+   "received": "2026-11-10T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Felista A. C.",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1084622300.38057420.1794325039322@lva2-app67567.prod.linkedin.com>",
+   "received": "2026-11-10T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Artificial Intelligence, Machine Learning, Data Science: Python, Agentic AI, GenAI, LLM & AI Agents",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2005187617.1860856.1794303439291@lva2-app67622.prod.linkedin.com>",
+   "received": "2026-11-10T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Reliance Health’s Deputy Chief of Staff role - Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<488475928.1456658.1794296239921@lva2-app73908.prod.linkedin.com>",
+   "received": "2026-11-10T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Graphic Designer Intern | LearnTechNow job at LearnTechNow",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<250372645.33411073.1794254788417@lva2-app66542.prod.linkedin.com>",
+   "received": "2026-11-09T20:06+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Holberton School recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1854086373.20979434.1794247636257@lor1-app144661.prod.linkedin.com>",
+   "received": "2026-11-09T18:07+00:00",
+   "from": "notifications-noreply@linkedin.com",
+   "subject": "You have 1 new message",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<206433684.27372373.1794217039783@lor1-app158560.prod.linkedin.com>",
+   "received": "2026-11-09T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "SOULSTAY HQ CRM AUTOMATION & LEADS INTERN and 1 other job you may be\r\n interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1796754742.15256111.1794211153696@lor1-app148074.prod.linkedin.com>",
+   "received": "2026-11-09T07:59+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "Moniepoint Group is hiring a Credit Risk Analyst",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<139958424.25886526.1794209838366@lor1-app162042.prod.linkedin.com>",
+   "received": "2026-11-09T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Norwegian Refugee Council is hiring: Protection from Violence\r\n Technical Assistant Nigeria Monguno",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<772213309.26903927.1794137839311@ltx1-app3322.prod.linkedin.com>",
+   "received": "2026-11-08T11:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Operations & Community Intern job at Travu.la",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<444318760.24319145.1794130641087@ltx1-app82291.prod.linkedin.com>",
+   "received": "2026-11-08T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Ananse Africa Fashion Hub Experience Coordinator - Lagos",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1616064405.17808097.1794101841654@lva2-app65421.prod.linkedin.com>",
+   "received": "2026-11-08T01:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Shuttlers jobs and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<591843792.25434519.1794094639703@ltx1-app43985.prod.linkedin.com>",
+   "received": "2026-11-07T23:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Esther Enukorah",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<297381850.25642359.1794087440719@lva2-app67537.prod.linkedin.com>",
+   "received": "2026-11-07T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "1 person viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1717203875.11429571.1794037039403@lor1-app145108.prod.linkedin.com>",
+   "received": "2026-11-07T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Protection Data Technical Assistant Nigeria Maiduguri at Norwegian\r\n Refugee Council",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<404858724.20493019.1794001039765@lva2-app65677.prod.linkedin.com>",
+   "received": "2026-11-06T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Nigeria Latest Opportunities recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<653337961.16774678.1793994367845@lva2-app65054.prod.linkedin.com>",
+   "received": "2026-11-06T19:46+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "Is Job Loyalty Still Worth It in Today’s Workplace?",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<574517130.7854275.1793975406761@ltx1-app27493.prod.linkedin.com>",
+   "received": "2026-11-06T14:30+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at Moniepoint, Zipline Nigeria, NOVA Bank, United Nigeria\r\n Airlines, and more jobs selected for you - November 6th, 2026",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<356489790.15615102.1793957839702@ltx1-app87360.prod.linkedin.com>",
+   "received": "2026-11-06T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "CB CAPITAL LIMITED GRADUATE TRAINEE FINANCE/OPERATIONS",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<57416357.15318121.1793950639997@ltx1-app43985.prod.linkedin.com>",
+   "received": "2026-11-06T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Talent Acquisition (Intern) at Apziva",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<25039995.4078338.1793910647883@ltx1-app35077.prod.linkedin.com>",
+   "received": "2026-11-05T20:30+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at Dangote Industries Ltd, Moniepoint Incorporated, Marriott\r\n International, and more jobs selected for you - November 5th, 2026",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<NMFFDA12b754d6-c706-4787-8ef9-52df8a2a502e0093DEE7lnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-11-05T08:19+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, thanks for being a valued member",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<279771856.14627937.1793864238439@lor1-app133158.prod.linkedin.com>",
+   "received": "2026-11-05T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Mid-level Front End Developer -ATAfrica at ATAfrica",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1945237445.7392405.1793822231095@lva2-app68588.prod.linkedin.com>",
+   "received": "2026-11-04T19:57+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Alix Romero Cortez - Human Resources Director just shared",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<233014177.6412639.1793819075661@ltx1-app63571.prod.linkedin.com>",
+   "received": "2026-11-04T19:04+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at Radisson Hotel Group, Hilton Worldwide, Stanbic IBTC\r\n Bank, and more jobs selected for you - November 4th, 2026",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1224179384.1999335.1793806640069@lva2-app66498.prod.linkedin.com>",
+   "received": "2026-11-04T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Artificial Intelligence, Machine Learning & Data Science: GenAI, ChatGPT, LLMs, AI Agents & Python",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<NMFFDA04b24e08-f200-497c-a984-64f2761f78510093D5BElnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-11-04T08:16+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, see who else is applying for Accountant",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1448236098.3471256.1793777839795@lva2-app66689.prod.linkedin.com>",
+   "received": "2026-11-04T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Flutter Mobile App Developer job at Tech Workstations",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2003669100.1483112.1793753755618@ltx1-app25711.prod.linkedin.com>",
+   "received": "2026-11-04T00:55+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at Dangote Industries Ltd, UNICAF Nigeria, Cheaper Beta\r\n Enterprises, and more jobs selected for you - November 3rd, 2026",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<939277297.248428.1793734639708@ltx1-app91837.prod.linkedin.com>",
+   "received": "2026-11-03T19:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Ezra Adeogo B.Agr, AAT, ACA",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<58703673.74516.1793727440622@lva2-app64321.prod.linkedin.com>",
+   "received": "2026-11-03T17:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in JavaScript",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1224097882.23469193.1793726740749@ltx1-app27814.prod.linkedin.com>",
+   "received": "2026-11-03T17:25+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "What’s trending across your network this week 🔥",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1295589803.22767204.1793720238880@lva2-app68144.prod.linkedin.com>",
+   "received": "2026-11-03T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Revenue Specialist job openings in the past week",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1170400292.24613342.1793713040787@lva2-app69828.prod.linkedin.com>",
+   "received": "2026-11-03T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Bio-Doc International Limited jobs and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1783664299.23646044.1793712797462@ltx1-app95652.prod.linkedin.com>",
+   "received": "2026-11-03T13:33+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at Dangote Industries Ltd, HBM Nigeria Plc, Proten\r\n International, and more jobs selected for you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1123908501.2566497.1793691439517@lor1-app103503.prod.linkedin.com>",
+   "received": "2026-11-03T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Virtual PA at Shortlet Express",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<409238399.20412970.1793650335633@lva2-app65662.prod.linkedin.com>",
+   "received": "2026-11-02T20:12+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Elisa Carrillo recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1558165117.15496354.1793633839052@ltx1-app4509.prod.linkedin.com>",
+   "received": "2026-11-02T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Mr. Peter Obi is popular in your network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2104987727.14666098.1793612240474@lva2-app68553.prod.linkedin.com>",
+   "received": "2026-11-02T09:37+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "New jobs similar to Accountant - MIS & Central Reporting at ECOM\r\n Agroindustrial Corp. Ltd.",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<695541965.17103502.1793607786377@ltx1-app52369.prod.linkedin.com>",
+   "received": "2026-11-02T08:23+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "New Jobs at European Bank for Reconstruction and Development,\r\n Flutterwave, Moniepoint Incorporated, and more jobs selected for you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<1818213826.16767192.1793605039747@lva2-app62786.prod.linkedin.com>",
+   "received": "2026-11-02T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Mainland Oil & Gas Co. Ltd HR Assistant / HR Administrator / HR\r\n Support Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<2089364548.14344251.1793566312145@ltx1-app95652.prod.linkedin.com>",
+   "received": "2026-11-01T20:51+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "\"The trouble is you think you have time\"",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  },
+  {
+   "message_id": "<747755393.12140097.1793540240282@lva2-app59999.prod.linkedin.com>",
+   "received": "2026-11-01T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Bio-Doc International Limited jobs and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "recent": false
+  }
+ ],
+ "replies_hidden": false,
+ "alerts": [
+  {
+   "message_id": "<240232604.11378556.1796679439728@lva2-app63523.prod.linkedin.com>",
+   "received": "2026-12-07T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Jermaine Craig recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261203085942.c5c0dce599.9298ebc9@mail24.sea172.mcdlv.net>",
+   "received": "2026-12-03T09:00+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Happening Today: Dangote Refinery Shares – The Next Steps Webinar",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261201101350.c93e21a307.569d7194@mail44.sea21.rsgsv.net>",
+   "received": "2026-12-01T10:14+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261130101733.5ed301e0c1.cee16156@mail250.atl121.mcsv.net>",
+   "received": "2026-11-30T10:18+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<_2GkGTJaSOmLhbEt7w7HBg@geopod-ismtpd-13>",
+   "received": "2026-11-26T15:07+00:00",
+   "from": "notifications@tally.so",
+   "subject": "Application Received – Aradel 2027 Internship Programme",
+   "company": "tally.so",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<010001a2132cd9a4-89f6a0c9-a9f7-4cf1-90cb-df6b3b014af8-000000@email.amazonses.com>",
+   "received": "2026-11-25T14:47+00:00",
+   "from": "no-reply@nexhrm.com",
+   "subject": "We received your application for Finance, Accounts & Audit",
+   "company": "nexhrm.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<20261120101833.51e9869c6e18fbda@gh-mail.moniepoint.com>",
+   "received": "2026-11-20T10:18+00:00",
+   "from": "no-reply@moniepoint.com",
+   "subject": "Update on Your  Financial Planning Analyst Application to Moniepoint",
+   "company": "moniepoint.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<20261114040402.814f9b2fb3635bce@eu.greenhouse-mail.io>",
+   "received": "2026-11-14T04:04+00:00",
+   "from": "no-reply@eu.greenhouse-mail.io",
+   "subject": "Moniepoint Application Acknowledgment for  Financial Planning Analyst\r\n Position",
+   "company": "eu.greenhouse-mail.io",
+   "application": "your application",
+   "url": ""
+  }
+ ],
  "last_run": "2026-12-03T06:54+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
