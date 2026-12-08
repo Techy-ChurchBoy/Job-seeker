@@ -94,6 +94,14 @@ def seed():
     print(f"Seeded {count} personal files into the database.")
 
 
+def put(path, data):
+    """Saves one file to the database (used by the dashboard server when a user changes something)."""
+    c = conn()
+    c.execute("insert into bot_files (path, content, sha) values (%s, %s, %s) on conflict (path) "
+              "do update set content = excluded.content, sha = excluded.sha, updated_at = now()",
+              (path, data, sha(data)))
+
+
 def get(path):
     c = conn()
     row = c.execute("select content from bot_files where path = %s", (path,)).fetchone()

@@ -35,6 +35,25 @@ def start(name, cmd, env_extra=None):
         return f"{name} started."
 
 
+def persist(rel, data):
+    """Writes a state file locally, and to the database when one is configured."""
+    full = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "wb") as f:
+        f.write(data)
+    if os.getenv("DATABASE_URL"):
+        sys.path.insert(0, os.path.join(ROOT, "deploy"))
+        import store
+        store.put(rel, data)
+
+
+def start_shell(name, shell):
+    """Background task. With a database, it pulls the state first and pushes the changes afterwards."""
+    if os.getenv("DATABASE_URL"):
+        shell = f"python deploy/store.py pull; {shell}; python deploy/store.py push"
+    return start(name, ["bash", "-lc", shell])
+
+
 class Handler(BaseHTTPRequestHandler):
     def _json(self, code, obj):
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
@@ -98,8 +117,7 @@ class Handler(BaseHTTPRequestHandler):
         action = body.get("action")
         if action == "pause":
             state = "paused" if body.get("state") != "running" else "running"
-            with open(os.path.join(ROOT, "paused.json"), "w", encoding="utf-8") as f:
-                json.dump({"paused": state == "paused"}, f)
+            persist("paused.json", json.dumps({"paused": state == "paused"}).encode("utf-8"))
             return self._json(200, {"message": f"Bot is now {state}."})
         if action == "handled":
             url, state = str(body.get("url", "")).strip(), body.get("state")
@@ -108,8 +126,7 @@ class Handler(BaseHTTPRequestHandler):
             path = os.path.join(ROOT, "handled.json")
             items = set(json.load(open(path))) if os.path.exists(path) else set()
             items.add(url) if state == "handled" else items.discard(url)
-            with open(path, "w", encoding="utf-8") as f:
-                json.dump(sorted(items), f, indent=1)
+            persist("handled.json", json.dumps(sorted(items), indent=1).encode("utf-8"))
             return self._json(200, {"message": "Saved. Refresh to see it in its new list."})
         if action == "retry":
             url = str(body.get("url", "")).strip()
@@ -123,15 +140,14 @@ class Handler(BaseHTTPRequestHandler):
                 clean = keywords.validate(body.get("payload"))
             except ValueError as e:
                 return self._json(400, {"error": str(e)})
-            with open(os.path.join(ROOT, "keywords.json"), "w", encoding="utf-8") as f:
-                json.dump(clean, f, indent=1, ensure_ascii=False)
+            persist("keywords.json", json.dumps(clean, indent=1, ensure_ascii=False).encode("utf-8"))
             return self._json(200, {"message": "Keywords saved. The next job search uses them."})
         if action == "suggest":
-            return self._json(200, {"message": start("suggest", ["python3", "-u", "suggest.py"])})
+            return self._json(200, {"message": start_shell("suggest", "python3 -u suggest.py")})
         if action == "run":
-            return self._json(200, {"message": start("run", ["bash", "deploy/run_pipeline.sh"])})
+            return self._json(200, {"message": start_shell("run", "bash deploy/run_pipeline.sh")})
         if action == "boards":
-            return self._json(200, {"message": start("boards", ["python3", "-u", "board_finder.py"])})
+            return self._json(200, {"message": start_shell("boards", "python3 -u board_finder.py")})
         return self._json(400, {"error": "Action not available on the self-hosted server yet."})
 
 
