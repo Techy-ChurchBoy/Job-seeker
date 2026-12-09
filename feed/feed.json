@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 18:02 UTC",
+ "generated": "2026-12-09 18:57 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 231,
+    "week": 160,
     "limited": 0,
-    "overloaded": 2,
-    "tokens_in": 281909,
-    "tokens_out": 19610
+    "overloaded": 0,
+    "tokens_in": 184644,
+    "tokens_out": 13255
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 20,
+    "week": 10,
     "limited": 0,
     "overloaded": 0,
-    "tokens_in": 38329,
-    "tokens_out": 16610
+    "tokens_in": 17657,
+    "tokens_out": 8433
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 12,
-    "limited": 12,
+    "week": 8,
+    "limited": 8,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -4230,7 +4230,7 @@
    "email": "hr@commence.ai",
    "score": "60",
    "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator",
-   "recent": true,
+   "recent": false,
    "repeat": false
   },
   {
