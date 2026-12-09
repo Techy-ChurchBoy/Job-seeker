@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 18:57 UTC",
+ "generated": "2026-12-09 20:26 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -2574,7 +2574,7 @@
    "subject": "Careermatters NG recently posted",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1813670524.65426560.1796225839956@lva2-app67956.prod.linkedin.com>",
