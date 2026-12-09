@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 06:47 UTC",
+ "generated": "2026-12-09 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 309,
+    "week": 231,
     "limited": 0,
-    "overloaded": 3,
-    "tokens_in": 363824,
-    "tokens_out": 25550
+    "overloaded": 2,
+    "tokens_in": 281909,
+    "tokens_out": 19610
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 24,
+    "week": 20,
     "limited": 0,
-    "overloaded": 1,
-    "tokens_in": 44121,
-    "tokens_out": 19294
+    "overloaded": 0,
+    "tokens_in": 38329,
+    "tokens_out": 16610
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 16,
-    "limited": 16,
+    "week": 12,
+    "limited": 12,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -2583,7 +2583,7 @@
    "subject": "Don’t miss conversations in Artificial Intelligence, Machine Learning, Data Science: Python, Agentic AI, GenAI, LLM & AI Agents",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<WA0P291MB0056B9614994BB515145ACA6FC4C2@WA0P291MB0056.POLP291.PROD.OUTLOOK.COM>",
@@ -2592,7 +2592,7 @@
    "subject": "Re: Application: F.I.T Analyst Program 2026 for Young Graduates",
    "company": "Dixcover Hub listing",
    "application": "F.I.T Analyst Program 2026 for Young Graduates",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<2052957021.53250820.1796204239615@ltx1-app103846.prod.linkedin.com>",
@@ -2601,7 +2601,7 @@
    "subject": "Awake to Power Communications Ltd Financial Accountant and 5 other\r\n jobs you may be interested in",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<NMFFDA88e40094-db10-465c-9060-dbab98d7c99b009453ADlnkd_mid_prod3@em.linkedin.com>",
@@ -2610,7 +2610,7 @@
    "subject": "Alexander, thanks for being a valued member",
    "company": "em.linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1835586820.57364336.1796197039855@ltx1-app110710.prod.linkedin.com>",
@@ -2619,7 +2619,7 @@
    "subject": "Awake to Power Communications Ltd Financial Accountant",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<c7959c6cdb6d444ba5844f36e3ae1d79@VI0PR04MB12116.eurprd04.prod.outlook.com>",
@@ -3893,6 +3893,42 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<288949060.5767268.1796822967556@lva2-app66304.prod.linkedin.com>",
+   "received": "2026-12-09T13:29+00:00",
+   "from": "games-discovery-noreply@linkedin.com",
+   "subject": "Your Nigerian College of Aviation Technology, Zaria coworkers solved today’s brain break. Will you? 🎯",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<678552858.3723651.1796809039860@ltx1-app159689.prod.linkedin.com>",
+   "received": "2026-12-09T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Customer Passion Points Limited (CPPL) Accounting - NYSC and 6 other\r\n jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<NMFFDAe42f7bc3-c2e9-48dc-bb18-6a95a9db30a4006CCBC4lnkd_mid_prod2@em.linkedin.com>",
+   "received": "2026-12-09T08:19+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, see who else is applying for Junior Accountant",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1451801364.3292589.1796801840632@ltx1-app23958.prod.linkedin.com>",
+   "received": "2026-12-09T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Accounting - NYSC at Customer Passion Points Limited (CPPL)",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<656746792.1282014.1796765840065@ltx1-app102816.prod.linkedin.com>",
    "received": "2026-12-08T21:37+00:00",
