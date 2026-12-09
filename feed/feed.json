@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 18:47 UTC",
+ "generated": "2026-12-09 03:36 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -17,26 +17,26 @@
    {
     "process": "scoring",
     "today": 0,
-    "week": 494,
+    "week": 401,
     "limited": 0,
     "overloaded": 5,
-    "tokens_in": 569019,
-    "tokens_out": 40428
+    "tokens_in": 461795,
+    "tokens_out": 32804
    },
    {
     "process": "letters",
     "today": 0,
-    "week": 43,
+    "week": 31,
     "limited": 0,
-    "overloaded": 5,
-    "tokens_in": 71112,
-    "tokens_out": 32414
+    "overloaded": 4,
+    "tokens_in": 50663,
+    "tokens_out": 22620
    },
    {
     "process": "web_search",
     "today": 0,
-    "week": 28,
-    "limited": 28,
+    "week": 24,
+    "limited": 24,
     "overloaded": 0,
     "tokens_in": 0,
     "tokens_out": 0
@@ -3893,6 +3893,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<656746792.1282014.1796765840065@ltx1-app102816.prod.linkedin.com>",
+   "received": "2026-12-08T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Prof. Segun Aina",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1406465603.4085059.1796744240342@lva2-app66668.prod.linkedin.com>",
    "received": "2026-12-08T15:37+00:00",
