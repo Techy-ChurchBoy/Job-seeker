@@ -103,6 +103,9 @@ class Handler(BaseHTTPRequestHandler):
         url = urlparse(self.path)
         path = url.path
         if path == "/auth/login":
+            if not os.getenv("GOOGLE_CLIENT_ID") or not os.getenv("GOOGLE_CLIENT_SECRET"):
+                return self._send(503, {"error": "Google sign-in is not set up on the server yet. "
+                                                 "Add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in Render."})
             target, state = auth.login_url(self._redirect_uri())
             return self._redirect(target, [self._cookie("jb_state", state, 600)])
         if path == "/auth/callback":
@@ -114,7 +117,7 @@ class Handler(BaseHTTPRequestHandler):
                 sub, email, refresh = auth.finish_login(params["code"][0], self._redirect_uri())
                 user_id = auth.user_for_login(sub, email)
                 if refresh and os.getenv("MASTER_KEY"):
-                    usersecrets.set_secret(user_id, "GOOGLE_REFRESH_TOKEN", refresh)
+                    usersecrets.set_refresh_token(user_id, refresh)
             except (ValueError, KeyError, OSError) as e:
                 return self._send(400, {"error": f"Sign-in failed: {str(e)[:120]}"})
             row = user_row(user_id)
@@ -134,7 +137,7 @@ class Handler(BaseHTTPRequestHandler):
             user = who(self)
             if not user or user == "owner" or not consented(user):
                 return self._send(401, {"error": "Sign in first."})
-            refresh = usersecrets.user_secrets(user).get("GOOGLE_REFRESH_TOKEN") if os.getenv("MASTER_KEY") else None
+            refresh = usersecrets._refresh_token(user) if os.getenv("MASTER_KEY") else None
             if not refresh:
                 return self._send(404, {"error": "Connect Google Drive first."})
             return self._send(200, {"access_token": auth.drive_access_token(refresh),
@@ -150,7 +153,10 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(401, {"error": "Not signed in."})
             row = user_row(user)
             prefix = store.prefix_for(user)
-            names = sorted(usersecrets.user_secrets(user).keys()) if os.getenv("MASTER_KEY") else []
+            try:
+                names = usersecrets.saved_names(user) if os.getenv("MASTER_KEY") else []
+            except OSError:
+                names = []
             return self._send(200, {"owner": user == "owner", "email": row[1] if row else "",
                                     "consented": bool(row and row[3]), "paused": bool(row and row[2]),
                                     "settings_set": names, "prefix": prefix})
@@ -197,7 +203,9 @@ class Handler(BaseHTTPRequestHandler):
                 usersecrets.set_secret(user, str(body.get("name", "")), str(body.get("value", "")))
             except ValueError as e:
                 return self._send(400, {"error": str(e)})
-            return self._send(200, {"message": f"{body.get('name')} saved. The value is stored encrypted and is not shown again."})
+            except OSError:
+                return self._send(502, {"error": "Could not reach Google Drive. Try again."})
+            return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
         if path == "/api/documents":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
@@ -218,6 +226,10 @@ class Handler(BaseHTTPRequestHandler):
             if body.get("confirm") != "DELETE":
                 return self._send(400, {"error": 'Type DELETE to confirm.'})
             try:
+                _, file_id = auth.get_store_ids(user)
+                if file_id and user != "owner":
+                    import drive_store as ds
+                    ds.delete_file(auth.drive_access_token(usersecrets._refresh_token(user)), file_id)
                 auth.delete_account(user)
             except ValueError as e:
                 return self._send(400, {"error": str(e)})

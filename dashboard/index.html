@@ -925,8 +925,17 @@ function loadFeed(password) {
   return fetch('/api/feed', { cache: 'no-store', headers: headers })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .catch(status => {
-      sessionStorage.removeItem('dashboardPassword');
-      document.getElementById('lockMsg').textContent = status === 401 ? 'Wrong password.' : 'Could not load the dashboard. Try again.';
+      const msg = document.getElementById('lockMsg');
+      msg.textContent = '';
+      if (status === 403) {
+        msg.append('You need to accept the terms first. ');
+        const a = document.createElement('a'); a.href = '/consent.html'; a.textContent = 'Read and accept';
+        msg.append(a);
+      } else if (status === 401) {
+        msg.textContent = password ? 'Wrong password.' : 'Sign in with Google to continue.';
+      } else {
+        msg.textContent = 'Could not load your dashboard yet. Your feed appears after the first run finishes.';
+      }
       document.getElementById('lock').hidden = false;
       return null;
     });

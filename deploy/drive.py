@@ -17,7 +17,7 @@ def fetch_documents(user_id, folder):
     rows = auth.get_documents(user_id)
     if not rows:
         return 0
-    refresh = usersecrets.user_secrets(user_id).get("GOOGLE_REFRESH_TOKEN")
+    refresh = usersecrets._refresh_token(user_id)
     if not refresh:
         raise RuntimeError("Google Drive is not connected. Connect it in Settings.")
     token = auth.drive_access_token(refresh)

@@ -10,6 +10,8 @@ import psycopg
 
 SESSION_DAYS = 14
 COOKIE = "jb_session"
+STORE_SCHEMA = """create table if not exists user_store (
+  user_id text primary key, folder_id text, settings_file_id text)"""
 DOC_SCHEMA = """create table if not exists user_documents (
   user_id text not null, kind text not null, drive_file_id text not null, label text,
   created_at timestamptz not null default now(), primary key (user_id, kind))"""
@@ -23,7 +25,19 @@ def conn():
     c = psycopg.connect(os.getenv("DATABASE_URL", "").strip(), autocommit=True)
     c.execute(SCHEMA)
     c.execute(DOC_SCHEMA)
+    c.execute(STORE_SCHEMA)
     return c
+
+
+def get_store_ids(user_id):
+    row = conn().execute("select folder_id, settings_file_id from user_store where user_id = %s", (user_id,)).fetchone()
+    return (row[0], row[1]) if row else (None, None)
+
+
+def set_store_ids(user_id, folder_id, settings_file_id):
+    conn().execute("insert into user_store (user_id, folder_id, settings_file_id) values (%s, %s, %s) "
+                   "on conflict (user_id) do update set folder_id = excluded.folder_id, "
+                   "settings_file_id = excluded.settings_file_id", (user_id, folder_id, settings_file_id))
 
 
 def _secret():
@@ -136,5 +150,6 @@ def delete_account(user_id):
     c.execute("delete from bot_files where path like %s", (prefix + "%",))
     c.execute("delete from user_secrets where user_id = %s", (user_id,))
     c.execute("delete from user_documents where user_id = %s", (user_id,))
+    c.execute("delete from user_store where user_id = %s", (user_id,))
     c.execute("delete from jobs where user_id = %s", (user_id,))
     c.execute("delete from users where id = %s", (user_id,))
