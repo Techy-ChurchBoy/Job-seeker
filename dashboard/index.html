@@ -149,6 +149,21 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p><button class="btn" id="ivStart" type="button">Start a session</button></p>
     <p class="muted" id="ivMsg"></p>
   </div>
+  <h2>Voice interview</h2>
+  <p class="muted">Speak your answers. Use Chrome on Android or a desktop browser for voice. Your speech is turned into text by your browser's own speech service.</p>
+  <div class="clay">
+    <div class="sub">Posting</div>
+    <select id="vPosting" class="field" style="width:100%"></select>
+    <div class="sub">Questions</div>
+    <input id="vCount" class="field" type="number" min="3" max="10" value="5" style="width:100%">
+    <p><button class="btn" id="vStart" type="button">Start voice interview</button></p>
+    <p class="muted" id="vStatus"></p>
+    <div id="vLog" style="white-space:pre-wrap"></div>
+    <div id="vTypeBox" hidden>
+      <textarea id="vType" class="field" rows="3" style="width:100%" placeholder="Type your answer here if voice is not available"></textarea>
+      <p><button class="btn" id="vSendType" type="button">Send answer</button></p>
+    </div>
+  </div>
   <div class="sub">Your sessions</div>
   <div id="ivSessions"></div>
 </section>
@@ -443,6 +458,8 @@ function renderInterview(f) {
       const o = document.createElement('option'); o.value = j.url; o.textContent = (j.title || 'Role') + ' at ' + (j.company || '');
       sel.append(o);
     });
+    const vsel = document.getElementById('vPosting');
+    vsel.replaceChildren(...[...sel.options].map(o => o.cloneNode(true)));
   }
   const box = document.getElementById('ivSessions'); box.replaceChildren();
   const list = f.interviews || [];
@@ -554,6 +571,91 @@ document.getElementById('docPick').addEventListener('click', async () => {
   sc.onload = load;
   document.head.append(sc);
 });
+
+/* ---- voice interview: the browser speaks and listens; the server decides what is said ---- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let vSession = null;
+function vSay(text) {
+  document.getElementById('vLog').append(document.createTextNode('Interviewer: ' + text + '\n'));
+  return new Promise(res => {
+    if (!window.speechSynthesis) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB'; u.rate = 0.95;
+    const v = speechSynthesis.getVoices().find(x => /^en[-_](GB|NG|US)/i.test(x.lang));
+    if (v) u.voice = v;
+    u.onend = res; u.onerror = res;
+    speechSynthesis.speak(u);
+  });
+}
+function vHear() {
+  return new Promise((res, rej) => {
+    if (!SR) return rej(new Error('Voice answers are not supported in this browser. Use Chrome, or type your answer below.'));
+    const r = new SR();
+    r.lang = 'en-GB'; r.interimResults = false; r.maxAlternatives = 1;
+    r.onresult = e => res(e.results[0][0].transcript);
+    r.onerror = e => rej(new Error('I could not hear that (' + e.error + ').'));
+    r.onnomatch = () => rej(new Error('I could not hear that.'));
+    r.start();
+  });
+}
+function vPost(path, body) {
+  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+async function vAsk(question) {
+  await vSay(question);
+  document.getElementById('vStatus').textContent = 'Listening...';
+  let said = '';
+  try { said = await vHear(); }
+  catch (e) {
+    document.getElementById('vStatus').textContent = e.message;
+    document.getElementById('vTypeBox').hidden = false;
+    return new Promise(res => {
+      document.getElementById('vSendType').onclick = () => {
+        const t = document.getElementById('vType').value.trim();
+        document.getElementById('vTypeBox').hidden = true;
+        document.getElementById('vType').value = '';
+        res(t);
+      };
+    }).then(t => vAnswer(t));
+  }
+  return vAnswer(said);
+}
+async function vAnswer(said) {
+  const log = document.getElementById('vLog');
+  log.append(document.createTextNode('You: ' + said + '\n'));
+  document.getElementById('vStatus').textContent = 'Thinking...';
+  const r = await vPost('/api/voice/answer', { session: vSession.id, text: said });
+  if (!r.ok) { document.getElementById('vStatus').textContent = r.d.error || 'Something went wrong.'; return; }
+  vSession = r.d.session;
+  await vSay(r.d.spoken);
+  if (r.d.done) {
+    document.getElementById('vStatus').textContent = 'Summarising...';
+    const s = await vPost('/api/voice/summary', { session: vSession.id });
+    if (s.ok) {
+      const sm = s.d.summary;
+      log.append(document.createTextNode('\nSummary: ' + sm.overall + '\n'));
+      (sm.weak_areas || []).forEach(w => log.append(document.createTextNode('Weak area: ' + w + '\n')));
+      (sm.practise_next || []).forEach(w => log.append(document.createTextNode('Practise: ' + w + '\n')));
+    }
+    document.getElementById('vStatus').textContent = 'Interview finished.';
+    return;
+  }
+  vAsk(r.d.next);
+}
+document.getElementById('vStart').addEventListener('click', async () => {
+  const st = document.getElementById('vStatus');
+  st.textContent = 'Preparing your interview...';
+  document.getElementById('vLog').replaceChildren();
+  const r = await vPost('/api/voice/start', { url: document.getElementById('vPosting').value,
+                                             count: document.getElementById('vCount').value });
+  if (!r.ok) { st.textContent = r.d.error || 'Something went wrong.'; return; }
+  vSession = r.d.session;
+  st.textContent = 'Interview started. Speak when the interviewer finishes.';
+  vAsk(r.d.question);
+});
+document.getElementById('vSendType').addEventListener('click', () => {});
 
 function renderPause(f) {
   const paused = !!f.paused;

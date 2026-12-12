@@ -219,6 +219,11 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(400, {"error": "Choose a document type and a file."})
             auth.set_document(user, kind, file_id, str(body.get("label", ""))[:120])
             return self._send(200, {"message": "Document saved. The bot uses it from your next job search."})
+        if path in ("/api/voice/start", "/api/voice/answer", "/api/voice/summary"):
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._voice(user, path, body)
         if path == "/api/delete-account":
             user = who(self, body.get("password"))
             if not user:
@@ -245,6 +250,39 @@ class Handler(BaseHTTPRequestHandler):
                     return self._send(403, {"error": "Accept the privacy terms first."})
             return self._action(user, body)
         return self._send(404, {"error": "Not found."})
+
+    def _voice(self, user, path, body):
+        import csv, io, voice_interview as vi
+        prefix = store.prefix_for(user)
+        cv = (store.get(prefix + "cv/cv.txt") or b"").decode("utf-8", "ignore")
+        try:
+            if path == "/api/voice/start":
+                url = str(body.get("url", ""))
+                rows = list(csv.DictReader(io.StringIO((store.get(prefix + "matches.csv") or b"").decode("utf-8", "ignore"))))
+                posting = next((r for r in rows if r.get("url") == url), {"title": "the role", "url": url})
+                session = vi.start(posting, cv, body.get("count"))
+                persist(user, f"interview_sessions/{session['id']}.json", json.dumps(session, ensure_ascii=False).encode("utf-8"))
+                return self._send(200, {"session": session, "question": session["questions"][0]})
+            sid = str(body.get("session", ""))
+            raw = store.get(prefix + f"interview_sessions/{sid}.json")
+            if raw is None:
+                return self._send(404, {"error": "That interview was not found."})
+            session = json.loads(raw)
+            posting = {"title": session.get("title"), "company": session.get("company"), "url": session.get("url"),
+                       "description": ""}
+            rows = list(csv.DictReader(io.StringIO((store.get(prefix + "matches.csv") or b"").decode("utf-8", "ignore"))))
+            posting["description"] = next((r.get("description", "") for r in rows if r.get("url") == session.get("url")), "")
+            if path == "/api/voice/answer":
+                spoken, nxt = vi.turn(session, str(body.get("text", "")), posting, cv)
+                persist(user, f"interview_sessions/{sid}.json", json.dumps(session, ensure_ascii=False).encode("utf-8"))
+                return self._send(200, {"spoken": spoken, "next": nxt, "done": session["done"], "session": session})
+            summary = vi.summarise(session)
+            persist(user, f"interview_sessions/{sid}.json", json.dumps(session, ensure_ascii=False).encode("utf-8"))
+            return self._send(200, {"summary": summary, "session": session})
+        except ValueError as e:
+            return self._send(400, {"error": str(e)})
+        except RuntimeError as e:
+            return self._send(503, {"error": str(e)})
 
     def _action(self, user, body):
         action = body.get("action")
