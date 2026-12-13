@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 22:38 UTC",
+ "generated": "2026-12-13 06:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3864,7 +3864,305 @@
   }
  ],
  "replies_hidden": false,
- "alerts": [],
+ "alerts": [
+  {
+   "message_id": "<1971293444.15651835.1797068240747@lor1-app128984.prod.linkedin.com>",
+   "received": "2026-12-12T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Fund Accountant at the norrenberger entrepreneurship fund",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<2083348519.8062617.1797061039897@lor1-app88940.prod.linkedin.com>",
+   "received": "2026-12-12T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Fund Accountant job at the norrenberger entrepreneurship fund",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<2036526016.12353835.1797019431805@lva2-app63362.prod.linkedin.com>",
+   "received": "2026-12-11T20:03+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Ada Nduka Oyom recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<90188982.10540132.1797003439661@lva2-app64514.prod.linkedin.com>",
+   "received": "2026-12-11T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Accounting Intern: NearLinQ Systems hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1543153442.8539343.1796981840502@lor1-app131439.prod.linkedin.com>",
+   "received": "2026-12-11T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Finance Associate at PwC Careers Africa",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<18867870.8174625.1796974640802@lor1-app131439.prod.linkedin.com>",
+   "received": "2026-12-11T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "You may be a fit for Olutech Agro Limited’s Accountant role",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<782244197.4271019.1796924240688@ltx1-app99247.prod.linkedin.com>",
+   "received": "2026-12-10T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Ibukunoluwapo Ogundeji ACA",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<C87W3TTnT727DQsdrTjqcA@geopod-ismtpd-142>",
+   "received": "2026-12-10T16:02+00:00",
+   "from": "learning@corporatefinanceinstitute.com",
+   "subject": "Ending Tonight. Your Offer to Save Up to 35% Off Ends at Midnight",
+   "company": "corporatefinanceinstitute.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1478111124.4444240.1796917040428@lva2-app68795.prod.linkedin.com>",
+   "received": "2026-12-10T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Abdul Afeez and Ijeoma Onuaju are open to work",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<789771055.4009704.1796909840126@lva2-app68104.prod.linkedin.com>",
+   "received": "2026-12-10T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View H-J Johnson at Stealth’s post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<447836564.4062328.1796905408621@lor1-app145993.prod.linkedin.com>",
+   "received": "2026-12-10T12:23+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "Jaza is hiring a Software Intern (Mobile Platform)",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1418316634.2215891.1796902641201@ltx1-app34504.prod.linkedin.com>",
+   "received": "2026-12-10T11:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Salem King, Co-Founder, Chief Community Officer , is popular in your\r\n network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1130596536.3291909.1796895441856@lor1-app139097.prod.linkedin.com>",
+   "received": "2026-12-10T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Management Sciences for Health Operations Associate",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1902931193.2966231.1796888240132@lor1-app99672.prod.linkedin.com>",
+   "received": "2026-12-10T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "eHealth Africa Warehouse & Asset Management Lead and 7 other jobs you\r\n may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<310186092.2167533.1796881041087@lva2-app50454.prod.linkedin.com>",
+   "received": "2026-12-10T05:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Senior Planning Officer viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<666069115.1704784.1796873841283@lva2-app63362.prod.linkedin.com>",
+   "received": "2026-12-10T03:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Artificial Intelligence, Machine Learning, Data Science: Python, Agentic AI, GenAI, LLM & AI Agents",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<263620450.1281634.1796866756754@lva2-app68795.prod.linkedin.com>",
+   "received": "2026-12-10T01:39+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Tolulope Esan, CISA, CIA, ACA and others share their thoughts on\r\n LinkedIn",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<288949060.5767268.1796822967556@lva2-app66304.prod.linkedin.com>",
+   "received": "2026-12-09T13:29+00:00",
+   "from": "games-discovery-noreply@linkedin.com",
+   "subject": "Your Nigerian College of Aviation Technology, Zaria coworkers solved today’s brain break. Will you? 🎯",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<678552858.3723651.1796809039860@ltx1-app159689.prod.linkedin.com>",
+   "received": "2026-12-09T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Customer Passion Points Limited (CPPL) Accounting - NYSC and 6 other\r\n jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<NMFFDAe42f7bc3-c2e9-48dc-bb18-6a95a9db30a4006CCBC4lnkd_mid_prod2@em.linkedin.com>",
+   "received": "2026-12-09T08:19+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, see who else is applying for Junior Accountant",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1451801364.3292589.1796801840632@ltx1-app23958.prod.linkedin.com>",
+   "received": "2026-12-09T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Accounting - NYSC at Customer Passion Points Limited (CPPL)",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<656746792.1282014.1796765840065@ltx1-app102816.prod.linkedin.com>",
+   "received": "2026-12-08T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Alexander, add Prof. Segun Aina",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1406465603.4085059.1796744240342@lva2-app66668.prod.linkedin.com>",
+   "received": "2026-12-08T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in JavaScript",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1253557092.2125973.1796722641133@lva2-app65741.prod.linkedin.com>",
+   "received": "2026-12-08T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Admin & Business Support Officer at Lock & Sum Consulting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<563065177.1690598.1796715915475@lva2-app62567.prod.linkedin.com>",
+   "received": "2026-12-08T07:45+00:00",
+   "from": "newsletters-noreply@linkedin.com",
+   "subject": "Applying for jobs is a full-time job in itself",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<2034831257.1696030.1796715440073@lva2-app67496.prod.linkedin.com>",
+   "received": "2026-12-08T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Admin & Business Support Officer job at Lock & Sum Consulting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<240232604.11378556.1796679439728@lva2-app63523.prod.linkedin.com>",
+   "received": "2026-12-07T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Jermaine Craig recently posted",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261203085942.c5c0dce599.9298ebc9@mail24.sea172.mcdlv.net>",
+   "received": "2026-12-03T09:00+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Happening Today: Dangote Refinery Shares – The Next Steps Webinar",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261201101350.c93e21a307.569d7194@mail44.sea21.rsgsv.net>",
+   "received": "2026-12-01T10:14+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261130101733.5ed301e0c1.cee16156@mail250.atl121.mcsv.net>",
+   "received": "2026-11-30T10:18+00:00",
+   "from": "donotreply@meristemng.com",
+   "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
+   "company": "meristemng.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<_2GkGTJaSOmLhbEt7w7HBg@geopod-ismtpd-13>",
+   "received": "2026-11-26T15:07+00:00",
+   "from": "notifications@tally.so",
+   "subject": "Application Received – Aradel 2027 Internship Programme",
+   "company": "tally.so",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<010001a2132cd9a4-89f6a0c9-a9f7-4cf1-90cb-df6b3b014af8-000000@email.amazonses.com>",
+   "received": "2026-11-25T14:47+00:00",
+   "from": "no-reply@nexhrm.com",
+   "subject": "We received your application for Finance, Accounts & Audit",
+   "company": "nexhrm.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<20261120101833.51e9869c6e18fbda@gh-mail.moniepoint.com>",
+   "received": "2026-11-20T10:18+00:00",
+   "from": "no-reply@moniepoint.com",
+   "subject": "Update on Your  Financial Planning Analyst Application to Moniepoint",
+   "company": "moniepoint.com",
+   "application": "your application",
+   "url": ""
+  }
+ ],
  "last_run": "2026-12-03T06:54+00:00",
  "summary": [
   "- remotive: 16 fetched, 2 passed filter",
