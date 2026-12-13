@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 06:47 UTC",
+ "generated": "2026-12-13 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -2357,7 +2357,7 @@
    "subject": "Rex Forestry Procurement Assistant",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<473407469.6606256.1796542640462@lor1-app125081.prod.linkedin.com>",
@@ -2366,7 +2366,7 @@
    "subject": "Supply Chain Officer at Danish Refugee Council / Dansk Flygtningehjælp",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<854636660.3284765.1796500011536@lva2-app67416.prod.linkedin.com>",
@@ -3865,6 +3865,42 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1704370275.19352176.1797176241591@ltx1-app33943.prod.linkedin.com>",
+   "received": "2026-12-13T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Someone at Young African Leaders in Infrastructure Fellowship you may know",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1374196852.20560723.1797169040659@lva2-app64983.prod.linkedin.com>",
+   "received": "2026-12-13T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Tej Parmar 🇮🇳 at 4XDigital AI’s post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<456169200.19652304.1797154639097@lva2-app73127.prod.linkedin.com>",
+   "received": "2026-12-13T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "UNOPS is hiring: Administration Senior Assistant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<319942023.18857766.1797147441899@lva2-app66375.prod.linkedin.com>",
+   "received": "2026-12-13T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Finance Officer job at ANDREA IYAMAH - Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1971293444.15651835.1797068240747@lor1-app128984.prod.linkedin.com>",
    "received": "2026-12-12T09:37+00:00",
