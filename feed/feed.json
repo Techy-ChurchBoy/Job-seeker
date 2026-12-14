@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 06:46 UTC",
+ "generated": "2026-12-14 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -2339,7 +2339,7 @@
    "subject": "Re: Restaurant Accountant",
    "company": "smartrecruiters.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1963387460.9793659.1796629039151@lor1-app170784.prod.linkedin.com>",
@@ -2348,7 +2348,7 @@
    "subject": "WorkForge Solutions is hiring: Junior Accountant",
    "company": "linkedin.com",
    "application": "your application",
-   "recent": true
+   "recent": false
   },
   {
    "message_id": "<1338914749.6917246.1796549839542@lor1-app158840.prod.linkedin.com>",
@@ -3865,6 +3865,42 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1114924758.22504629.1797241040659@lva2-app66000.prod.linkedin.com>",
+   "received": "2026-12-14T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "EUBAM Libya is hiring a BUDGET / ACCOUNTING ASSISTANT (FCA) -\r\n FINANCE, CONTRACT AND AUDIT SECTION - Deadline 30 April 2026 D",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<CAH14KRz-jwKZ5pG=X69S_rbW+UWDWVk8qusMwCF1b5B-z1znuQ@mail.gmail.com>",
+   "received": "2026-12-14T09:11+00:00",
+   "from": "mercigold01@gmail.com",
+   "subject": "Re: Application for the position of an Accountant",
+   "company": "gmail.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<CAH14KRwxHfNnbeRdzT57WpgjNWmUR0=m3ozLbCj4zvnsAhGGVg@mail.gmail.com>",
+   "received": "2026-12-14T09:11+00:00",
+   "from": "mercigold01@gmail.com",
+   "subject": "Re: Application for the position of an Accountant",
+   "company": "gmail.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<323937151.20960163.1797233841200@lva2-app63165.prod.linkedin.com>",
+   "received": "2026-12-14T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "EUBAM Libya BUDGET / ACCOUNTING ASSISTANT (FCA) - FINANCE, CONTRACT\r\n AND AUDIT SECTION - Deadline 30 April 2026 D",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1704370275.19352176.1797176241591@ltx1-app33943.prod.linkedin.com>",
    "received": "2026-12-13T15:37+00:00",
