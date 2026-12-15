@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 06:47 UTC",
+ "generated": "2026-12-15 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3866,6 +3866,69 @@
  "replies_hidden": false,
  "alerts": [
   {
+   "message_id": "<663352917.4904786.1797356239881@lva2-app66403.prod.linkedin.com>",
+   "received": "2026-12-15T17:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Global AI Network | Generative AI, Agentic AI, AI Agents, Machine Learning, Data Science & Analytics",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<361416613.3771943.1797349041193@lva2-app66486.prod.linkedin.com>",
+   "received": "2026-12-15T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Accounting Intern: Green Africa and Choice Talents LTD are hiring",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<94121400.5744800.1797337409862@ltx1-app64632.prod.linkedin.com>",
+   "received": "2026-12-15T12:23+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "J&G Engineering and Construction Services Limited is hiring a Junior\r\n Accountant",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<478185875.2462991.1797334640515@lva2-app66219.prod.linkedin.com>",
+   "received": "2026-12-15T11:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "MTN Zambia just shared",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<v2tzzQMAQa20cfUP6CHKDg@geopod-ismtpd-17>",
+   "received": "2026-12-15T10:47+00:00",
+   "from": "no-reply@e.udemymail.com",
+   "subject": "🎄 Christmas Special Offer - BUY 1 GET 4",
+   "company": "e.udemymail.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<384009209.27792714.1797327440104@ltx1-app100528.prod.linkedin.com>",
+   "received": "2026-12-15T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Supply Chain Officer at Danish Refugee Council / Dansk Flygtningehjælp",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1576713110.24692479.1797320240230@ltx1-app46235.prod.linkedin.com>",
+   "received": "2026-12-15T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "BridgeGap Media Ltd Finance & Admin Officer (Full-Time Role) and 6\r\n other jobs you may be interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
    "message_id": "<1114924758.22504629.1797241040659@lva2-app66000.prod.linkedin.com>",
    "received": "2026-12-14T09:37+00:00",
    "from": "jobalerts-noreply@linkedin.com",
@@ -4222,15 +4285,6 @@
    "from": "no-reply@nexhrm.com",
    "subject": "We received your application for Finance, Accounts & Audit",
    "company": "nexhrm.com",
-   "application": "your application",
-   "url": ""
-  },
-  {
-   "message_id": "<20261120101833.51e9869c6e18fbda@gh-mail.moniepoint.com>",
-   "received": "2026-11-20T10:18+00:00",
-   "from": "no-reply@moniepoint.com",
-   "subject": "Update on Your  Financial Planning Analyst Application to Moniepoint",
-   "company": "moniepoint.com",
    "application": "your application",
    "url": ""
   }
