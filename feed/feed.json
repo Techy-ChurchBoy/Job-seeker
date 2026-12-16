@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 18:56 UTC",
+ "generated": "2026-12-16 02:07 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<192656405.1230989.1797370639618@ltx1-app52835.prod.linkedin.com>",
+   "received": "2026-12-15T21:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Fahad Al Shehri, HR & GRO Advisor, is popular in your network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1736173257.784926.1797363440043@ltx1-app55842.prod.linkedin.com>",
+   "received": "2026-12-15T19:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Someone at ASRC OAU you may know",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<663352917.4904786.1797356239881@lva2-app66403.prod.linkedin.com>",
    "received": "2026-12-15T17:37+00:00",
