@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 12:43 UTC",
+ "generated": "2026-12-17 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1299860607.3893536.1797529041372@ltx1-app87144.prod.linkedin.com>",
+   "received": "2026-12-17T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Someone at Nomba you may know",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<2127896289.3951397.1797521840346@lva2-app66498.prod.linkedin.com>",
+   "received": "2026-12-17T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Modupe   Ajongbade  and Ayomide Sotonwa are open to work",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<NMFFDAbd0b5e32-8b6b-44dc-86ec-b85ba59eab28006CDF92lnkd_mid_prod2@em.linkedin.com>",
    "received": "2026-12-17T08:10+00:00",
