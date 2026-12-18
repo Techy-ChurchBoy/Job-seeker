@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 12:21 UTC",
+ "generated": "2026-12-18 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<697263452.9408750.1797608239572@lva2-app67607.prod.linkedin.com>",
+   "received": "2026-12-18T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Accounting Intern: ICAN LAGOS MAINLAND AND DISTRICT SOCIETY hired\r\n near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<697679465.1741698.1797586639381@lva2-app66186.prod.linkedin.com>",
    "received": "2026-12-18T09:37+00:00",
