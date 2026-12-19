@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 06:46 UTC",
+ "generated": "2026-12-19 11:45 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<010201a28de94e58-c7778968-dc92-4a68-8ecf-c2d11f00993d-000000@eu-west-1.amazonses.com>",
+   "received": "2026-12-19T10:46+00:00",
+   "from": "noreply@mail.koinoniaschoolofministry.org",
+   "subject": "Reminder: Complete your KSOM Nigeria application by 23 December",
+   "company": "mail.koinoniaschoolofministry.org",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1675843589.9251206.1797665841203@lva2-app68546.prod.linkedin.com>",
+   "received": "2026-12-19T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Abans & Companies Limited is hiring a Inventory Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1138158323.11249016.1797624743200@lva2-app65192.prod.linkedin.com>",
    "received": "2026-12-18T20:12+00:00",
