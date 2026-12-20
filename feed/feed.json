@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 21:04 UTC",
+ "generated": "2026-12-20 06:01 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1005021870.17839866.1797745040698@ltx1-app65166.prod.linkedin.com>",
+   "received": "2026-12-20T05:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Someone at Young African Leaders in Infrastructure Fellowship you may know",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<010201a28de94e58-c7778968-dc92-4a68-8ecf-c2d11f00993d-000000@eu-west-1.amazonses.com>",
    "received": "2026-12-19T10:46+00:00",
