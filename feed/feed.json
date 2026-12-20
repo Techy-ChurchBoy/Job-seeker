@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 06:47 UTC",
+ "generated": "2026-12-20 11:53 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3865,6 +3865,33 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<715934438.17665053.1797766639764@lva2-app65240.prod.linkedin.com>",
+   "received": "2026-12-20T11:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Bilaal Abdulrazaq OARE at IAENG’s post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1714303685.11745754.1797759440366@lor1-app150932.prod.linkedin.com>",
+   "received": "2026-12-20T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "British Council CE Finance Business Partner",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<831321168.18976215.1797752241572@lor1-app149759.prod.linkedin.com>",
+   "received": "2026-12-20T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "British Council is hiring a E&E Finance Business Partner",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1005021870.17839866.1797745040698@ltx1-app65166.prod.linkedin.com>",
    "received": "2026-12-20T05:37+00:00",
