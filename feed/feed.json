@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 14:45 UTC",
+ "generated": "2026-12-21 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1743162470.23111208.1797867439870@ltx1-app186831.prod.linkedin.com>",
+   "received": "2026-12-21T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Prof. Yemi Osinbajo, Co-Founder, is popular in your network",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<2120874124.20981628.1797838639487@lor1-app162312.prod.linkedin.com>",
    "received": "2026-12-21T07:37+00:00",
