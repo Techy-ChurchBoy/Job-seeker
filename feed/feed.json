@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 13:46 UTC",
+ "generated": "2026-12-22 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3876,6 +3876,42 @@
  "replies_hidden": false,
  "alerts": [
   {
+   "message_id": "<1794875157.22355720.1797961040640@lva2-app59235.prod.linkedin.com>",
+   "received": "2026-12-22T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Accounting Intern: Green Africa and Choice Talents LTD are hiring",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<20261222163603.90852a3f56052110@eu.greenhouse-mail.io>",
+   "received": "2026-12-22T16:36+00:00",
+   "from": "no-reply@eu.greenhouse-mail.io",
+   "subject": "Moniepoint Application Acknowledgment for Finance Intern Position",
+   "company": "eu.greenhouse-mail.io",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<138371343.1591604.1797953840431@lva2-app66437.prod.linkedin.com>",
+   "received": "2026-12-22T15:37+00:00",
+   "from": "groups-noreply@linkedin.com",
+   "subject": "Don’t miss conversations in Global AI Network | Generative AI, Agentic AI, AI Agents, Machine Learning, Data Science & Analytics",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<010201a29e5ff7a6-9c1c344c-61dd-45d7-9104-c57744d6a7b3-000000@eu-west-1.amazonses.com>",
+   "received": "2026-12-22T15:30+00:00",
+   "from": "noreply@mail.koinoniaschoolofministry.org",
+   "subject": "Final reminder: submit your KSOM application before 23 December,\r\n 11:59 p.m. WAT",
+   "company": "mail.koinoniaschoolofministry.org",
+   "application": "your application",
+   "url": ""
+  },
+  {
    "message_id": "<ef286.6816b170b4.88164ec5d593f53e849cba5f6e852339@mercatech.com.ng>",
    "received": "2026-12-22T13:23+00:00",
    "from": "shop@mercatech.com.ng",
@@ -4574,15 +4610,6 @@
    "from": "donotreply@meristemng.com",
    "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
    "company": "meristemng.com",
-   "application": "your application",
-   "url": ""
-  },
-  {
-   "message_id": "<_2GkGTJaSOmLhbEt7w7HBg@geopod-ismtpd-13>",
-   "received": "2026-11-26T15:07+00:00",
-   "from": "notifications@tally.so",
-   "subject": "Application Received – Aradel 2027 Internship Programme",
-   "company": "tally.so",
    "application": "your application",
    "url": ""
   }
