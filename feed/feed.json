@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 06:47 UTC",
+ "generated": "2026-12-22 13:46 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,33 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<ef286.6816b170b4.88164ec5d593f53e849cba5f6e852339@mercatech.com.ng>",
+   "received": "2026-12-22T13:23+00:00",
+   "from": "shop@mercatech.com.ng",
+   "subject": "Shortlisted: Graduate Technology Manager – Online Written Interview and Assessment",
+   "company": "mercatech.com.ng",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<nDwEH60jTZGARKo1CyNZIA@geopod-ismtpd-22>",
+   "received": "2026-12-22T07:51+00:00",
+   "from": "no-reply@e.udemymail.com",
+   "subject": "Christmas Special Offer - UIUX and AI SaaS Course",
+   "company": "e.udemymail.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1382633711.27048063.1797925040667@ltx1-app36163.prod.linkedin.com>",
+   "received": "2026-12-22T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Procurement Officer job at Talentsculpts Consulting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<010201a29a8de45a-0d315468-eeff-4e3f-a13e-a551d6f3cbc2-000000@eu-west-1.amazonses.com>",
    "received": "2026-12-21T21:42+00:00",
