@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 06:47 UTC",
+ "generated": "2026-12-23 13:30 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,33 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1074017799.30793920.1798018641070@ltx1-app84850.prod.linkedin.com>",
+   "received": "2026-12-23T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Financial Account Officer at IpNX Nigeria Limited at ipNX Nigeria\r\n Limited",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<NMFFDAa7181368-7854-40a9-9155-737d986aa9450094AC66lnkd_mid_prod3@em.linkedin.com>",
+   "received": "2026-12-23T08:29+00:00",
+   "from": "linkedin@em.linkedin.com",
+   "subject": "Alexander, thanks for being a valued member",
+   "company": "em.linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1135300429.384945.1798011440969@ltx1-app28650.prod.linkedin.com>",
+   "received": "2026-12-23T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "TechnoServe Finance Specialist",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<874302553.27689105.1797962719487@ltx1-app102840.prod.linkedin.com>",
    "received": "2026-12-22T18:05+00:00",
