@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 13:30 UTC",
+ "generated": "2026-12-23 18:05 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,33 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<010201a2a3f2e4a9-085e7cbe-1ccf-4c65-8e7a-839d027f0705-000000@eu-west-1.amazonses.com>",
+   "received": "2026-12-23T17:28+00:00",
+   "from": "noreply@mail.koinoniaschoolofministry.org",
+   "subject": "Final reminder: KSOM applications close tonight at 11:59 p.m. WAT",
+   "company": "mail.koinoniaschoolofministry.org",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1661902763.4396032.1798033039723@lva2-app63237.prod.linkedin.com>",
+   "received": "2026-12-23T13:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "View Stella Iwuala at arigo technologies’ post and your next steps",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1495588558.4011638.1798032569801@lva2-app66200.prod.linkedin.com>",
+   "received": "2026-12-23T13:29+00:00",
+   "from": "games-discovery-noreply@linkedin.com",
+   "subject": "Alexander, ✅ You’re in! Emmanuel Buoro solved it.",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1074017799.30793920.1798018641070@ltx1-app84850.prod.linkedin.com>",
    "received": "2026-12-23T09:37+00:00",
