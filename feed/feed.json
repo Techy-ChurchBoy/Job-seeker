@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 18:47 UTC",
+ "generated": "2026-12-23 22:45 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<2121980185.5854033.1798061839023@lva2-app66420.prod.linkedin.com>",
+   "received": "2026-12-23T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "Abayomi Ogunnusi - Backend Engineer just posted something that might\r\n be of interest to you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1817436761.6326773.1798055467960@lva2-app67694.prod.linkedin.com>",
+   "received": "2026-12-23T19:51+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Senior Planning Officer viewed your profile",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<010201a2a3f2e4a9-085e7cbe-1ccf-4c65-8e7a-839d027f0705-000000@eu-west-1.amazonses.com>",
    "received": "2026-12-23T17:28+00:00",
