@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 06:47 UTC",
+ "generated": "2026-12-24 13:35 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,42 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1799056545.38796682.1798115009239@lor1-app91796.prod.linkedin.com>",
+   "received": "2026-12-24T12:23+00:00",
+   "from": "jobs-noreply@linkedin.com",
+   "subject": "Lenol is hiring a Accounting Officer",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<685974605.38288969.1798105039447@lor1-app126603.prod.linkedin.com>",
+   "received": "2026-12-24T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Junior Agentic AI Engineer at Smarterise",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<176739963.37992932.1798097839757@lor1-app170854.prod.linkedin.com>",
+   "received": "2026-12-24T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Service Support Officer , North job at Dangote Industries Limited -\r\n Actively recruiting",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<autogen-java-4fae1437-58a8-4579-b564-4e8659c118d5@google.com>",
+   "received": "2026-12-24T07:35+00:00",
+   "from": "forms-receipts-noreply@google.com",
+   "subject": "Thanks for filling out this form: Graduate Technology Manager\r\n Interview and Assessment",
+   "company": "google.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<2121980185.5854033.1798061839023@lva2-app66420.prod.linkedin.com>",
    "received": "2026-12-23T21:37+00:00",
