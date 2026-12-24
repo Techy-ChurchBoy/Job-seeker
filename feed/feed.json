@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 13:35 UTC",
+ "generated": "2026-12-24 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<942353741.6742269.1798133839048@ltx1-app89226.prod.linkedin.com>",
+   "received": "2026-12-24T17:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "👤 Someone at WorQulture you may know",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1210449564.10716321.1798126639579@lva2-app59387.prod.linkedin.com>",
+   "received": "2026-12-24T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Ijeoma Onuaju and Abdul Afeez are open to work",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<1799056545.38796682.1798115009239@lor1-app91796.prod.linkedin.com>",
    "received": "2026-12-24T12:23+00:00",
