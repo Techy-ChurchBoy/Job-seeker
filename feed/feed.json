@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 18:46 UTC",
+ "generated": "2026-12-25 22:40 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<1605762673.17429816.1798234638675@lva2-app63077.prod.linkedin.com>",
+   "received": "2026-12-25T21:37+00:00",
+   "from": "updates-noreply@linkedin.com",
+   "subject": "iRecruiters Africa just posted something that might be of interest to\r\n you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<587736067.15802844.1798213040605@lva2-app68820.prod.linkedin.com>",
    "received": "2026-12-25T15:37+00:00",
