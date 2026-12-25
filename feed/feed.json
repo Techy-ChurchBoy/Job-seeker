@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 06:47 UTC",
+ "generated": "2026-12-25 13:25 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<71866399.43200981.1798191440147@lor1-app93071.prod.linkedin.com>",
+   "received": "2026-12-25T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Flowpond Concepts Limited Head of Account and 2 other jobs you may be\r\n interested in",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1454214277.21655636.1798184240236@lor1-app86575.prod.linkedin.com>",
+   "received": "2026-12-25T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Flowpond Concepts Limited Head of Account",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<942353741.6742269.1798133839048@ltx1-app89226.prod.linkedin.com>",
    "received": "2026-12-24T17:37+00:00",
