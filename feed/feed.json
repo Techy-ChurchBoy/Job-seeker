@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 13:25 UTC",
+ "generated": "2026-12-25 18:02 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,15 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<587736067.15802844.1798213040605@lva2-app68820.prod.linkedin.com>",
+   "received": "2026-12-25T15:37+00:00",
+   "from": "messages-noreply@linkedin.com",
+   "subject": "Accounting Intern: Babatunde Yunus & Co. Chartered Accountants and\r\n Tax Practitioners hired near you",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<71866399.43200981.1798191440147@lor1-app93071.prod.linkedin.com>",
    "received": "2026-12-25T09:37+00:00",
