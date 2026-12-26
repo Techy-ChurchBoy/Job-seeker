@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 06:46 UTC",
+ "generated": "2026-12-26 12:44 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3876,6 +3876,24 @@
  "replies_hidden": false,
  "alerts": [
   {
+   "message_id": "<831034688.49260294.1798277840467@lor1-app135943.prod.linkedin.com>",
+   "received": "2026-12-26T09:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Procurement officer (import) at Dangote Industries Limited",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1021498362.48644421.1798270638896@lor1-app133168.prod.linkedin.com>",
+   "received": "2026-12-26T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Cummins Africa Middle East Accounting Supervisor",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
    "message_id": "<1605762673.17429816.1798234638675@lva2-app63077.prod.linkedin.com>",
    "received": "2026-12-25T21:37+00:00",
    "from": "updates-noreply@linkedin.com",
@@ -4769,15 +4787,6 @@
   {
    "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261201101350.c93e21a307.569d7194@mail44.sea21.rsgsv.net>",
    "received": "2026-12-01T10:14+00:00",
-   "from": "donotreply@meristemng.com",
-   "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
-   "company": "meristemng.com",
-   "application": "your application",
-   "url": ""
-  },
-  {
-   "message_id": "<bbb27b17b0b31a5b84a5e0467.163809f578.20261130101733.5ed301e0c1.cee16156@mail250.atl121.mcsv.net>",
-   "received": "2026-11-30T10:18+00:00",
    "from": "donotreply@meristemng.com",
    "subject": "Upcoming Webinar: Dangote Refinery Shares – Understanding the Next Steps",
    "company": "meristemng.com",
