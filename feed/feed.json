@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 06:46 UTC",
+ "generated": "2026-12-27 12:56 UTC",
  "report": [
   "Last run: 2026-12-03T06:54+00:00 UTC.",
   "The search checked 16 job sources and 15 responded. It found 982 postings in total, and 650 matched your skills.",
@@ -3875,6 +3875,24 @@
  ],
  "replies_hidden": false,
  "alerts": [
+  {
+   "message_id": "<202627121001.1r0y9v8kuw8jj@bo.d.mailin.fr>",
+   "received": "2026-12-27T10:01+00:00",
+   "from": "hr.awosikaolamide@12224664.brevosend.com",
+   "subject": "INTERVIEW INVITATION: ROLE - Graduate Trainee Programme",
+   "company": "12224664.brevosend.com",
+   "application": "your application",
+   "url": ""
+  },
+  {
+   "message_id": "<1324313835.51972355.1798357038916@lor1-app127793.prod.linkedin.com>",
+   "received": "2026-12-27T07:37+00:00",
+   "from": "jobalerts-noreply@linkedin.com",
+   "subject": "Greenhawk Services Senior Product Finance Controller",
+   "company": "linkedin.com",
+   "application": "your application",
+   "url": ""
+  },
   {
    "message_id": "<2110187833.27217130.1798299439779@ltx1-app61981.prod.linkedin.com>",
    "received": "2026-12-26T15:37+00:00",
