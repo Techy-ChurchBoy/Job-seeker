@@ -284,6 +284,21 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p class="muted" id="setMsg"></p>
     <p class="muted" id="setList"></p>
   </div>
+  <h2>My CV</h2>
+  <p class="muted">Your master CV. The bot only adds what you tell it, or what is already written in your uploaded CV. Skill gaps shown for a job never change this.</p>
+  <div class="clay">
+    <p><button class="btn" id="cvBuild" type="button">Build my CV from my uploaded CV</button></p>
+    <div class="sub">Suggestions for you to accept or decline</div>
+    <div id="cvProposals"></div>
+    <div class="sub">Add something you have done or learned</div>
+    <select id="cvSection" class="field" style="width:100%">
+      <option value="skills">Skill</option><option value="certificates">Certificate</option><option value="projects">Project</option>
+    </select>
+    <input id="cvItem" class="field" placeholder="For example: Power BI dashboards" style="width:100%">
+    <p><button class="btn" id="cvAdd" type="button">Add to my CV</button></p>
+    <p class="muted" id="cvMsg"></p>
+    <div id="cvView"></div>
+  </div>
   <h2>My documents</h2>
   <p class="muted">Upload your CV and certificates as PDF. They are saved in your own Google Drive, in the JobBot folder. The bot attaches only what each posting asks for.</p>
   <div class="clay">
@@ -655,6 +670,43 @@ document.getElementById('vStart').addEventListener('click', async () => {
 });
 document.getElementById('vSendType').addEventListener('click', () => {});
 
+function cvPost(path, body) {
+  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+function renderCv(master) {
+  const view = document.getElementById('cvView'); view.replaceChildren();
+  const props = document.getElementById('cvProposals'); props.replaceChildren();
+  (master.proposals || []).forEach(pr => {
+    const c = card();
+    c.append(el('b', null, typeof pr.item === 'string' ? pr.item : JSON.stringify(pr.item)), el('div', 'muted', pr.reason || ''));
+    const ok = el('button', 'btn', 'Accept'); ok.type = 'button'; ok.style.marginRight = '8px';
+    ok.addEventListener('click', () => cvPost('/api/cv/accept', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
+    const no = el('button', 'btn', 'Decline'); no.type = 'button';
+    no.addEventListener('click', () => cvPost('/api/cv/decline', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
+    c.append(ok, no); props.append(c);
+  });
+  if (!(master.proposals || []).length) props.append(note('No suggestions waiting.'));
+  ['skills', 'certificates', 'projects', 'experience', 'education'].forEach(k => {
+    const items = master[k] || [];
+    if (!items.length) return;
+    view.append(el('div', 'sub', k[0].toUpperCase() + k.slice(1)));
+    items.forEach(it => view.append(el('div', 'muted', typeof it === 'string' ? it : [it.role || it.name || it.qualification, it.organisation || it.issuer || it.description || ''].filter(Boolean).join(' · '))));
+  });
+}
+function cvMsg(r) { document.getElementById('cvMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.'); }
+function loadCv() {
+  fetch('/api/cv', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(m => { if (m) renderCv(m); });
+}
+document.getElementById('cvBuild').addEventListener('click', () => cvPost('/api/cv/build', {}).then(cvMsg));
+document.getElementById('cvAdd').addEventListener('click', () => {
+  const item = document.getElementById('cvItem').value.trim();
+  cvPost('/api/cv/add', { section: document.getElementById('cvSection').value, item: item }).then(r => {
+    cvMsg(r); if (r.ok) { document.getElementById('cvItem').value = ''; renderCv(r.d.cv); }
+  });
+});
+
 function renderPause(f) {
   const paused = !!f.paused;
   document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
@@ -834,6 +886,11 @@ function draftCard(d, handled) {
     retry.disabled = false;
   });
   c.append(retry);
+  const tailor = el('button', 'btn', 'Tailor my CV'); tailor.type = 'button'; tailor.style.marginTop = '10px'; tailor.style.marginRight = '8px';
+  tailor.addEventListener('click', () => cvPost('/api/cv/tailor', { url: d.url }).then(r => {
+    document.getElementById('dMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  }));
+  c.append(tailor);
   const btn = el('button', 'btn', handled ? 'Reopen' : 'Mark handled');
   btn.type = 'button'; btn.style.marginTop = '10px';
   btn.addEventListener('click', () => markDraft(d.url, handled ? 'open' : 'handled', c, btn, handled));
@@ -995,6 +1052,7 @@ function showFeed(feed) {
     renderSent(f);
     renderTracker(f);
     renderUsage(f);
+    loadCv();
     loadDocs();
     fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
     renderPause(f);

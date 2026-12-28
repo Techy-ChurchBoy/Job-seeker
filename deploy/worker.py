@@ -5,7 +5,7 @@ Each user gets their own working folder (work/<user>/). The code is linked into 
 unchanged and read and write only that user's files. Before a job, the user's saved files are copied in;
 after it, the changed files are saved back under that user's name. One job at a time per user.
 """
-import os, subprocess, sys, threading, time
+import json, os, subprocess, sys, threading, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
@@ -19,7 +19,7 @@ CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py",
               "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
               "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
-              "interview.py", "outstanding.py", "companies.json", "companies_to_find.json", "requirements.txt",
+              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "companies.json", "companies_to_find.json", "requirements.txt",
               "dashboard"]
 
 HANDLERS = {
@@ -27,6 +27,7 @@ HANDLERS = {
     "retry": (["python3", "-u", "retry.py"], lambda p: {"JOB_URL": p.get("url", "")}),
     "boards": (["python3", "-u", "board_finder.py"], None),
     "suggest": (["python3", "-u", "suggest.py"], None),
+    "cv": (["python3", "-u", "cv_job.py"], lambda p: {"CV_JOB": json.dumps(p)}),
     "interview": (["bash", "-lc", "python3 -u interview.py; rc=$?; python3 -u dashboard.py; exit $rc"],
                   lambda p: {"INTERVIEW_JOB": __import__("json").dumps(p)}),
 }
@@ -52,7 +53,7 @@ def run(job):
     import usersecrets as usec
     env = usec.build_env(user)
     env.update(env_for(job["payload"]) if env_for else {})
-    env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix)
+    env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix, CV_USER=user)
     with jq.state_lock(user):
         before = store.pull_into(folder, prefix)
         if user != "owner":

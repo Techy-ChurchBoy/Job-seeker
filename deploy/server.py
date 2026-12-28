@@ -155,6 +155,11 @@ class Handler(BaseHTTPRequestHandler):
             if not user or (user != "owner" and not consented(user)):
                 return self._send(401, {"error": "Sign in first."})
             return self._send(200, [{"kind": k, "file_id": f, "label": l or ""} for k, f, l in auth.get_documents(user)])
+        if path == "/api/cv":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._cv(user, "/api/cv", {})
         if path == "/api/me":
             user = who(self)
             if not user:
@@ -214,6 +219,11 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 return self._send(502, {"error": "Could not reach Google Drive. Try again."})
             return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
+        if path in ("/api/cv/add", "/api/cv/accept", "/api/cv/decline", "/api/cv/build", "/api/cv/tailor"):
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._cv(user, path, body)
         if path == "/api/documents/upload":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
@@ -297,6 +307,41 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, {"error": str(e)})
         except RuntimeError as e:
             return self._send(503, {"error": str(e)})
+
+    def _cv(self, user, path, body):
+        import cvmaster
+        try:
+            if path == "/api/cv":
+                master = cvmaster.load(user)
+                return self._send(200, master)
+            if path == "/api/cv/build":
+                jq.enqueue("cv", {"action": "build"}, user_id=user)
+                return self._send(200, {"message": "Building your master CV from your uploaded CV. It appears in about a minute."})
+            if path == "/api/cv/tailor":
+                url = str(body.get("url", "")).strip()
+                if not url.startswith("http"):
+                    return self._send(400, {"error": "That posting has no link."})
+                jq.enqueue("cv", {"action": "tailor", "url": url}, user_id=user)
+                return self._send(200, {"message": "Making a tailored CV for this job. It is saved to your Drive in about a minute."})
+            master = cvmaster.load(user)
+            if path == "/api/cv/add":
+                section = str(body.get("section", ""))
+                item = str(body.get("item", "")).strip()
+                if not item or len(item) > 200:
+                    return self._send(400, {"error": "Write the skill, certificate or project in a few words."})
+                cvmaster.add_item(master, section, item, "you added it")
+            elif path == "/api/cv/accept":
+                cvmaster.accept(master, str(body.get("id", "")))
+            elif path == "/api/cv/decline":
+                cvmaster.decline(master, str(body.get("id", "")))
+            cvmaster.save(user, master)
+            return self._send(200, {"message": "Saved to your CV.", "cv": master})
+        except ValueError as e:
+            return self._send(400, {"error": str(e)})
+        except RuntimeError as e:
+            return self._send(400, {"error": str(e)})
+        except OSError:
+            return self._send(502, {"error": "Could not reach Google Drive. Try again."})
 
     def _upload(self, user, body):
         import base64, binascii, drive_store

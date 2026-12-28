@@ -34,6 +34,18 @@ def get_store_ids(user_id):
     return (row[0], row[1]) if row else (None, None)
 
 
+def get_master_file(user_id):
+    conn().execute("alter table user_store add column if not exists master_file_id text")
+    row = conn().execute("select master_file_id from user_store where user_id = %s", (user_id,)).fetchone()
+    return row[0] if row else None
+
+
+def set_master_file(user_id, file_id):
+    conn().execute("alter table user_store add column if not exists master_file_id text")
+    conn().execute("insert into user_store (user_id, master_file_id) values (%s, %s) on conflict (user_id) "
+                   "do update set master_file_id = excluded.master_file_id", (user_id, file_id))
+
+
 def set_store_ids(user_id, folder_id, settings_file_id):
     conn().execute("insert into user_store (user_id, folder_id, settings_file_id) values (%s, %s, %s) "
                    "on conflict (user_id) do update set folder_id = excluded.folder_id, "
