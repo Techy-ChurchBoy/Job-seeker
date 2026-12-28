@@ -730,13 +730,23 @@ document.getElementById('cvAdd').addEventListener('click', () => {
   });
 });
 
-function renderOutreach(f) {
+let obTimer = null;
+function loadOutreach(f) {
+  fetch('/api/outreach/batches', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(list => {
+    if (list) renderOutreach(f, list);
+  });
+}
+function renderOutreach(f, batchList) {
   const box = document.getElementById('obatches'); box.replaceChildren();
-  const list = f.batches || [];
+  const list = batchList || f.batches || [];
+  const running = list.some(b => b.status === 'running');
+  clearTimeout(obTimer);
+  if (running) obTimer = setTimeout(() => loadOutreach(f), 10000);
   if (!list.length) { box.append(note('No searches yet.')); return; }
   list.forEach(b => {
     const c = card();
     c.append(el('b', null, b.location + ' · ' + (b.created || '').replace('T', ' ')));
+    if (b.status === 'running') c.append(el('div', 'muted', 'Searching... checked ' + ((b.progress || {}).done || 0) + ' of ' + ((b.progress || {}).total || 0) + ' websites so far.'));
     if (b.note) c.append(el('div', 'muted', b.note));
     const form = el('div');
     (b.items || []).forEach(it => {
@@ -1115,7 +1125,7 @@ function showFeed(feed) {
     const f = feed || {};
     renderOverview(f, feed);
     renderJobs(f);
-    renderOutreach(f);
+    loadOutreach(f);
     renderDrafts(f);
     renderSent(f);
     renderTracker(f);

@@ -7,7 +7,9 @@ waits for your approval, and sends at most DAILY_CAP a day.
   send   : sends the approved items not yet sent, within the daily cap. Nothing else is sent.
 Run by the worker with OUTREACH_JOB (JSON). Approval is recorded by the server (see approve()).
 """
-import csv, io, json, os, re, smtplib, time, uuid
+import csv, io, json, os, re, smtplib, threading, time, uuid
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from urllib.parse import urlsplit
 from datetime import datetime, timezone
 from email.message import EmailMessage
 import requests
@@ -30,7 +32,48 @@ def _get(url, **kw):
     return requests.get(url, **kw)
 
 
+CACHE_DAYS = {"geo": 30, "map": 7, "site": 30}
+_polite = {}          # host -> [lock, time of last request]
+_guard = threading.Lock()
+
+
+def _load_cache(name):
+    path = os.path.join(BATCH_DIR, name + "_cache.json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+
+
+def _save_cache(name, data):
+    os.makedirs(BATCH_DIR, exist_ok=True)
+    json.dump(data, open(os.path.join(BATCH_DIR, name + "_cache.json"), "w", encoding="utf-8"))
+
+
+def _fresh(entry, kind):
+    if not entry:
+        return False
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(entry["at"])
+    return age.days < CACHE_DAYS[kind]
+
+
+def _polite_get(url, timeout=20):
+    """One request at a time per website, and at least two seconds between them."""
+    host = urlsplit(url).netloc.lower()
+    with _guard:
+        slot = _polite.setdefault(host, [threading.Lock(), 0.0])
+    with slot[0]:
+        wait = 2.0 - (time.time() - slot[1])
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return _get(url, timeout=timeout)
+        finally:
+            slot[1] = time.time()
+
+
 def geocode(location):
+    cache = _load_cache("geo")
+    hit = cache.get(location.lower())
+    if _fresh(hit, "geo"):
+        return tuple(hit["bbox"])
     time.sleep(1)  # the free map service asks for one request a second
     r = _get("https://nominatim.openstreetmap.org/search", params={"q": location, "format": "json", "limit": 1})
     r.raise_for_status()
@@ -38,22 +81,32 @@ def geocode(location):
     if not hits:
         raise RuntimeError(f"Could not find '{location}' on the map. Try a larger town or area.")
     south, north, west, east = [float(x) for x in hits[0]["boundingbox"]]
+    cache[location.lower()] = {"bbox": [south, west, north, east], "at": datetime.now(timezone.utc).isoformat()}
+    _save_cache("geo", cache)
     return south, west, north, east
 
 
 def organisations(bbox, categories):
     s, w, n, e = bbox
     kinds = "|".join(re.escape(c) for c in categories)
+    key = f"{s},{w},{n},{e}|{kinds}"
+    cache = _load_cache("map")
+    if _fresh(cache.get(key), "map"):
+        return cache[key]["elements"]
     query = (f'[out:json][timeout:90];(nwr["amenity"="bank"]({s},{w},{n},{e});'
              f'nwr["office"~"{kinds}"]({s},{w},{n},{e}););out center tags 200;')
     last = None
-    for wait in (0, 5, 15):  # the free map service often times out; try again with a pause
-        time.sleep(wait)
+    for wait in (0, 5, 15):  # retry only after a failure, with a longer pause each time
+        if wait:
+            time.sleep(wait)
         try:
             r = requests.post("https://overpass-api.de/api/interpreter", data={"data": query},
                               headers={"User-Agent": UA}, timeout=120)
             r.raise_for_status()
-            return r.json().get("elements", [])
+            elements = r.json().get("elements", [])
+            cache[key] = {"elements": elements, "at": datetime.now(timezone.utc).isoformat()}
+            _save_cache("map", cache)
+            return elements
         except (requests.RequestException, ValueError) as e:
             last = e
     raise RuntimeError(f"The map service did not answer ({str(last)[:80]}). Try again in a few minutes.")
@@ -64,50 +117,91 @@ def website_of(element):
     return tags.get("website") or tags.get("contact:website") or tags.get("url") or ""
 
 
+def _best(addresses):
+    addresses = [e for e in dict.fromkeys(addresses) if not any(x in e.lower() for x in ("example", "sentry", "wixpress"))]
+    addresses.sort(key=lambda e: next((i for i, p in enumerate(PREFERRED) if e.lower().startswith(p)), 99))
+    return addresses[0] if addresses else ""
+
+
 def email_on_site(website):
-    """Reads the home page and the contact page (robots.txt first) and returns the best address, if any."""
+    """Reads the home page first. The contact pages are read only if the home page has no address."""
     if not website.startswith("http"):
         website = "https://" + website
     base = website.rstrip("/")
-    found = []
     for path in ("", "/contact", "/contact-us"):
         url = base + path
         if not jb.allowed_by_robots(url):
             continue
-        time.sleep(2)
         try:
-            r = _get(url, timeout=20)
-            if r.ok:
-                found += contacts.find(r.text)
+            r = _polite_get(url)
         except requests.RequestException:
             continue
-    found = [e for e in dict.fromkeys(found) if not any(x in e.lower() for x in ("example", "sentry", "wixpress"))]
-    found.sort(key=lambda e: next((i for i, p in enumerate(PREFERRED) if e.lower().startswith(p)), 99))
-    return found[0] if found else ""
+        if r.ok:
+            found = contacts.find(r.text) + contacts.decode_cfemail(r.text)
+            if found:
+                return _best(found)
+    return ""
 
 
-def search(location, categories=None, limit=25):
+def search(location, categories=None, limit=25, workers=8):
     categories = categories or DEFAULT_CATEGORIES
+    os.makedirs(BATCH_DIR, exist_ok=True)
     bbox = geocode(location)
-    items = []
-    for el in organisations(bbox, categories)[:limit * 3]:
+    elements = organisations(bbox, categories)
+    candidates = []
+    for el in elements:
         name = el.get("tags", {}).get("name", "").strip()
         site = website_of(el)
-        if not name or not site or len(items) >= limit:
-            continue
-        email = email_on_site(site)
-        if email:
-            items.append({"id": uuid.uuid4().hex[:8], "name": name, "website": site, "email": email,
-                          "category": el.get("tags", {}).get("amenity") or el.get("tags", {}).get("office", ""),
-                          "status": "found", "sent_at": ""})
+        if name and site and len(candidates) < limit * 3:
+            candidates.append((name, site, el))
     batch = {"id": uuid.uuid4().hex[:8], "location": location, "categories": categories,
-             "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "items": items,
-             "note": "" if items else "No organisations with a published contact address were found here."}
-    os.makedirs(BATCH_DIR, exist_ok=True)
-    json.dump(batch, open(os.path.join(BATCH_DIR, batch["id"] + ".json"), "w", encoding="utf-8"),
-              indent=1, ensure_ascii=False)
-    print(f"{len(items)} organisations with a contact address in {location}.")
+             "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "items": [],
+             "status": "running", "progress": {"done": 0, "total": len(candidates)}, "note": ""}
+    path = os.path.join(BATCH_DIR, batch["id"] + ".json")
+
+    def save():
+        json.dump(batch, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+    save()
+    site_cache = _load_cache("site")
+    to_check, cached_hits = [], 0
+    for name, site, el in candidates:
+        host = urlsplit(site if site.startswith("http") else "https://" + site).netloc.lower()
+        entry = site_cache.get(host)
+        if _fresh(entry, "site"):
+            cached_hits += 1
+            batch["progress"]["done"] += 1
+            if entry.get("email") and len(batch["items"]) < limit:
+                batch["items"].append(_item(name, site, el, entry["email"]))
+        else:
+            to_check.append((name, site, el, host))
+    save()
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {pool.submit(email_on_site, site): (name, site, el, host) for name, site, el, host in to_check}
+        for fut in as_completed(futures):
+            name, site, el, host = futures[fut]
+            try:
+                email = fut.result()
+            except Exception:
+                email = ""
+            site_cache[host] = {"email": email, "at": datetime.now(timezone.utc).isoformat()}
+            batch["progress"]["done"] += 1
+            if email and len(batch["items"]) < limit:
+                batch["items"].append(_item(name, site, el, email))
+            save()
+    _save_cache("site", site_cache)
+    batch["status"] = "done"
+    batch["note"] = "" if batch["items"] else "No organisations with a published contact address were found here."
+    save()
+    print(f"{len(batch['items'])} organisations with a contact address in {location} "
+          f"({cached_hits} websites remembered from before).")
     return batch
+
+
+def _item(name, site, el, email):
+    return {"id": uuid.uuid4().hex[:8], "name": name, "website": site, "email": email,
+            "category": el.get("tags", {}).get("amenity") or el.get("tags", {}).get("office", ""),
+            "status": "found", "sent_at": ""}
 
 
 def approve(batch_id, item_ids):

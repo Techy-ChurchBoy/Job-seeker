@@ -127,6 +127,13 @@ def put(path, data):
               (path, data, sha(data)))
 
 
+def list_under(prefix):
+    """Every saved file under a folder (for example one user's outreach batches)."""
+    c = conn()
+    return {p[len(prefix):]: bytes(v) for p, v in c.execute(
+        "select path, content from bot_files where path like %s", (prefix + "%",))}
+
+
 def get(path):
     c = conn()
     row = c.execute("select content from bot_files where path = %s", (path,)).fetchone()

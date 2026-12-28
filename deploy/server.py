@@ -155,6 +155,20 @@ class Handler(BaseHTTPRequestHandler):
             if not user or (user != "owner" and not consented(user)):
                 return self._send(401, {"error": "Sign in first."})
             return self._send(200, [{"kind": k, "file_id": f, "label": l or ""} for k, f, l in auth.get_documents(user)])
+        if path == "/api/outreach/batches":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            files = store.list_under(store.prefix_for(user) + "outreach/")
+            batches = []
+            for rel, raw in files.items():
+                if rel.endswith(".json") and rel != "sent_log.json" and not rel.endswith("_cache.json"):
+                    try:
+                        batches.append(json.loads(raw))
+                    except ValueError:
+                        continue
+            batches.sort(key=lambda b: b.get("created", ""), reverse=True)
+            return self._send(200, batches[:20])
         if path == "/api/cv":
             user = who(self)
             if not user or (user != "owner" and not consented(user)):
