@@ -591,34 +591,6 @@ function docPost(body) {
     body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
     .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
 }
-document.getElementById('docPick').addEventListener('click', async () => {
-  const msg = document.getElementById('docMsg');
-  msg.textContent = 'Opening Google Drive...';
-  const t = await fetch('/api/drive/token', { cache: 'no-store' }).then(r => r.ok ? r.json() : null);
-  if (!t) { msg.textContent = 'Connect Google Drive first.'; return; }
-  const kind = document.getElementById('docKind').value;
-  const load = () => {
-    gapi.load('picker', () => {
-      const picker = new google.picker.PickerBuilder()
-        .addView(google.picker.ViewId.DOCS).setOAuthToken(t.access_token)
-        .setDeveloperKey(t.api_key).setAppId(t.app_id)
-        .setCallback(data => {
-          if (data.action !== google.picker.Action.PICKED) return;
-          const f = data.docs[0];
-          docPost({ kind: kind, file_id: f.id, label: f.name }).then(r => {
-            msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
-            loadDocs();
-          });
-        }).build();
-      picker.setVisible(true);
-    });
-  };
-  if (window.gapi) { load(); return; }
-  const sc = document.createElement('script');
-  sc.src = 'https://apis.google.com/js/api.js';
-  sc.onload = load;
-  document.head.append(sc);
-});
 
 /* ---- voice interview: the browser speaks and listens; the server decides what is said ---- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
