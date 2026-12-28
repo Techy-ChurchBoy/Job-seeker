@@ -20,7 +20,7 @@ CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
               "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
               "interview.py", "outstanding.py", "companies.json", "companies_to_find.json", "requirements.txt",
-              "dashboard", "assets", "fonts"]
+              "dashboard"]
 
 HANDLERS = {
     "pipeline": (["bash", "deploy/run_pipeline.sh"], None),
