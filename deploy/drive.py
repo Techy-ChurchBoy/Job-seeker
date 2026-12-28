@@ -28,7 +28,7 @@ def fetch_documents(user_id, folder):
                                      headers={"Authorization": f"Bearer {token}"})
         with urllib.request.urlopen(req, timeout=60) as r:
             data = r.read()
-        name = f"documents/{NAMES.get(kind, kind)}.pdf"
+        name = f"documents/{NAMES.get(kind, kind)}.pdf"  # uploads are always PDF
         open(os.path.join(folder, name), "wb").write(data)
         index[kind] = name
         count += 1

@@ -285,17 +285,19 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p class="muted" id="setList"></p>
   </div>
   <h2>My documents</h2>
-  <p class="muted">Your CV and certificates stay in your own Google Drive. The bot reads only the files you choose, and only when it needs them.</p>
+  <p class="muted">Upload your CV and certificates as PDF. They are saved in your own Google Drive, in the JobBot folder. The bot attaches only what each posting asks for.</p>
   <div class="clay">
     <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
-    <div class="sub">Document type</div>
+    <div class="sub">What is this document?</div>
     <select id="docKind" class="field" style="width:100%">
       <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
       <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
       <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
       <option value="transcript">Official transcript</option><option value="other">Other</option>
     </select>
-    <p><button class="btn" id="docPick" type="button">Choose a file from my Drive</button></p>
+    <div class="sub">PDF file (up to 5 MB)</div>
+    <input id="docFile" type="file" accept="application/pdf" style="width:100%">
+    <p><button class="btn" id="docUpload" type="button">Upload to my Drive</button></p>
     <p class="muted" id="docMsg"></p>
     <div id="docList"></div>
   </div>
@@ -519,6 +521,21 @@ function loadDocs() {
     });
   });
 }
+document.getElementById('docUpload').addEventListener('click', async () => {
+  const msg = document.getElementById('docMsg');
+  const file = document.getElementById('docFile').files[0];
+  if (!file) { msg.textContent = 'Choose a PDF first.'; return; }
+  if (file.size > 5 * 1024 * 1024) { msg.textContent = 'That file is over 5 MB. Please make it smaller.'; return; }
+  msg.textContent = 'Uploading...';
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  let bin = ''; for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  const r = await fetch('/api/documents/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password: savedPassword(), kind: document.getElementById('docKind').value,
+                           filename: file.name, data: btoa(bin) }) });
+  const d = await r.json().catch(() => ({}));
+  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+  if (r.ok) { document.getElementById('docFile').value = ''; loadDocs(); }
+});
 function docPost(body) {
   return fetch('/api/documents', { method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })

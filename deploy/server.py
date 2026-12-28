@@ -4,7 +4,7 @@ Web server for the dashboard and its actions. Every request is tied to a user:
   * the owner's password (x-dashboard-password), for the owner's own dashboard.
 Each user sees only their own feed, settings and jobs. Standard library HTTP server plus the sign-in module.
 """
-import hmac, json, os, sys
+import hmac, json, os, re, sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from http.cookies import SimpleCookie
 from urllib.parse import urlparse, parse_qs
@@ -63,6 +63,14 @@ def persist(user_id, rel, data):
         full = os.path.join(ROOT, rel)
         os.makedirs(os.path.dirname(full), exist_ok=True)
         open(full, "wb").write(data)
+
+
+def _drop_drive_file(user, kind):
+    import drive_store
+    fid = next((f for k, f, _ in auth.get_documents(user) if k == kind), None)
+    refresh = usersecrets._refresh_token(user) if fid else None
+    if fid and refresh:
+        drive_store.delete_file(auth.drive_access_token(refresh), fid)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -206,13 +214,19 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 return self._send(502, {"error": "Could not reach Google Drive. Try again."})
             return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
+        if path == "/api/documents/upload":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._upload(user, body)
         if path == "/api/documents":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
                 return self._send(401, {"error": "Sign in first."})
             if body.get("remove"):
+                _drop_drive_file(user, str(body["remove"]))
                 auth.remove_document(user, str(body["remove"]))
-                return self._send(200, {"message": "Removed. The file itself stays in your Drive."})
+                return self._send(200, {"message": "Removed from the bot and from your Drive."})
             kind = str(body.get("kind", ""))
             file_id = str(body.get("file_id", ""))
             if kind not in ("cv", "nin", "wassce", "leaving", "nysc", "oau_result", "transcript", "other") or not file_id:
@@ -283,6 +297,41 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, {"error": str(e)})
         except RuntimeError as e:
             return self._send(503, {"error": str(e)})
+
+    def _upload(self, user, body):
+        import base64, binascii, drive_store
+        kinds = ("cv", "nin", "wassce", "leaving", "nysc", "oau_result", "transcript", "other")
+        kind = str(body.get("kind", ""))
+        if kind not in kinds:
+            return self._send(400, {"error": "Choose what the document is."})
+        try:
+            data = base64.b64decode(str(body.get("data", "")), validate=True)
+        except (binascii.Error, ValueError):
+            return self._send(400, {"error": "The file could not be read. Try again."})
+        if len(data) > 5 * 1024 * 1024:
+            return self._send(400, {"error": "That file is over 5 MB. Please make it smaller."})
+        if not data.startswith(b"%PDF"):
+            return self._send(400, {"error": "Please upload a PDF. Save photos or Word files as PDF first."})
+        if not os.getenv("MASTER_KEY") and user != "owner":
+            return self._send(500, {"error": "The server is not set up to store documents yet."})
+        try:
+            refresh = usersecrets._refresh_token(user)
+            if not refresh:
+                return self._send(400, {"error": "Connect Google Drive first, so your documents can be saved there."})
+            token = auth.drive_access_token(refresh)
+            folder_id, _ = auth.get_store_ids(user)
+            folder_id = drive_store.ensure_folder(token, folder_id)
+            old = next((fid for k, fid, _ in auth.get_documents(user) if k == kind), None)
+            name = f"{kind}-" + re.sub(r"[^A-Za-z0-9._-]+", "_", str(body.get("filename", "document.pdf")))[:80]
+            file_id = drive_store.save_file(token, folder_id, None, name, data)
+            if old:
+                drive_store.delete_file(token, old)
+            auth.set_document(user, kind, file_id, name)
+            _, settings_file = auth.get_store_ids(user)
+            auth.set_store_ids(user, folder_id, settings_file)
+        except OSError:
+            return self._send(502, {"error": "Could not reach Google Drive. Try again."})
+        return self._send(200, {"message": "Saved to your Google Drive. The bot uses it from your next job search."})
 
     def _action(self, user, body):
         action = body.get("action")
