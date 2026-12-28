@@ -1,6 +1,6 @@
 // Offline shell only. Job data and the password-checked API are never cached.
 const CACHE = "job-search-shell-v1";
-const SHELL = ["/", "/index.html", "/apply.html", "/manifest.json", "/icons/icon-192.png", "/icons/icon-512.png"];
+const SHELL = ["/", "/index.html", "/manifest.json", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));

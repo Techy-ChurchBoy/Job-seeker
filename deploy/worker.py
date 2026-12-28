@@ -18,10 +18,9 @@ WORK = os.path.join(ROOT, "work")
 CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py", "generic_apply.py",
               "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
-              "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "manual.py", "locate.py",
-              "outreach_send.py", "resend.py", "skills_report.py", "tracker.py", "handled.py", "notify_run.py",
-              "board_notify.py", "companies.json", "companies_to_find.json", "requirements.txt", "dashboard",
-              "assets", "fonts"]
+              "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
+              "interview.py", "outstanding.py", "companies.json", "companies_to_find.json", "requirements.txt",
+              "dashboard", "assets", "fonts"]
 
 HANDLERS = {
     "pipeline": (["bash", "deploy/run_pipeline.sh"], None),

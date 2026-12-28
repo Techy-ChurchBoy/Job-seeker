@@ -81,7 +81,6 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <button class="tab" data-tab="interview">Interview</button>
     <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
     <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
-    <button class="tab" data-tab="outreach">Outreach</button>
     <button class="tab" data-tab="history">History</button>
     <button class="tab" data-tab="runs">Runs</button>
     <button class="tab" data-tab="settings">Settings</button>
@@ -107,7 +106,6 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p><button class="btn" id="pauseBtn" type="button">Pause the bot</button></p>
     <p class="muted" id="pauseMsg"></p>
   </div>
-  <p><a class="btn" href="apply.html">Apply to a job manually</a></p>
   <h2>Overview</h2>
   <div id="stats" class="grid"></div>
   <div class="clay">
@@ -199,23 +197,6 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <div id="alerts"></div>
 </section>
 
-<section class="page" id="page-outreach">
-  <h2>Location outreach</h2>
-  <div class="clay">
-    <p class="muted">Type a town or area. The bot finds organisations there, writes an open application for each, and waits for your approval. Up to 20 emails a day.</p>
-    <input id="locName" class="field" type="text" name="town-search" placeholder="Town or area, e.g. Ibadan" autocomplete="off" autocapitalize="words" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
-    <input id="locCats" class="field" type="text" name="org-kinds" placeholder="Kinds of organisation (optional)" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
-    <button class="btn" id="locSearch" type="button">Find organisations</button>
-    <p class="muted" id="locMsg"></p>
-  </div>
-  <h2>Resend an application</h2>
-  <div class="clay">
-    <input id="resendUrl" class="field" type="url" placeholder="Job link to resend">
-    <button class="btn" id="resendBtn" type="button">Resend this application</button>
-  </div>
-  <h2>Batches</h2>
-  <div id="batches"></div>
-</section>
 
 <section class="page" id="page-history">
   <h2>History</h2>
@@ -353,7 +334,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'jobs', 'drafts', 'sent', 'replies', 'outreach', 'history', 'runs', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'jobs', 'sent', 'replies', 'history', 'runs', 'settings'];
 function showTab(name) {
   if (!TABS.includes(name)) name = 'overview';
   TABS.forEach(t => {
@@ -907,66 +888,13 @@ function renderHistory(f) {
   });
 }
 
-/* ---------- outreach ---------- */
-function locMessage(text) { document.getElementById('locMsg').textContent = text; }
+/* ---------- requests to the server ---------- */
 async function outreachPost(body) {
   const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   if (res.status === 401) { sessionStorage.removeItem('dashboardPassword'); location.reload(); }
   const d = await res.json().catch(() => ({}));
   return { ok: res.ok, d };
 }
-document.getElementById('locSearch').addEventListener('click', async () => {
-  const password = savedPassword();
-  const location = document.getElementById('locName').value.trim();
-  if (!password) return locMessage('Enter the password first.');
-  if (!location) return locMessage('Enter a town or area.');
-  locMessage('Starting the search...');
-  const r = await outreachPost({ password, action: 'search', location, categories: document.getElementById('locCats').value });
-  locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
-});
-document.getElementById('resendBtn').addEventListener('click', async () => {
-  const password = savedPassword();
-  const url = document.getElementById('resendUrl').value.trim();
-  if (!password) return locMessage('Enter the password first.');
-  if (!url) return locMessage('Paste the job link.');
-  if (!confirm('Resend this application now, with the documents the posting asks for?')) return;
-  locMessage('Resending...');
-  const r = await outreachPost({ password, action: 'resend', url });
-  locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
-});
-function renderBatches(list) {
-  const box = document.getElementById('batches'); box.replaceChildren();
-  if (!list || !list.length) { box.append(note('No batches yet. Enter a town or area above.')); return; }
-  list.forEach(b => {
-    const c = card();
-    c.append(el('b', null, b.location + ' \u00b7 ' + b.items.length + ' organisations'),
-             el('div', 'muted', 'Created ' + (b.created || '') + (b.categories ? ' \u00b7 ' + b.categories : '')));
-    const form = el('div');
-    b.items.forEach(i => {
-      const row = el('div'); row.style.cssText = 'display:flex;gap:10px;align-items:flex-start;margin:12px 0';
-      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = i.id; cb.disabled = i.status !== 'pending';
-      cb.style.marginTop = '4px';
-      const txt = el('div');
-      txt.append(el('b', null, i.org), el('div', 'muted', [i.kind, i.email, i.status !== 'pending' ? i.status : ''].filter(Boolean).join(' \u00b7 ')));
-      if (i.letter) { const d = el('details'); d.append(el('summary', null, 'Read the letter'), el('pre', null, i.letter)); txt.append(d); }
-      row.append(cb, txt); form.append(row);
-    });
-    const btn = el('button', 'btn', 'Send the ticked organisations');
-    btn.type = 'button';
-    btn.addEventListener('click', async () => {
-      const ids = [...form.querySelectorAll('input[type=checkbox]:checked')].map(x => x.value);
-      const password = savedPassword();
-      if (!ids.length) return locMessage('Tick at least one organisation.');
-      if (!password) return locMessage('Enter the password first.');
-      if (!confirm('Send ' + ids.length + ' application emails now? Up to 20 can go out per day.')) return;
-      locMessage('Sending...');
-      const r = await outreachPost({ password, action: 'send', batch: b.file, ids });
-      locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
-    });
-    c.append(form, btn); box.append(c);
-  });
-}
-
 /* ---------- form submission switch ---------- */
 function setMode(auto) {
   document.getElementById('modeText').textContent = auto ? 'Automatic submission is ON' : 'Review only: nothing is submitted for you';
@@ -1059,7 +987,6 @@ function showFeed(feed) {
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);
-    renderBatches(f.batches);
     setBadge('badgeJobs', (f.jobs || []).filter(j => j.recent).length);
   document.getElementById('lock').hidden = true;
   document.querySelector('header').hidden = false;
