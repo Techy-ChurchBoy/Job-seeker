@@ -212,20 +212,19 @@ def build_usage():
 
 
 def load_batches():
+    """Outreach batches from the outreach folder, newest first. The sent log is not a batch."""
+    import glob
     out = []
-    for path in sorted(glob.glob("outreach/*.json"), reverse=True):
+    for path in glob.glob("outreach/*.json"):
+        if path.endswith("sent_log.json"):
+            continue
         try:
             b = json.load(open(path, encoding="utf-8"))
-        except ValueError:
+        except (ValueError, OSError):
             continue
-        out.append({"file": os.path.basename(path), "location": b.get("location", ""),
-                    "categories": b.get("categories", ""), "created": b.get("created", ""),
-                    "items": [{"id": i.get("id"), "org": i.get("org"), "kind": i.get("kind"),
-                               "email": i.get("email"), "website": i.get("website"),
-                               "letter": i.get("letter"), "status": i.get("status")}
-                              for i in b.get("items", [])]})
-    return out
-
+        if isinstance(b, dict) and "items" in b:
+            out.append(b)
+    return sorted(out, key=lambda b: b.get("created", ""), reverse=True)
 
 def recent(stamp):
     """True if an ISO timestamp is within the last RECENT_DAYS."""

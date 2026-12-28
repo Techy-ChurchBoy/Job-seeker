@@ -17,5 +17,10 @@ def add(message_id, info):
     json.dump(data, open(PATH, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 
+def already_sent(address):
+    """True if an application or outreach email has already gone to this address."""
+    return any((info.get("email") or "").lower() == (address or "").lower() for info in load().values())
+
+
 def load():
     return json.load(open(PATH, encoding="utf-8")) if os.path.exists(PATH) else {}

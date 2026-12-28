@@ -219,6 +219,11 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 return self._send(502, {"error": "Could not reach Google Drive. Try again."})
             return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
+        if path == "/api/outreach/approve":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._outreach_approve(user, body)
         if path in ("/api/cv/add", "/api/cv/accept", "/api/cv/decline", "/api/cv/build", "/api/cv/tailor"):
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
@@ -307,6 +312,23 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, {"error": str(e)})
         except RuntimeError as e:
             return self._send(503, {"error": str(e)})
+
+    def _outreach_approve(self, user, body):
+        import outreach as ot
+        batch_id = str(body.get("batch", ""))
+        ids = [str(x) for x in body.get("ids", [])]
+        if not batch_id.isalnum() or not ids:
+            return self._send(400, {"error": "Tick at least one organisation first."})
+        raw = store.get(store.prefix_for(user) + f"outreach/{batch_id}.json")
+        if raw is None:
+            return self._send(404, {"error": "That search was not found."})
+        batch = json.loads(raw)
+        for it in batch["items"]:
+            if it["id"] in ids and it["status"] == "found":
+                it["status"] = "approved"
+        persist(user, f"outreach/{batch_id}.json", json.dumps(batch, indent=1, ensure_ascii=False).encode("utf-8"))
+        n = sum(1 for it in batch["items"] if it["status"] == "approved")
+        return self._send(200, {"message": f"{n} approved. They are sent in the next send (up to 20 a day)."})
 
     def _cv(self, user, path, body):
         import cvmaster
@@ -404,6 +426,16 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(400, {"error": str(e)})
             persist(user, "keywords.json", json.dumps(clean, indent=1, ensure_ascii=False).encode("utf-8"))
             return self._send(200, {"message": "Keywords saved. The next job search uses them."})
+        if action == "outreach_search":
+            location = str(body.get("location", "")).strip()
+            if not 2 <= len(location) <= 80:
+                return self._send(400, {"error": "Write the town or area to search."})
+            jq.enqueue("outreach", {"action": "search", "location": location,
+                                    "categories": str(body.get("categories", ""))[:200]}, user_id=user)
+            return self._send(200, {"message": "Searching. The results appear on the Outreach page in a few minutes."})
+        if action == "outreach_send":
+            jq.enqueue("outreach", {"action": "send"}, user_id=user)
+            return self._send(200, {"message": "Sending your approved organisations (up to 20 a day)."})
         if action == "suggest":
             jq.enqueue("suggest", {}, user_id=user)
             return self._send(200, {"message": "Working out suggestions. They appear in about a minute."})

@@ -19,7 +19,7 @@ CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py",
               "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
               "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
-              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "companies.json", "companies_to_find.json", "requirements.txt",
+              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "outreach.py", "paused.py", "companies.json", "companies_to_find.json", "requirements.txt",
               "dashboard"]
 
 HANDLERS = {
@@ -28,6 +28,8 @@ HANDLERS = {
     "boards": (["python3", "-u", "board_finder.py"], None),
     "suggest": (["python3", "-u", "suggest.py"], None),
     "cv": (["python3", "-u", "cv_job.py"], lambda p: {"CV_JOB": json.dumps(p)}),
+    "outreach": (["bash", "-lc", "python3 -u outreach.py; rc=$?; python3 -u dashboard.py; exit $rc"],
+                 lambda p: {"OUTREACH_JOB": json.dumps(p)}),
     "interview": (["bash", "-lc", "python3 -u interview.py; rc=$?; python3 -u dashboard.py; exit $rc"],
                   lambda p: {"INTERVIEW_JOB": __import__("json").dumps(p)}),
 }

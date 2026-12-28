@@ -82,6 +82,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
       <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
       <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
       <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
+      <button class="tab" data-tab="outreach">Outreach</button>
     </div>
     <div class="subgroup" data-group="practice">
       <button class="tab" data-tab="interview">Interview</button>
@@ -178,6 +179,21 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   </div>
   <div class="sub">Your sessions</div>
   <div id="ivSessions"></div>
+</section>
+
+<section class="page" id="page-outreach">
+  <h2>Outreach</h2>
+  <p class="muted">Find organisations in a town or area that publish a contact address, and send them an open application. Nothing is sent until you tick and approve it. At most 20 are sent a day.</p>
+  <div class="clay">
+    <div class="sub">Town or area</div>
+    <input id="olocation" class="field" placeholder="For example: Ibadan" style="width:100%">
+    <div class="sub">Kinds of organisation (optional, comma separated)</div>
+    <input id="ocategories" class="field" placeholder="banks, accountants, insurance" style="width:100%">
+    <p><button class="btn" id="osearch" type="button">Search this area</button></p>
+    <p class="muted" id="omsg"></p>
+    <p><button class="btn" id="osend" type="button">Send approved (up to 20 a day)</button></p>
+  </div>
+  <div id="obatches"></div>
 </section>
 
 <section class="page" id="page-jobs">
@@ -374,7 +390,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
 function groupOf(tab) {
   const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
   return b ? b.closest('.subgroup').dataset.group : 'home';
@@ -711,6 +727,50 @@ document.getElementById('cvAdd').addEventListener('click', () => {
   const item = document.getElementById('cvItem').value.trim();
   cvPost('/api/cv/add', { section: document.getElementById('cvSection').value, item: item }).then(r => {
     cvMsg(r); if (r.ok) { document.getElementById('cvItem').value = ''; renderCv(r.d.cv); }
+  });
+});
+
+function renderOutreach(f) {
+  const box = document.getElementById('obatches'); box.replaceChildren();
+  const list = f.batches || [];
+  if (!list.length) { box.append(note('No searches yet.')); return; }
+  list.forEach(b => {
+    const c = card();
+    c.append(el('b', null, b.location + ' · ' + (b.created || '').replace('T', ' ')));
+    if (b.note) c.append(el('div', 'muted', b.note));
+    const form = el('div');
+    (b.items || []).forEach(it => {
+      const row = el('label'); row.style.display = 'block'; row.style.marginTop = '6px';
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = it.id;
+      cb.disabled = it.status !== 'found';
+      row.append(cb, ' ' + it.name + ' · ' + it.email + (it.status === 'found' ? '' : ' · ' + it.status));
+      form.append(row);
+    });
+    if ((b.items || []).some(it => it.status === 'found')) {
+      const go = el('button', 'btn', 'Approve ticked'); go.type = 'button'; go.style.marginTop = '8px';
+      go.addEventListener('click', async () => {
+        const ids = [...form.querySelectorAll('input:checked')].map(i => i.value);
+        const msg = document.getElementById('omsg');
+        if (!ids.length) { msg.textContent = 'Tick at least one organisation.'; return; }
+        const r = await fetch('/api/outreach/approve', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: savedPassword(), batch: b.id, ids: ids }) });
+        const d = await r.json().catch(() => ({}));
+        msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+      });
+      c.append(form, go);
+    } else { c.append(form); }
+    box.append(c);
+  });
+}
+document.getElementById('osearch').addEventListener('click', () => {
+  outreachPost({ action: 'outreach_search', location: document.getElementById('olocation').value.trim(),
+                 categories: document.getElementById('ocategories').value }).then(r => {
+    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+});
+document.getElementById('osend').addEventListener('click', () => {
+  outreachPost({ action: 'outreach_send' }).then(r => {
+    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
   });
 });
 
@@ -1055,6 +1115,7 @@ function showFeed(feed) {
     const f = feed || {};
     renderOverview(f, feed);
     renderJobs(f);
+    renderOutreach(f);
     renderDrafts(f);
     renderSent(f);
     renderTracker(f);
