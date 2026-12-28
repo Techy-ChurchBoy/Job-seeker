@@ -4,16 +4,16 @@
 <meta name="robots" content="noindex">
 <title>Job search</title>
 <style>
-:root{--ink:#FFFBF1;--paper:#000;--soft:rgba(255,251,241,.6)}
+:root{--ink:#000;--paper:#FFFBF1;--soft:rgba(0,0,0,.55)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.45}
-header{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 16px 8px;box-shadow:0 6px 12px rgba(255,251,241,.06)}
+header{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 16px 8px;box-shadow:0 6px 12px rgba(0,0,0,.06)}
 h1{font-size:22px;margin:0 0 6px;letter-spacing:-.3px}
 nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:var(--paper);color:var(--ink);box-shadow:5px 5px 10px rgba(255,251,241,.09),-5px -5px 10px #141414;cursor:pointer}
-.tab.on{color:var(--paper);background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 8px rgba(255,251,241,.25)}
-.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;font-size:12px;background:#FFFBF1;color:#000;text-align:center}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:var(--paper);color:var(--ink);box-shadow:5px 5px 10px rgba(0,0,0,.09),-5px -5px 10px #fff;cursor:pointer}
+.tab.on{color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 8px rgba(0,0,0,.25)}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;font-size:12px;background:#000;color:var(--paper);text-align:center}
 main{padding:16px}
 section.page{display:none}
 section.page.on{display:block}
@@ -21,36 +21,23 @@ h2{font-size:17px;margin:18px 0 10px}
 h2:first-child{margin-top:0}
 .muted{color:var(--soft);font-size:13px}
 a{color:var(--ink);font-weight:600}
-.neu{background:var(--paper);border-radius:22px;padding:16px;box-shadow:9px 9px 18px rgba(255,251,241,.10),-9px -9px 18px #141414}
-.clay{background:var(--paper);border-radius:28px;padding:14px 16px;margin-bottom:12px;box-shadow:inset 0 -7px 0 rgba(255,251,241,.06),8px 10px 22px rgba(255,251,241,.12)}
+.neu{background:var(--paper);border-radius:22px;padding:16px;box-shadow:9px 9px 18px rgba(0,0,0,.10),-9px -9px 18px #fff}
+.clay{background:var(--paper);border-radius:28px;padding:14px 16px;margin-bottom:12px;box-shadow:inset 0 -7px 0 rgba(0,0,0,.06),8px 10px 22px rgba(0,0,0,.12)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .stat b{display:block;font-size:26px;margin-top:4px}
-.pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--paper);background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 8px rgba(255,251,241,.25)}
-.pill.off{background:linear-gradient(#8a8a8a,#555)}
-.track{height:12px;border-radius:99px;background:var(--paper);box-shadow:inset 3px 3px 6px rgba(255,251,241,.14),inset -3px -3px 6px #141414;overflow:hidden;margin:8px 0}
-.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#FFFBF1,#bdb9ad)}
-.tag{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--paper);box-shadow:inset 2px 2px 4px rgba(255,251,241,.12),inset -2px -2px 4px #141414}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 8px rgba(0,0,0,.25)}
+.pill.off{background:linear-gradient(#555,#222)}
+.track{height:12px;border-radius:99px;background:var(--paper);box-shadow:inset 3px 3px 6px rgba(0,0,0,.14),inset -3px -3px 6px #fff;overflow:hidden;margin:8px 0}
+.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#000,#3a3a3a)}
+.tag{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--paper);box-shadow:inset 2px 2px 4px rgba(0,0,0,.12),inset -2px -2px 4px #fff}
 .score{font-size:22px;font-weight:700}
 .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
-pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:14px;border-radius:18px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(255,251,241,.10),inset -5px -5px 10px #141414}
-.btn{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:14px;color:var(--paper);border:0;font-size:15px;font-weight:600;background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 10px rgba(255,251,241,.25);cursor:pointer}
-.field{width:100%;padding:12px;border:0;border-radius:14px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(255,251,241,.10),inset -5px -5px 10px #141414;font-size:16px;margin-top:10px;font-family:inherit}
+pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:14px;border-radius:18px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff}
+.btn{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:14px;color:var(--paper);border:0;font-size:15px;font-weight:600;background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 10px rgba(0,0,0,.25);cursor:pointer}
+.field{width:100%;padding:12px;border:0;border-radius:14px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff;font-size:16px;margin-top:10px;font-family:inherit}
 .sub{margin:18px 0 8px;font-size:14px;color:var(--soft);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
 
-/* Shadows that show on black: a dark drop shadow plus a soft cream glow, and a fine edge */
-.neu,.clay{background:#0c0c0c;border:1px solid rgba(255,251,241,.14);
-  box-shadow:0 12px 30px rgba(0,0,0,.9),0 0 0 1px rgba(255,251,241,.04),0 0 26px rgba(255,251,241,.10)}
-.tab{box-shadow:0 6px 16px rgba(0,0,0,.9),0 0 14px rgba(255,251,241,.14)}
-.tab.on{box-shadow:0 6px 18px rgba(0,0,0,.9),0 0 22px rgba(255,251,241,.30)}
-.btn{box-shadow:0 8px 18px rgba(0,0,0,.9),0 0 18px rgba(255,251,241,.28)}
-.pill{box-shadow:0 6px 14px rgba(0,0,0,.9),0 0 14px rgba(255,251,241,.25)}
-.badge{box-shadow:0 0 10px rgba(255,251,241,.35)}
-.track{border:1px solid rgba(255,251,241,.16);box-shadow:inset 0 2px 6px rgba(0,0,0,.9)}
-.fill{box-shadow:0 0 12px rgba(255,251,241,.35)}
-.tag{border:1px solid rgba(255,251,241,.16);box-shadow:0 2px 6px rgba(0,0,0,.8)}
-pre{border:1px solid rgba(255,251,241,.12);box-shadow:inset 0 2px 8px rgba(0,0,0,.9)}
-input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:inset 0 2px 6px rgba(0,0,0,.9),0 0 12px rgba(255,251,241,.08)!important}
-.toggle{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;padding:8px 0;border-bottom:1px solid rgba(255,251,241,.14);margin-bottom:10px}
+.toggle{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.14);margin-bottom:10px}
 .toggle::after{content:"\25BE";font-size:14px;opacity:.7;transition:transform .2s}
 .toggle.open::after{transform:rotate(180deg)}
 @media (min-width:601px){.toggle{cursor:default;border-bottom:none;padding:0;margin-bottom:12px}.toggle::after{display:none}}
@@ -65,6 +52,10 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
 .rn-title{font-weight:600}.rn-meta{color:var(--soft);font-size:13px}
 .rn-tag{display:inline-block;font-size:12px;border:1px solid #ffb020;color:#ffb020;border-radius:999px;padding:2px 8px;margin-left:6px}
 .rn-msg-err{color:#ff7070;font-weight:600}
+#tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
+#subnav{padding:0 0 12px}
+#subnav .subgroup{display:none;gap:8px;overflow-x:auto;flex-wrap:nowrap}
+#subnav .subgroup.on{display:flex}
 </style><link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -75,15 +66,38 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
 <header>
   <h1>Job search</h1>
   <nav id="tabs">
-    <button class="tab" data-tab="overview">Overview</button>
-    <button class="tab" data-tab="jobs">Jobs<span class="badge" id="badgeJobs" hidden></span></button>
-    <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
-    <button class="tab" data-tab="interview">Interview</button>
-    <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
-    <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
-    <button class="tab" data-tab="history">History</button>
-    <button class="tab" data-tab="runs">Runs</button>
-    <button class="tab" data-tab="settings">Settings</button>
+    <button class="tab gtab" data-group="home">Home</button>
+    <button class="tab gtab" data-group="jobs">Jobs</button>
+    <button class="tab gtab" data-group="practice">Practice</button>
+    <button class="tab gtab" data-group="cv">CV & documents</button>
+    <button class="tab gtab" data-group="account">Account</button>
+    <button class="tab gtab" data-group="activity">Activity</button>
+  </nav>
+  <nav id="subnav">
+    <div class="subgroup" data-group="home">
+      <button class="tab" data-tab="overview">Overview</button>
+    </div>
+    <div class="subgroup" data-group="jobs">
+      <button class="tab" data-tab="jobs">Jobs<span class="badge" id="jobsBadge" hidden></span></button>
+      <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
+      <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
+      <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
+    </div>
+    <div class="subgroup" data-group="practice">
+      <button class="tab" data-tab="interview">Interview</button>
+    </div>
+    <div class="subgroup" data-group="cv">
+      <button class="tab" data-tab="cv">My CV</button>
+      <button class="tab" data-tab="documents">Documents</button>
+    </div>
+    <div class="subgroup" data-group="account">
+      <button class="tab" data-tab="keywords">Keywords</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </div>
+    <div class="subgroup" data-group="activity">
+      <button class="tab" data-tab="history">History</button>
+      <button class="tab" data-tab="runs">Runs</button>
+    </div>
   </nav>
 </header>
 <section id="lock" hidden style="padding:24px;max-width:420px;margin:40px auto">
@@ -242,16 +256,7 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <h2 id="rnResultsTitle" hidden>Results</h2>
   <div id="rnResults"></div>
 </section>
-<section class="page" id="page-settings">
-  <h2>Form submission</h2>
-  <div class="clay">
-    <div class="row"><b id="modeText">Checking...</b><button class="btn" id="modeBtn" type="button" disabled>...</button></div>
-    <p class="muted">Review only: the bot fills Greenhouse forms and sends you a screenshot, and you submit. Automatic: the bot submits them itself.</p>
-    <p class="muted" id="modeMsg"></p>
-  </div>
-  <h2>Usage</h2>
-  <p class="muted" id="usageNote"></p>
-  <div id="usage"></div>
+<section class="page" id="page-keywords">
   <h2>Search keywords</h2>
   <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
   <div class="clay">
@@ -267,23 +272,9 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
   <p><button class="btn" id="suggestBtn" type="button">Suggest keywords from my CV and industries</button></p>
   <div class="sub">Suggestions (nothing is used until you add it)</div>
   <div id="suggestions"></div>
-  <h2>My settings</h2>
-  <p class="muted">Stored encrypted. Used only for your own jobs. Values are never shown again after saving.</p>
-  <div class="clay">
-    <div class="sub">Setting</div>
-    <select id="setName" class="field" style="width:100%">
-      <option value="GMAIL_ADDRESS">Gmail address (applications are sent from it)</option>
-      <option value="GMAIL_APP_PASSWORD">Gmail app password</option>
-      <option value="GEMINI_API_KEY">Your AI key (optional)</option>
-      <option value="CANDIDATE_NAME">Your full name</option>
-      <option value="CANDIDATE_PHONE">Your phone number</option>
-    </select>
-    <div class="sub">Value</div>
-    <input id="setValue" class="field" type="password" autocomplete="off" style="width:100%">
-    <p><button class="btn" id="setSave" type="button">Save setting</button></p>
-    <p class="muted" id="setMsg"></p>
-    <p class="muted" id="setList"></p>
-  </div>
+</section>
+
+<section class="page" id="page-cv">
   <h2>My CV</h2>
   <p class="muted">Your master CV. The bot only adds what you tell it, or what is already written in your uploaded CV. Skill gaps shown for a job never change this.</p>
   <div class="clay">
@@ -299,6 +290,9 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <p class="muted" id="cvMsg"></p>
     <div id="cvView"></div>
   </div>
+</section>
+
+<section class="page" id="page-documents">
   <h2>My documents</h2>
   <p class="muted">Upload your CV and certificates as PDF. They are saved in your own Google Drive, in the JobBot folder. The bot attaches only what each posting asks for.</p>
   <div class="clay">
@@ -322,6 +316,35 @@ input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:i
     <input id="delConfirm" class="field" placeholder="Type DELETE" style="width:100%">
     <p><button class="btn" id="delBtn" type="button">Delete my account</button></p>
     <p class="muted" id="delMsg"></p>
+  </div>
+</section>
+
+<section class="page" id="page-settings">
+  <h2>Form submission</h2>
+  <div class="clay">
+    <div class="row"><b id="modeText">Checking...</b><button class="btn" id="modeBtn" type="button" disabled>...</button></div>
+    <p class="muted">Review only: the bot fills Greenhouse forms and sends you a screenshot, and you submit. Automatic: the bot submits them itself.</p>
+    <p class="muted" id="modeMsg"></p>
+  </div>
+  <h2>Usage</h2>
+  <p class="muted" id="usageNote"></p>
+  <div id="usage"></div>
+  <h2>My settings</h2>
+  <p class="muted">Stored encrypted. Used only for your own jobs. Values are never shown again after saving.</p>
+  <div class="clay">
+    <div class="sub">Setting</div>
+    <select id="setName" class="field" style="width:100%">
+      <option value="GMAIL_ADDRESS">Gmail address (applications are sent from it)</option>
+      <option value="GMAIL_APP_PASSWORD">Gmail app password</option>
+      <option value="GEMINI_API_KEY">Your AI key (optional)</option>
+      <option value="CANDIDATE_NAME">Your full name</option>
+      <option value="CANDIDATE_PHONE">Your phone number</option>
+    </select>
+    <div class="sub">Value</div>
+    <input id="setValue" class="field" type="password" autocomplete="off" style="width:100%">
+    <p><button class="btn" id="setSave" type="button">Save setting</button></p>
+    <p class="muted" id="setMsg"></p>
+    <p class="muted" id="setList"></p>
   </div>
   <h2>Technical log</h2>
   <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
@@ -351,9 +374,18 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'jobs', 'sent', 'replies', 'history', 'runs', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
+function groupOf(tab) {
+  const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
+  return b ? b.closest('.subgroup').dataset.group : 'home';
+}
+function showGroup(g) {
+  document.querySelectorAll('.subgroup').forEach(x => x.classList.toggle('on', x.dataset.group === g));
+  document.querySelectorAll('.gtab').forEach(x => x.classList.toggle('on', x.dataset.group === g));
+}
 function showTab(name) {
   if (!TABS.includes(name)) name = 'overview';
+  showGroup(groupOf(name));
   TABS.forEach(t => {
     document.getElementById('page-' + t).classList.toggle('on', t === name);
     document.querySelector('.tab[data-tab="' + t + '"]').classList.toggle('on', t === name);
@@ -361,7 +393,10 @@ function showTab(name) {
   window.scrollTo(0, 0);
   if (name === 'runs') rnStart();
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+document.querySelectorAll('.gtab').forEach(b => b.addEventListener('click', () => {
+  location.hash = document.querySelector('.subgroup[data-group="' + b.dataset.group + '"] .tab').dataset.tab;
+}));
+document.querySelectorAll('.subgroup .tab').forEach(b => b.addEventListener('click', () => {
   location.hash = b.dataset.tab;
 }));
 window.addEventListener('hashchange', () => showTab(location.hash.slice(1)));
@@ -1062,7 +1097,7 @@ function showFeed(feed) {
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);
-    setBadge('badgeJobs', (f.jobs || []).filter(j => j.recent).length);
+    setBadge('jobsBadge', (f.jobs || []).filter(j => j.recent).length);
   document.getElementById('lock').hidden = true;
   document.querySelector('header').hidden = false;
   document.querySelector('main').hidden = false;
