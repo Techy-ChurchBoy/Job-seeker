@@ -33,7 +33,8 @@ def cookies(handler):
     return {k: m.value for k, m in jar.items()}
 
 
-OPEN_ACCESS = os.getenv("OPEN_ACCESS", "").strip().lower() == "true"
+# Open access is OFF in the code. The login is required. The environment setting is ignored on purpose.
+OPEN_ACCESS = False
 # While open access is on, these actions stay off: they can send email from the owner's Gmail.
 OPEN_BLOCKED = {"outreach_send", "retry", "run"}
 
