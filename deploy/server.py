@@ -33,8 +33,20 @@ def cookies(handler):
     return {k: m.value for k, m in jar.items()}
 
 
+OPEN_ACCESS = os.getenv("OPEN_ACCESS", "").strip().lower() == "true"
+# While open access is on, these actions stay off: they can send email from the owner's Gmail.
+OPEN_BLOCKED = {"outreach_send", "retry", "run"}
+
+
+def open_access():
+    return OPEN_ACCESS
+
+
 def who(handler, password=None):
-    """The user making the request, or None. Owner password counts as the owner."""
+    """The user making the request, or None. Owner password counts as the owner.
+    With OPEN_ACCESS=true there is no login: every request is the owner's."""
+    if OPEN_ACCESS:
+        return "owner"
     if password is not None and ok_password(password):
         return "owner"
     token = cookies(handler).get(auth.COOKIE)
@@ -184,7 +196,7 @@ class Handler(BaseHTTPRequestHandler):
                 names = usersecrets.saved_names(user) if os.getenv("MASTER_KEY") else []
             except OSError:
                 names = []
-            return self._send(200, {"owner": user == "owner", "email": row[1] if row else "",
+            return self._send(200, {"owner": user == "owner", "open_access": OPEN_ACCESS, "email": row[1] if row else "",
                                     "consented": bool(row and row[3]), "paused": bool(row and row[2]),
                                     "settings_set": names, "prefix": prefix})
         if path == "/api/feed":
@@ -416,6 +428,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def _action(self, user, body):
         action = body.get("action")
+        if OPEN_ACCESS and action in OPEN_BLOCKED:
+            return self._send(403, {"error": "Turned off while open access is on, because it sends email. Turn open access off to use it."})
         if action == "pause":
             paused = body.get("state") != "running"
             c = auth.conn()

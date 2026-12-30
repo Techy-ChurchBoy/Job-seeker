@@ -101,6 +101,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     </div>
   </nav>
 </header>
+<div id="openBanner" hidden style="background:#b00000;color:#fff;padding:8px 12px;text-align:center;font-weight:bold">Open access is on: no login. Anyone with this link can see your data.</div>
 <section id="lock" hidden style="padding:24px;max-width:420px;margin:40px auto">
   <div class="clay">
     <h2>Dashboard</h2>
@@ -1282,6 +1283,9 @@ document.getElementById('rnRun').addEventListener('click', async () => {
 (function start() {
   document.querySelector('header').hidden = true;
   document.querySelector('main').hidden = true;
+  fetch('/api/me', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(me => {
+    if (me && me.open_access) document.getElementById('openBanner').hidden = false;
+  });
   const saved = sessionStorage.getItem('dashboardPassword') || '';
   loadFeed(saved).then(feed => { if (feed) showFeed(feed); else document.getElementById('lock').hidden = false; });
 })();
