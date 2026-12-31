@@ -10,7 +10,7 @@ from http.cookies import SimpleCookie
 from urllib.parse import urlparse, parse_qs
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DASH = os.path.join(ROOT, "dashboard")
+DASH = os.path.join(ROOT, "dashboard-new")
 sys.path.insert(0, os.path.join(ROOT, "deploy"))
 import auth
 import store

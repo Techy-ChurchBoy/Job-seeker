@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Before you start</title>
+<style>body{font-family:system-ui,sans-serif;background:#000;color:#FFFBF1;margin:0;padding:24px;line-height:1.5}
+.box{max-width:640px;margin:0 auto;border:1px solid rgba(255,251,241,.2);border-radius:12px;padding:20px}
+button{background:#FFFBF1;color:#000;border:0;border-radius:10px;padding:12px 18px;font-size:16px}
+li{margin:6px 0}</style></head><body><div class="box">
+<h1>Before you start</h1>
+<p>This service searches job boards for you, drafts applications, and can send them from your email address, only when you approve them.</p>
+<ul>
+<li>It reads your profile, CV and the job postings you choose to search for.</li>
+<li>Your settings, such as your email app password and AI key, are stored encrypted, and used only for your jobs.</li>
+<li>Your CV and certificates stay in your own files. You can delete your account and all its data at any time from Settings.</li>
+<li>AI features send your text to an AI provider to produce results for you.</li>
+</ul>
+<p><small>Draft terms. The full privacy policy and terms will be published before the service opens to the public.</small></p>
+<form method="post" action="/auth/consent" onsubmit="this.action='/auth/consent'">
+<p><label><input type="checkbox" required> I have read this and I agree.</label></p>
+<button type="submit">Continue</button></form>
+</div></body></html>

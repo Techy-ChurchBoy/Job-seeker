@@ -4,16 +4,16 @@
 <meta name="robots" content="noindex">
 <title>Job search</title>
 <style>
-:root{--ink:#000;--paper:#FFFBF1;--soft:rgba(0,0,0,.55)}
+:root{--ink:#FFFBF1;--paper:#000;--soft:rgba(255,251,241,.6)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.45}
-header{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 16px 8px;box-shadow:0 6px 12px rgba(0,0,0,.06)}
+header{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 16px 8px;box-shadow:0 6px 12px rgba(255,251,241,.06)}
 h1{font-size:22px;margin:0 0 6px;letter-spacing:-.3px}
 nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:var(--paper);color:var(--ink);box-shadow:5px 5px 10px rgba(0,0,0,.09),-5px -5px 10px #fff;cursor:pointer}
-.tab.on{color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 8px rgba(0,0,0,.25)}
-.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;font-size:12px;background:#000;color:var(--paper);text-align:center}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:var(--paper);color:var(--ink);box-shadow:5px 5px 10px rgba(255,251,241,.09),-5px -5px 10px #141414;cursor:pointer}
+.tab.on{color:var(--paper);background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 8px rgba(255,251,241,.25)}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;font-size:12px;background:#FFFBF1;color:#000;text-align:center}
 main{padding:16px}
 section.page{display:none}
 section.page.on{display:block}
@@ -21,23 +21,36 @@ h2{font-size:17px;margin:18px 0 10px}
 h2:first-child{margin-top:0}
 .muted{color:var(--soft);font-size:13px}
 a{color:var(--ink);font-weight:600}
-.neu{background:var(--paper);border-radius:22px;padding:16px;box-shadow:9px 9px 18px rgba(0,0,0,.10),-9px -9px 18px #fff}
-.clay{background:var(--paper);border-radius:28px;padding:14px 16px;margin-bottom:12px;box-shadow:inset 0 -7px 0 rgba(0,0,0,.06),8px 10px 22px rgba(0,0,0,.12)}
+.neu{background:var(--paper);border-radius:22px;padding:16px;box-shadow:9px 9px 18px rgba(255,251,241,.10),-9px -9px 18px #141414}
+.clay{background:var(--paper);border-radius:28px;padding:14px 16px;margin-bottom:12px;box-shadow:inset 0 -7px 0 rgba(255,251,241,.06),8px 10px 22px rgba(255,251,241,.12)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .stat b{display:block;font-size:26px;margin-top:4px}
-.pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 8px rgba(0,0,0,.25)}
-.pill.off{background:linear-gradient(#555,#222)}
-.track{height:12px;border-radius:99px;background:var(--paper);box-shadow:inset 3px 3px 6px rgba(0,0,0,.14),inset -3px -3px 6px #fff;overflow:hidden;margin:8px 0}
-.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#000,#3a3a3a)}
-.tag{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--paper);box-shadow:inset 2px 2px 4px rgba(0,0,0,.12),inset -2px -2px 4px #fff}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--paper);background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 8px rgba(255,251,241,.25)}
+.pill.off{background:linear-gradient(#8a8a8a,#555)}
+.track{height:12px;border-radius:99px;background:var(--paper);box-shadow:inset 3px 3px 6px rgba(255,251,241,.14),inset -3px -3px 6px #141414;overflow:hidden;margin:8px 0}
+.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#FFFBF1,#bdb9ad)}
+.tag{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--paper);box-shadow:inset 2px 2px 4px rgba(255,251,241,.12),inset -2px -2px 4px #141414}
 .score{font-size:22px;font-weight:700}
 .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
-pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:14px;border-radius:18px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff}
-.btn{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:14px;color:var(--paper);border:0;font-size:15px;font-weight:600;background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 10px rgba(0,0,0,.25);cursor:pointer}
-.field{width:100%;padding:12px;border:0;border-radius:14px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff;font-size:16px;margin-top:10px;font-family:inherit}
+pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:14px;border-radius:18px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(255,251,241,.10),inset -5px -5px 10px #141414}
+.btn{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:14px;color:var(--paper);border:0;font-size:15px;font-weight:600;background:linear-gradient(#FFFBF1,#d8d4c8);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 10px rgba(255,251,241,.25);cursor:pointer}
+.field{width:100%;padding:12px;border:0;border-radius:14px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(255,251,241,.10),inset -5px -5px 10px #141414;font-size:16px;margin-top:10px;font-family:inherit}
 .sub{margin:18px 0 8px;font-size:14px;color:var(--soft);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
 
-.toggle{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.14);margin-bottom:10px}
+/* Shadows that show on black: a dark drop shadow plus a soft cream glow, and a fine edge */
+.neu,.clay{background:#0c0c0c;border:1px solid rgba(255,251,241,.14);
+  box-shadow:0 12px 30px rgba(0,0,0,.9),0 0 0 1px rgba(255,251,241,.04),0 0 26px rgba(255,251,241,.10)}
+.tab{box-shadow:0 6px 16px rgba(0,0,0,.9),0 0 14px rgba(255,251,241,.14)}
+.tab.on{box-shadow:0 6px 18px rgba(0,0,0,.9),0 0 22px rgba(255,251,241,.30)}
+.btn{box-shadow:0 8px 18px rgba(0,0,0,.9),0 0 18px rgba(255,251,241,.28)}
+.pill{box-shadow:0 6px 14px rgba(0,0,0,.9),0 0 14px rgba(255,251,241,.25)}
+.badge{box-shadow:0 0 10px rgba(255,251,241,.35)}
+.track{border:1px solid rgba(255,251,241,.16);box-shadow:inset 0 2px 6px rgba(0,0,0,.9)}
+.fill{box-shadow:0 0 12px rgba(255,251,241,.35)}
+.tag{border:1px solid rgba(255,251,241,.16);box-shadow:0 2px 6px rgba(0,0,0,.8)}
+pre{border:1px solid rgba(255,251,241,.12);box-shadow:inset 0 2px 8px rgba(0,0,0,.9)}
+input.field,.field{border:1px solid rgba(255,251,241,.22)!important;box-shadow:inset 0 2px 6px rgba(0,0,0,.9),0 0 12px rgba(255,251,241,.08)!important}
+.toggle{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;padding:8px 0;border-bottom:1px solid rgba(255,251,241,.14);margin-bottom:10px}
 .toggle::after{content:"\25BE";font-size:14px;opacity:.7;transition:transform .2s}
 .toggle.open::after{transform:rotate(180deg)}
 @media (min-width:601px){.toggle{cursor:default;border-bottom:none;padding:0;margin-bottom:12px}.toggle::after{display:none}}
@@ -52,10 +65,6 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
 .rn-title{font-weight:600}.rn-meta{color:var(--soft);font-size:13px}
 .rn-tag{display:inline-block;font-size:12px;border:1px solid #ffb020;color:#ffb020;border-radius:999px;padding:2px 8px;margin-left:6px}
 .rn-msg-err{color:#ff7070;font-weight:600}
-#tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
-#subnav{padding:0 0 12px}
-#subnav .subgroup{display:none;gap:8px;overflow-x:auto;flex-wrap:nowrap}
-#subnav .subgroup.on{display:flex}
 </style><link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -66,42 +75,18 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
 <header>
   <h1>Job search</h1>
   <nav id="tabs">
-    <button class="tab gtab" data-group="home">Home</button>
-    <button class="tab gtab" data-group="jobs">Jobs</button>
-    <button class="tab gtab" data-group="practice">Practice</button>
-    <button class="tab gtab" data-group="cv">CV & documents</button>
-    <button class="tab gtab" data-group="account">Account</button>
-    <button class="tab gtab" data-group="activity">Activity</button>
-  </nav>
-  <nav id="subnav">
-    <div class="subgroup" data-group="home">
-      <button class="tab" data-tab="overview">Overview</button>
-    </div>
-    <div class="subgroup" data-group="jobs">
-      <button class="tab" data-tab="jobs">Jobs<span class="badge" id="jobsBadge" hidden></span></button>
-      <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
-      <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
-      <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
-      <button class="tab" data-tab="outreach">Outreach</button>
-    </div>
-    <div class="subgroup" data-group="practice">
-      <button class="tab" data-tab="interview">Interview</button>
-    </div>
-    <div class="subgroup" data-group="cv">
-      <button class="tab" data-tab="cv">My CV</button>
-      <button class="tab" data-tab="documents">Documents</button>
-    </div>
-    <div class="subgroup" data-group="account">
-      <button class="tab" data-tab="keywords">Keywords</button>
-      <button class="tab" data-tab="settings">Settings</button>
-    </div>
-    <div class="subgroup" data-group="activity">
-      <button class="tab" data-tab="history">History</button>
-      <button class="tab" data-tab="runs">Runs</button>
-    </div>
+    <button class="tab" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="jobs">Jobs<span class="badge" id="badgeJobs" hidden></span></button>
+    <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
+    <button class="tab" data-tab="interview">Interview</button>
+    <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
+    <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
+    <button class="tab" data-tab="outreach">Outreach</button>
+    <button class="tab" data-tab="history">History</button>
+    <button class="tab" data-tab="runs">Runs</button>
+    <button class="tab" data-tab="settings">Settings</button>
   </nav>
 </header>
-<div id="openBanner" hidden style="background:#b00000;color:#fff;padding:8px 12px;text-align:center;font-weight:bold">Open access is on: no login. Anyone with this link can see your data.</div>
 <section id="lock" hidden style="padding:24px;max-width:420px;margin:40px auto">
   <div class="clay">
     <h2>Dashboard</h2>
@@ -122,6 +107,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     <p><button class="btn" id="pauseBtn" type="button">Pause the bot</button></p>
     <p class="muted" id="pauseMsg"></p>
   </div>
+  <p><a class="btn" href="apply.html">Apply to a job manually</a></p>
   <h2>Overview</h2>
   <div id="stats" class="grid"></div>
   <div class="clay">
@@ -182,21 +168,6 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <div id="ivSessions"></div>
 </section>
 
-<section class="page" id="page-outreach">
-  <h2>Outreach</h2>
-  <p class="muted">Find organisations in a town or area that publish a contact address, and send them an open application. Nothing is sent until you tick and approve it. At most 20 are sent a day.</p>
-  <div class="clay">
-    <div class="sub">Town or area</div>
-    <input id="olocation" class="field" placeholder="For example: Ibadan" style="width:100%">
-    <div class="sub">Kinds of organisation (optional, comma separated)</div>
-    <input id="ocategories" class="field" placeholder="banks, accountants, insurance" style="width:100%">
-    <p><button class="btn" id="osearch" type="button">Search this area</button></p>
-    <p class="muted" id="omsg"></p>
-    <p><button class="btn" id="osend" type="button">Send approved (up to 20 a day)</button></p>
-  </div>
-  <div id="obatches"></div>
-</section>
-
 <section class="page" id="page-jobs">
   <h2>Jobs</h2>
   <p class="muted" id="jobcount"></p>
@@ -228,6 +199,23 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <div id="alerts"></div>
 </section>
 
+<section class="page" id="page-outreach">
+  <h2>Location outreach</h2>
+  <div class="clay">
+    <p class="muted">Type a town or area. The bot finds organisations there, writes an open application for each, and waits for your approval. Up to 20 emails a day.</p>
+    <input id="locName" class="field" type="text" name="town-search" placeholder="Town or area, e.g. Ibadan" autocomplete="off" autocapitalize="words" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
+    <input id="locCats" class="field" type="text" name="org-kinds" placeholder="Kinds of organisation (optional)" autocomplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other">
+    <button class="btn" id="locSearch" type="button">Find organisations</button>
+    <p class="muted" id="locMsg"></p>
+  </div>
+  <h2>Resend an application</h2>
+  <div class="clay">
+    <input id="resendUrl" class="field" type="url" placeholder="Job link to resend">
+    <button class="btn" id="resendBtn" type="button">Resend this application</button>
+  </div>
+  <h2>Batches</h2>
+  <div id="batches"></div>
+</section>
 
 <section class="page" id="page-history">
   <h2>History</h2>
@@ -273,7 +261,16 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <h2 id="rnResultsTitle" hidden>Results</h2>
   <div id="rnResults"></div>
 </section>
-<section class="page" id="page-keywords">
+<section class="page" id="page-settings">
+  <h2>Form submission</h2>
+  <div class="clay">
+    <div class="row"><b id="modeText">Checking...</b><button class="btn" id="modeBtn" type="button" disabled>...</button></div>
+    <p class="muted">Review only: the bot fills Greenhouse forms and sends you a screenshot, and you submit. Automatic: the bot submits them itself.</p>
+    <p class="muted" id="modeMsg"></p>
+  </div>
+  <h2>Usage</h2>
+  <p class="muted" id="usageNote"></p>
+  <div id="usage"></div>
   <h2>Search keywords</h2>
   <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
   <div class="clay">
@@ -289,63 +286,6 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <p><button class="btn" id="suggestBtn" type="button">Suggest keywords from my CV and industries</button></p>
   <div class="sub">Suggestions (nothing is used until you add it)</div>
   <div id="suggestions"></div>
-</section>
-
-<section class="page" id="page-cv">
-  <h2>My CV</h2>
-  <p class="muted">Your master CV. The bot only adds what you tell it, or what is already written in your uploaded CV. Skill gaps shown for a job never change this.</p>
-  <div class="clay">
-    <p><button class="btn" id="cvBuild" type="button">Build my CV from my uploaded CV</button></p>
-    <div class="sub">Suggestions for you to accept or decline</div>
-    <div id="cvProposals"></div>
-    <div class="sub">Add something you have done or learned</div>
-    <select id="cvSection" class="field" style="width:100%">
-      <option value="skills">Skill</option><option value="certificates">Certificate</option><option value="projects">Project</option>
-    </select>
-    <input id="cvItem" class="field" placeholder="For example: Power BI dashboards" style="width:100%">
-    <p><button class="btn" id="cvAdd" type="button">Add to my CV</button></p>
-    <p class="muted" id="cvMsg"></p>
-    <div id="cvView"></div>
-  </div>
-</section>
-
-<section class="page" id="page-documents">
-  <h2>My documents</h2>
-  <p class="muted">Upload your CV and certificates as PDF. They are saved in your own Google Drive, in the JobBot folder. The bot attaches only what each posting asks for.</p>
-  <div class="clay">
-    <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
-    <div class="sub">What is this document?</div>
-    <select id="docKind" class="field" style="width:100%">
-      <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
-      <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
-      <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
-      <option value="transcript">Official transcript</option><option value="other">Other</option>
-    </select>
-    <div class="sub">PDF file (up to 5 MB)</div>
-    <input id="docFile" type="file" accept="application/pdf" style="width:100%">
-    <p><button class="btn" id="docUpload" type="button">Upload to my Drive</button></p>
-    <p class="muted" id="docMsg"></p>
-    <div id="docList"></div>
-  </div>
-  <div class="clay">
-    <div class="sub">Delete my account</div>
-    <p class="muted">Removes your account, settings, files and queued jobs. This cannot be undone.</p>
-    <input id="delConfirm" class="field" placeholder="Type DELETE" style="width:100%">
-    <p><button class="btn" id="delBtn" type="button">Delete my account</button></p>
-    <p class="muted" id="delMsg"></p>
-  </div>
-</section>
-
-<section class="page" id="page-settings">
-  <h2>Form submission</h2>
-  <div class="clay">
-    <div class="row"><b id="modeText">Checking...</b><button class="btn" id="modeBtn" type="button" disabled>...</button></div>
-    <p class="muted">Review only: the bot fills Greenhouse forms and sends you a screenshot, and you submit. Automatic: the bot submits them itself.</p>
-    <p class="muted" id="modeMsg"></p>
-  </div>
-  <h2>Usage</h2>
-  <p class="muted" id="usageNote"></p>
-  <div id="usage"></div>
   <h2>My settings</h2>
   <p class="muted">Stored encrypted. Used only for your own jobs. Values are never shown again after saving.</p>
   <div class="clay">
@@ -362,6 +302,28 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     <p><button class="btn" id="setSave" type="button">Save setting</button></p>
     <p class="muted" id="setMsg"></p>
     <p class="muted" id="setList"></p>
+  </div>
+  <h2>My documents</h2>
+  <p class="muted">Your CV and certificates stay in your own Google Drive. The bot reads only the files you choose, and only when it needs them.</p>
+  <div class="clay">
+    <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
+    <div class="sub">Document type</div>
+    <select id="docKind" class="field" style="width:100%">
+      <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
+      <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
+      <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
+      <option value="transcript">Official transcript</option><option value="other">Other</option>
+    </select>
+    <p><button class="btn" id="docPick" type="button">Choose a file from my Drive</button></p>
+    <p class="muted" id="docMsg"></p>
+    <div id="docList"></div>
+  </div>
+  <div class="clay">
+    <div class="sub">Delete my account</div>
+    <p class="muted">Removes your account, settings, files and queued jobs. This cannot be undone.</p>
+    <input id="delConfirm" class="field" placeholder="Type DELETE" style="width:100%">
+    <p><button class="btn" id="delBtn" type="button">Delete my account</button></p>
+    <p class="muted" id="delMsg"></p>
   </div>
   <h2>Technical log</h2>
   <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
@@ -391,18 +353,9 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'outreach', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
-function groupOf(tab) {
-  const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
-  return b ? b.closest('.subgroup').dataset.group : 'home';
-}
-function showGroup(g) {
-  document.querySelectorAll('.subgroup').forEach(x => x.classList.toggle('on', x.dataset.group === g));
-  document.querySelectorAll('.gtab').forEach(x => x.classList.toggle('on', x.dataset.group === g));
-}
+const TABS = ['overview', 'jobs', 'drafts', 'sent', 'replies', 'outreach', 'history', 'runs', 'settings'];
 function showTab(name) {
   if (!TABS.includes(name)) name = 'overview';
-  showGroup(groupOf(name));
   TABS.forEach(t => {
     document.getElementById('page-' + t).classList.toggle('on', t === name);
     document.querySelector('.tab[data-tab="' + t + '"]').classList.toggle('on', t === name);
@@ -410,10 +363,7 @@ function showTab(name) {
   window.scrollTo(0, 0);
   if (name === 'runs') rnStart();
 }
-document.querySelectorAll('.gtab').forEach(b => b.addEventListener('click', () => {
-  location.hash = document.querySelector('.subgroup[data-group="' + b.dataset.group + '"] .tab').dataset.tab;
-}));
-document.querySelectorAll('.subgroup .tab').forEach(b => b.addEventListener('click', () => {
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
   location.hash = b.dataset.tab;
 }));
 window.addEventListener('hashchange', () => showTab(location.hash.slice(1)));
@@ -588,26 +538,39 @@ function loadDocs() {
     });
   });
 }
-document.getElementById('docUpload').addEventListener('click', async () => {
-  const msg = document.getElementById('docMsg');
-  const file = document.getElementById('docFile').files[0];
-  if (!file) { msg.textContent = 'Choose a PDF first.'; return; }
-  if (file.size > 5 * 1024 * 1024) { msg.textContent = 'That file is over 5 MB. Please make it smaller.'; return; }
-  msg.textContent = 'Uploading...';
-  const bytes = new Uint8Array(await file.arrayBuffer());
-  let bin = ''; for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
-  const r = await fetch('/api/documents/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ password: savedPassword(), kind: document.getElementById('docKind').value,
-                           filename: file.name, data: btoa(bin) }) });
-  const d = await r.json().catch(() => ({}));
-  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
-  if (r.ok) { document.getElementById('docFile').value = ''; loadDocs(); }
-});
 function docPost(body) {
   return fetch('/api/documents', { method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
     .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
 }
+document.getElementById('docPick').addEventListener('click', async () => {
+  const msg = document.getElementById('docMsg');
+  msg.textContent = 'Opening Google Drive...';
+  const t = await fetch('/api/drive/token', { cache: 'no-store' }).then(r => r.ok ? r.json() : null);
+  if (!t) { msg.textContent = 'Connect Google Drive first.'; return; }
+  const kind = document.getElementById('docKind').value;
+  const load = () => {
+    gapi.load('picker', () => {
+      const picker = new google.picker.PickerBuilder()
+        .addView(google.picker.ViewId.DOCS).setOAuthToken(t.access_token)
+        .setDeveloperKey(t.api_key).setAppId(t.app_id)
+        .setCallback(data => {
+          if (data.action !== google.picker.Action.PICKED) return;
+          const f = data.docs[0];
+          docPost({ kind: kind, file_id: f.id, label: f.name }).then(r => {
+            msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+            loadDocs();
+          });
+        }).build();
+      picker.setVisible(true);
+    });
+  };
+  if (window.gapi) { load(); return; }
+  const sc = document.createElement('script');
+  sc.src = 'https://apis.google.com/js/api.js';
+  sc.onload = load;
+  document.head.append(sc);
+});
 
 /* ---- voice interview: the browser speaks and listens; the server decides what is said ---- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -693,97 +656,6 @@ document.getElementById('vStart').addEventListener('click', async () => {
   vAsk(r.d.question);
 });
 document.getElementById('vSendType').addEventListener('click', () => {});
-
-function cvPost(path, body) {
-  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
-    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
-}
-function renderCv(master) {
-  const view = document.getElementById('cvView'); view.replaceChildren();
-  const props = document.getElementById('cvProposals'); props.replaceChildren();
-  (master.proposals || []).forEach(pr => {
-    const c = card();
-    c.append(el('b', null, typeof pr.item === 'string' ? pr.item : JSON.stringify(pr.item)), el('div', 'muted', pr.reason || ''));
-    const ok = el('button', 'btn', 'Accept'); ok.type = 'button'; ok.style.marginRight = '8px';
-    ok.addEventListener('click', () => cvPost('/api/cv/accept', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
-    const no = el('button', 'btn', 'Decline'); no.type = 'button';
-    no.addEventListener('click', () => cvPost('/api/cv/decline', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
-    c.append(ok, no); props.append(c);
-  });
-  if (!(master.proposals || []).length) props.append(note('No suggestions waiting.'));
-  ['skills', 'certificates', 'projects', 'experience', 'education'].forEach(k => {
-    const items = master[k] || [];
-    if (!items.length) return;
-    view.append(el('div', 'sub', k[0].toUpperCase() + k.slice(1)));
-    items.forEach(it => view.append(el('div', 'muted', typeof it === 'string' ? it : [it.role || it.name || it.qualification, it.organisation || it.issuer || it.description || ''].filter(Boolean).join(' · '))));
-  });
-}
-function cvMsg(r) { document.getElementById('cvMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.'); }
-function loadCv() {
-  fetch('/api/cv', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(m => { if (m) renderCv(m); });
-}
-document.getElementById('cvBuild').addEventListener('click', () => cvPost('/api/cv/build', {}).then(cvMsg));
-document.getElementById('cvAdd').addEventListener('click', () => {
-  const item = document.getElementById('cvItem').value.trim();
-  cvPost('/api/cv/add', { section: document.getElementById('cvSection').value, item: item }).then(r => {
-    cvMsg(r); if (r.ok) { document.getElementById('cvItem').value = ''; renderCv(r.d.cv); }
-  });
-});
-
-let obTimer = null;
-function loadOutreach(f) {
-  fetch('/api/outreach/batches', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(list => {
-    if (list) renderOutreach(f, list);
-  });
-}
-function renderOutreach(f, batchList) {
-  const box = document.getElementById('obatches'); box.replaceChildren();
-  const list = batchList || f.batches || [];
-  const running = list.some(b => b.status === 'running');
-  clearTimeout(obTimer);
-  if (running) obTimer = setTimeout(() => loadOutreach(f), 10000);
-  if (!list.length) { box.append(note('No searches yet.')); return; }
-  list.forEach(b => {
-    const c = card();
-    c.append(el('b', null, b.location + ' · ' + (b.created || '').replace('T', ' ')));
-    if (b.status === 'running') c.append(el('div', 'muted', 'Searching... checked ' + ((b.progress || {}).done || 0) + ' of ' + ((b.progress || {}).total || 0) + ' websites so far.'));
-    if (b.note) c.append(el('div', 'muted', b.note));
-    const form = el('div');
-    (b.items || []).forEach(it => {
-      const row = el('label'); row.style.display = 'block'; row.style.marginTop = '6px';
-      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = it.id;
-      cb.disabled = it.status !== 'found';
-      row.append(cb, ' ' + it.name + ' · ' + it.email + (it.status === 'found' ? '' : ' · ' + it.status));
-      form.append(row);
-    });
-    if ((b.items || []).some(it => it.status === 'found')) {
-      const go = el('button', 'btn', 'Approve ticked'); go.type = 'button'; go.style.marginTop = '8px';
-      go.addEventListener('click', async () => {
-        const ids = [...form.querySelectorAll('input:checked')].map(i => i.value);
-        const msg = document.getElementById('omsg');
-        if (!ids.length) { msg.textContent = 'Tick at least one organisation.'; return; }
-        const r = await fetch('/api/outreach/approve', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ password: savedPassword(), batch: b.id, ids: ids }) });
-        const d = await r.json().catch(() => ({}));
-        msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
-      });
-      c.append(form, go);
-    } else { c.append(form); }
-    box.append(c);
-  });
-}
-document.getElementById('osearch').addEventListener('click', () => {
-  outreachPost({ action: 'outreach_search', location: document.getElementById('olocation').value.trim(),
-                 categories: document.getElementById('ocategories').value }).then(r => {
-    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
-  });
-});
-document.getElementById('osend').addEventListener('click', () => {
-  outreachPost({ action: 'outreach_send' }).then(r => {
-    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
-  });
-});
 
 function renderPause(f) {
   const paused = !!f.paused;
@@ -964,11 +836,6 @@ function draftCard(d, handled) {
     retry.disabled = false;
   });
   c.append(retry);
-  const tailor = el('button', 'btn', 'Tailor my CV'); tailor.type = 'button'; tailor.style.marginTop = '10px'; tailor.style.marginRight = '8px';
-  tailor.addEventListener('click', () => cvPost('/api/cv/tailor', { url: d.url }).then(r => {
-    document.getElementById('dMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
-  }));
-  c.append(tailor);
   const btn = el('button', 'btn', handled ? 'Reopen' : 'Mark handled');
   btn.type = 'button'; btn.style.marginTop = '10px';
   btn.addEventListener('click', () => markDraft(d.url, handled ? 'open' : 'handled', c, btn, handled));
@@ -1040,13 +907,66 @@ function renderHistory(f) {
   });
 }
 
-/* ---------- requests to the server ---------- */
+/* ---------- outreach ---------- */
+function locMessage(text) { document.getElementById('locMsg').textContent = text; }
 async function outreachPost(body) {
   const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   if (res.status === 401) { sessionStorage.removeItem('dashboardPassword'); location.reload(); }
   const d = await res.json().catch(() => ({}));
   return { ok: res.ok, d };
 }
+document.getElementById('locSearch').addEventListener('click', async () => {
+  const password = savedPassword();
+  const location = document.getElementById('locName').value.trim();
+  if (!password) return locMessage('Enter the password first.');
+  if (!location) return locMessage('Enter a town or area.');
+  locMessage('Starting the search...');
+  const r = await outreachPost({ password, action: 'search', location, categories: document.getElementById('locCats').value });
+  locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
+});
+document.getElementById('resendBtn').addEventListener('click', async () => {
+  const password = savedPassword();
+  const url = document.getElementById('resendUrl').value.trim();
+  if (!password) return locMessage('Enter the password first.');
+  if (!url) return locMessage('Paste the job link.');
+  if (!confirm('Resend this application now, with the documents the posting asks for?')) return;
+  locMessage('Resending...');
+  const r = await outreachPost({ password, action: 'resend', url });
+  locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
+});
+function renderBatches(list) {
+  const box = document.getElementById('batches'); box.replaceChildren();
+  if (!list || !list.length) { box.append(note('No batches yet. Enter a town or area above.')); return; }
+  list.forEach(b => {
+    const c = card();
+    c.append(el('b', null, b.location + ' \u00b7 ' + b.items.length + ' organisations'),
+             el('div', 'muted', 'Created ' + (b.created || '') + (b.categories ? ' \u00b7 ' + b.categories : '')));
+    const form = el('div');
+    b.items.forEach(i => {
+      const row = el('div'); row.style.cssText = 'display:flex;gap:10px;align-items:flex-start;margin:12px 0';
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = i.id; cb.disabled = i.status !== 'pending';
+      cb.style.marginTop = '4px';
+      const txt = el('div');
+      txt.append(el('b', null, i.org), el('div', 'muted', [i.kind, i.email, i.status !== 'pending' ? i.status : ''].filter(Boolean).join(' \u00b7 ')));
+      if (i.letter) { const d = el('details'); d.append(el('summary', null, 'Read the letter'), el('pre', null, i.letter)); txt.append(d); }
+      row.append(cb, txt); form.append(row);
+    });
+    const btn = el('button', 'btn', 'Send the ticked organisations');
+    btn.type = 'button';
+    btn.addEventListener('click', async () => {
+      const ids = [...form.querySelectorAll('input[type=checkbox]:checked')].map(x => x.value);
+      const password = savedPassword();
+      if (!ids.length) return locMessage('Tick at least one organisation.');
+      if (!password) return locMessage('Enter the password first.');
+      if (!confirm('Send ' + ids.length + ' application emails now? Up to 20 can go out per day.')) return;
+      locMessage('Sending...');
+      const r = await outreachPost({ password, action: 'send', batch: b.file, ids });
+      locMessage(r.ok ? r.d.message : (r.d.error || 'Something went wrong.'));
+    });
+    c.append(form, btn); box.append(c);
+  });
+}
+
 /* ---------- form submission switch ---------- */
 function setMode(auto) {
   document.getElementById('modeText').textContent = auto ? 'Automatic submission is ON' : 'Review only: nothing is submitted for you';
@@ -1126,12 +1046,10 @@ function showFeed(feed) {
     const f = feed || {};
     renderOverview(f, feed);
     renderJobs(f);
-    loadOutreach(f);
     renderDrafts(f);
     renderSent(f);
     renderTracker(f);
     renderUsage(f);
-    loadCv();
     loadDocs();
     fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
     renderPause(f);
@@ -1141,7 +1059,8 @@ function showFeed(feed) {
     renderChecks(f);
     renderReplies(f);
     renderHistory(f);
-    setBadge('jobsBadge', (f.jobs || []).filter(j => j.recent).length);
+    renderBatches(f.batches);
+    setBadge('badgeJobs', (f.jobs || []).filter(j => j.recent).length);
   document.getElementById('lock').hidden = true;
   document.querySelector('header').hidden = false;
   document.querySelector('main').hidden = false;
@@ -1283,9 +1202,6 @@ document.getElementById('rnRun').addEventListener('click', async () => {
 (function start() {
   document.querySelector('header').hidden = true;
   document.querySelector('main').hidden = true;
-  fetch('/api/me', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(me => {
-    if (me && me.open_access) document.getElementById('openBanner').hidden = false;
-  });
   const saved = sessionStorage.getItem('dashboardPassword') || '';
   loadFeed(saved).then(feed => { if (feed) showFeed(feed); else document.getElementById('lock').hidden = false; });
 })();
