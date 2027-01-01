@@ -1,5 +1,5 @@
 """
-A job queue in the same Postgres database (Neon). Workers claim jobs with SKIP LOCKED, so several workers can
+A job queue in the same Postgres database (Supabase). Workers claim jobs with SKIP LOCKED, so several workers can
 run at once without taking the same job. Failed jobs retry with a delay, up to MAX_ATTEMPTS. A job left
 'running' by a crashed worker is taken back after STALE_MINUTES.
 

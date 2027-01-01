@@ -1,6 +1,6 @@
 # Job search service: setup
 
-This is the current version. The website is hosted on Vercel. The bot runs on Render: the dashboard server, the background worker (which also runs the scheduled searches), and Neon Postgres for state. There are no GitHub workflows and no external cron.
+This is the current version. The website is hosted on Vercel. The bot runs on Render: the dashboard server, the background worker (which also runs the scheduled searches), and Supabase Postgres for state. There are no GitHub workflows and no external cron.
 
 ## How the pieces connect
 - **Vercel** serves the dashboard pages (`dashboard-new/`). Every `/api/` and `/auth/` request is forwarded to Render by `api/proxy.js`, and cookies pass through unchanged.
@@ -10,13 +10,13 @@ This is the current version. The website is hosted on Vercel. The bot runs on Re
 ## What runs where
 - **Dashboard (web service):** `deploy/server.py`. Serves the dashboard and its actions. Users sign in with Google.
 - **Worker (background service):** `deploy/worker.py`. Runs queued jobs, one user's folder at a time. A scheduler inside it queues each active user's job search every 6 hours.
-- **Database (Neon):** holds each user's state, the job queue, and the encrypted Drive access keys.
+- **Database (Supabase):** holds each user's state, the job queue, and the encrypted Drive access keys.
 - **User settings and documents:** kept in each user's own Google Drive (an encrypted settings file, and the documents they pick).
 
 ## Settings on Render
 - `RENDER_URL` is set on Vercel, not Render: it's the Render web service address.
 - `PUBLIC_URL` on Render is the Vercel address, for example `https://roi.vercel.app`.
-- `DATABASE_URL`, from the Neon connection string (with `sslmode=require`).
+- `DATABASE_URL`, from the Supabase connection string (with `sslmode=require`; use the session pooler on port 5432).
 - `MASTER_KEY`: a Fernet key. Keep a copy somewhere safe. Without it, saved settings cannot be read.
 - `SESSION_SECRET`: a long random value (the blueprint generates it).
 - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `PUBLIC_URL` (your https address), `OWNER_EMAIL` (your Google account).
