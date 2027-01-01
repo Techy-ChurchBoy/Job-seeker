@@ -196,6 +196,12 @@ class Handler(BaseHTTPRequestHandler):
             if data is None:
                 return self._send(404, {"error": "No PDF yet for that letter."})
             return self._send(200, data, "application/pdf")
+        if path == "/api/sites":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            raw = store.get(store.prefix_for(user) + "sites.json")
+            return self._send(200, json.loads(raw) if raw else [])
         if path == "/api/prefs":
             user = who(self)
             if not user or (user != "owner" and not consented(user)):
@@ -312,6 +318,21 @@ class Handler(BaseHTTPRequestHandler):
             if not user or (user != "owner" and not consented(user)):
                 return self._send(401, {"error": "Sign in first."})
             return self._cleanup(user, body)
+        if path == "/api/sites":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            text = str(body.get("input", "")).strip()
+            if not (2 <= len(text) <= 160):
+                return self._send(400, {"error": "Paste a link or a company name."})
+            jq.enqueue("sites", {"action": "add", "input": text}, user_id=user)
+            return self._send(200, {"message": "Checking that site. It appears in your list in about a minute."})
+        if path == "/api/sites/remove":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            jq.enqueue("sites", {"action": "remove", "id": str(body.get("id", ""))[:20]}, user_id=user)
+            return self._send(200, {"message": "Removed. It disappears from your list in about a minute."})
         if path == "/api/outreach/approve":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):

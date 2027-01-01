@@ -93,6 +93,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
       <button class="tab" data-tab="documents">Documents</button>
     </div>
     <div class="subgroup" data-group="account">
+      <button class="tab" data-tab="sites">My sites</button>
       <button class="tab" data-tab="keywords">Keywords</button>
       <button class="tab" data-tab="cleanup">Clean up</button>
       <button class="tab" data-tab="preferences">Location</button>
@@ -341,6 +342,17 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   </div>
 </section>
 
+<section class="page" id="page-sites">
+  <h2>My sites</h2>
+  <p class="muted">Job sites and companies you want watched. Paste a company's job page or name the company. The bot finds its job board and watches it. Up to 20 sites. Company-name searches are limited to 5 a day.</p>
+  <div class="clay">
+    <input id="siteInput" class="field" placeholder="A link, or a company name" style="width:100%">
+    <p><button class="btn" id="siteAdd" type="button">Add site</button> <button class="btn" id="siteRefresh" type="button">Refresh list</button></p>
+    <p class="muted" id="siteMsg"></p>
+  </div>
+  <div id="siteList"></div>
+</section>
+
 <section class="page" id="page-keywords">
   <h2>Search keywords</h2>
   <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
@@ -459,7 +471,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'preferences', 'cleanup', 'keywords', 'cv', 'documents', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'preferences', 'cleanup', 'sites', 'keywords', 'cv', 'documents', 'settings'];
 function groupOf(tab) {
   const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
   return b ? b.closest('.subgroup').dataset.group : 'home';
@@ -916,6 +928,31 @@ document.querySelectorAll('.cleanBtn').forEach(b => b.addEventListener('click', 
   msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
 }));
 
+function loadSites() {
+  fetch('/api/sites', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).then(list => {
+    const box = document.getElementById('siteList'); box.replaceChildren();
+    if (!list.length) { box.append(note('No sites yet.')); return; }
+    list.forEach(s => {
+      const c = card();
+      c.append(el('b', null, s.name), el('div', 'muted', s.status + (s.system ? ' · ' + s.system : '') + ' · added ' + (s.added || '').slice(0, 10)));
+      const rm = el('button', 'btn', 'Remove'); rm.type = 'button';
+      rm.addEventListener('click', () => siteCall('/api/sites/remove', { id: s.id }));
+      c.append(rm); box.append(c);
+    });
+  });
+}
+function siteCall(path, body) {
+  const msg = document.getElementById('siteMsg');
+  msg.textContent = 'Working...';
+  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => { msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.'); }));
+}
+document.getElementById('siteAdd').addEventListener('click', () => {
+  siteCall('/api/sites', { input: document.getElementById('siteInput').value.trim() }).then(() => { document.getElementById('siteInput').value = ''; });
+});
+document.getElementById('siteRefresh').addEventListener('click', loadSites);
+
 function renderPause(f) {
   const paused = !!f.paused;
   document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
@@ -1278,6 +1315,7 @@ function showFeed(feed) {
     renderPause(f);
     renderKeywords(f);
     loadPrefs();
+    loadSites();
     renderSuggestions(f);
     renderInterview(f);
     renderChecks(f);
