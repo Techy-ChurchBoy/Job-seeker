@@ -19,7 +19,7 @@ CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py",
               "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
               "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
-              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "outreach.py", "paused.py", "manual_apply.py", "formtest.py", "companies.json", "companies_to_find.json", "requirements.txt",
+              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "outreach.py", "paused.py", "manual_apply.py", "formtest.py", "prefs.py", "companies.json", "companies_to_find.json", "requirements.txt",
               "dashboard-new"]
 
 HANDLERS = {

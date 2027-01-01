@@ -367,7 +367,7 @@ def jooble():
     key = os.getenv("JOOBLE_KEY")
     if not key:
         return
-    for loc in ["Lagos", "Abuja", "Nigeria", "Remote", "Philippines", "United Kingdom", "Canada", "United States"]:
+    for loc in __import__("prefs").search_locations():
         for kw in __import__("keywords").search_terms():
             try:
                 r = requests.post(f"https://jooble.org/api/{key}", json={"keywords": kw, "location": loc}, timeout=30)
@@ -555,6 +555,16 @@ def main():
     fresh = [j for j in jobs if not (j.get("posted") and j["posted"] < cutoff)
              and j["url"] not in seen and prefilter(j)]
     fresh.sort(key=lambda j: j.get("posted") or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+    import prefs as _prefs
+    _p = _prefs.load()
+    kept = []
+    for _j in fresh:
+        _d = _prefs.decide(_j, _p)
+        if _d == "keep":
+            kept.append(_j)
+        elif _d == "suggest":
+            _prefs.suggest(_j)
+    fresh = kept
     jobs = fresh[:MAX_TO_SCORE]
     lines.append(f"- {too_old} jobs older than {MAX_AGE_DAYS} days skipped")
     lines.append(f"- {len(jobs)} new jobs sent to scoring")

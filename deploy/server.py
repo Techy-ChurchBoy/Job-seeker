@@ -196,6 +196,14 @@ class Handler(BaseHTTPRequestHandler):
             if data is None:
                 return self._send(404, {"error": "No PDF yet for that letter."})
             return self._send(200, data, "application/pdf")
+        if path == "/api/prefs":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            raw = store.get(store.prefix_for(user) + "prefs.json")
+            sug = store.get(store.prefix_for(user) + "location_suggestions.json")
+            return self._send(200, {"prefs": json.loads(raw) if raw else {"city": "", "country": "", "modes": []},
+                                    "suggestions": json.loads(sug) if sug else []})
         if path == "/api/mode":
             user = who(self)
             if not user or (user != "owner" and not consented(user)):
@@ -262,6 +270,17 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 return self._send(502, {"error": "Could not reach Google Drive. Try again."})
             return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
+        if path == "/api/prefs":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            import prefs as _pf
+            try:
+                clean = _pf.validate(body)
+            except ValueError as e:
+                return self._send(400, {"error": str(e)})
+            persist(user, "prefs.json", json.dumps(clean, ensure_ascii=False).encode("utf-8"))
+            return self._send(200, {"message": "Preferences saved. The next job search uses them.", "prefs": clean})
         if path == "/api/mode":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):

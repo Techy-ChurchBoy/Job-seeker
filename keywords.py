@@ -42,17 +42,22 @@ def _load():
         return {}
 
 
+def _owner():
+    return os.getenv("CV_USER", "owner") in ("", "owner")
+
+
 def search_terms():
-    return _load().get("search_terms") or DEFAULT_SEARCH
+    """The owner's defaults apply to the owner only. Everyone else searches for terms from their own CV."""
+    return _load().get("search_terms") or (DEFAULT_SEARCH if _owner() else [])
 
 
 def title_words(default):
-    return _load().get("title_words") or default
+    return _load().get("title_words") or (default if _owner() else [])
 
 
 def web_queries(default):
     terms = search_terms()
-    return [f"{t} job Nigeria 2026 apply" for t in terms] or default
+    return [f"{t} job {loc} apply" for t in terms for loc in __import__("prefs").search_locations()] or (default if _owner() else [])
 
 
 def industries():
@@ -64,7 +69,7 @@ def declined():
 
 
 def opentrain_queries(default):
-    return _load().get("opentrain_queries") or DEFAULT_OPENTRAIN
+    return _load().get("opentrain_queries") or (DEFAULT_OPENTRAIN if _owner() else [])
 
 
 def _clean_list(items, limit, what):

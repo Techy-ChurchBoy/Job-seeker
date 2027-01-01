@@ -94,6 +94,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     </div>
     <div class="subgroup" data-group="account">
       <button class="tab" data-tab="keywords">Keywords</button>
+      <button class="tab" data-tab="preferences">Location</button>
       <button class="tab" data-tab="settings">Settings</button>
     </div>
     <div class="subgroup" data-group="activity">
@@ -294,6 +295,26 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <h2 id="rnResultsTitle" hidden>Results</h2>
   <div id="rnResults"></div>
 </section>
+<section class="page" id="page-preferences">
+  <h2>Location and work</h2>
+  <p class="muted">Where you want to work. Onsite and hybrid roles must be in your city. Other places in your country are listed as suggestions. Remote roles are kept wherever they are.</p>
+  <div class="clay">
+    <div class="sub">City</div>
+    <input id="prefCity" class="field" placeholder="For example: Abuja" style="width:100%">
+    <p><button class="btn" id="prefLocate" type="button">Use my location</button></p>
+    <div class="sub">Country</div>
+    <input id="prefCountry" class="field" placeholder="For example: Nigeria" style="width:100%">
+    <div class="sub">Work modes</div>
+    <label><input type="checkbox" class="prefMode" value="onsite"> Onsite</label><br>
+    <label><input type="checkbox" class="prefMode" value="hybrid"> Hybrid</label><br>
+    <label><input type="checkbox" class="prefMode" value="remote"> Remote</label>
+    <p><button class="btn" id="prefSave" type="button">Save</button></p>
+    <p class="muted" id="prefMsg"></p>
+  </div>
+  <div class="sub">Suggestions in your country (other cities)</div>
+  <div id="prefSuggest"></div>
+</section>
+
 <section class="page" id="page-keywords">
   <h2>Search keywords</h2>
   <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
@@ -412,7 +433,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'preferences', 'keywords', 'cv', 'documents', 'settings'];
 function groupOf(tab) {
   const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
   return b ? b.closest('.subgroup').dataset.group : 'home';
@@ -822,6 +843,42 @@ document.getElementById('applyTest').addEventListener('click', () => {
   });
 });
 
+function loadPrefs() {
+  fetch('/api/prefs', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    document.getElementById('prefCity').value = d.prefs.city || '';
+    document.getElementById('prefCountry').value = d.prefs.country || '';
+    document.querySelectorAll('.prefMode').forEach(c => c.checked = (d.prefs.modes || []).includes(c.value));
+    const box = document.getElementById('prefSuggest'); box.replaceChildren();
+    if (!(d.suggestions || []).length) box.append(note('No suggestions yet.'));
+    (d.suggestions || []).forEach(s => { const c = card(); c.append(el('b', null, s.title), el('div', 'muted', [s.company, s.location].filter(Boolean).join(' · ')));
+      const a = link(s.url); if (a) c.append(document.createElement('br'), a); box.append(c); });
+  });
+}
+document.getElementById('prefLocate').addEventListener('click', () => {
+  const msg = document.getElementById('prefMsg');
+  if (!navigator.geolocation) { msg.textContent = 'Your browser cannot share its location. Type your city instead.'; return; }
+  msg.textContent = 'Finding your location...';
+  navigator.geolocation.getCurrentPosition(async pos => {
+    const r = await fetch('https://nominatim.openstreetmap.org/reverse?format=json&zoom=10&lat=' + pos.coords.latitude + '&lon=' + pos.coords.longitude,
+                          { headers: { 'Accept-Language': 'en' } });
+    const d = await r.json().catch(() => ({}));
+    const a = d.address || {};
+    document.getElementById('prefCity').value = a.city || a.town || a.village || a.county || '';
+    document.getElementById('prefCountry').value = a.country || '';
+    msg.textContent = 'Location filled in. Check it and save. Only the city and country are stored.';
+  }, () => { msg.textContent = 'Location was not shared. Type your city instead.'; });
+});
+document.getElementById('prefSave').addEventListener('click', async () => {
+  const msg = document.getElementById('prefMsg');
+  const modes = [...document.querySelectorAll('.prefMode:checked')].map(c => c.value);
+  const r = await fetch('/api/prefs', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password: savedPassword(), city: document.getElementById('prefCity').value,
+                           country: document.getElementById('prefCountry').value, modes: modes }) });
+  const d = await r.json().catch(() => ({}));
+  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+});
+
 function renderPause(f) {
   const paused = !!f.paused;
   document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
@@ -1183,6 +1240,7 @@ function showFeed(feed) {
     fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
     renderPause(f);
     renderKeywords(f);
+    loadPrefs();
     renderSuggestions(f);
     renderInterview(f);
     renderChecks(f);
