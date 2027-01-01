@@ -20,7 +20,7 @@ import sentlog
 
 DAILY_CAP = 20
 UA = "jobbot-personal-job-search/1.0 (one request per run)"
-DEFAULT_CATEGORIES = ["bank", "accountant", "financial", "insurance", "consulting"]
+DEFAULT_CATEGORIES = ["bank", "financial", "insurance", "consulting"]
 BATCH_DIR = "outreach"
 SENT_LOG = os.path.join(BATCH_DIR, "sent_log.json")
 PREFERRED = ("careers", "hr", "recruit", "jobs", "info", "contact", "hello")
@@ -223,11 +223,9 @@ def _sent_today():
     return sum(1 for x in json.load(open(SENT_LOG, encoding="utf-8")) if x["at"].startswith(today))
 
 
-def _letter(name):
+def _letter(name, headline):
     return (f"Dear Hiring Team at {name},\n\n"
-            "I am a recent B.Sc. Accounting graduate with practical experience in reconciliations, records and "
-            "administrative support. I am writing to ask whether there may be an opening for someone with this "
-            "background, now or in the future.\n\n"
+            f"I am writing to ask whether there may be an opening for someone with my background: {headline}.\n\n"
             "My CV is attached. I would welcome a short conversation at your convenience.\n\n"
             "Yours sincerely,\n{FULL NAME}\n{PHONE}\n{EMAIL}")
 
@@ -246,6 +244,10 @@ def send():
         return
     name = os.getenv("CANDIDATE_NAME", "").strip()
     phone = os.getenv("CANDIDATE_PHONE", "").strip()
+    import prefs as _pf
+    headline = _pf.load().get("headline", "").strip()
+    if not headline:
+        raise RuntimeError("Add a one-line headline about yourself in Location and work, then send again.")
     cv = next((p for p in ("documents/cv.pdf", "cv/cv.pdf") if os.path.exists(p)), None)
     log = json.load(open(SENT_LOG, encoding="utf-8")) if os.path.exists(SENT_LOG) else []
     sent = 0
@@ -267,7 +269,7 @@ def send():
                 msg["Reply-To"] = gmail
                 msg["Subject"] = "Enquiry about opportunities"
                 msg["Message-ID"] = sentlog.new_message_id(gmail.split("@")[-1])
-                body = _letter(it["name"]).replace("{FULL NAME}", name).replace("{PHONE}", phone).replace("{EMAIL}", gmail)
+                body = _letter(it["name"], headline).replace("{FULL NAME}", name).replace("{PHONE}", phone).replace("{EMAIL}", gmail)
                 msg.set_content(body)
                 if cv:
                     msg.add_attachment(open(cv, "rb").read(), maintype="application", subtype="pdf",

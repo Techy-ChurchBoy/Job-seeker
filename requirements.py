@@ -7,11 +7,11 @@ import json, os
 import jobbot as jb
 
 CACHE = "requirements.json"
-DOC_KEYS = ["cv", "nin", "wassce", "nysc", "leaving", "oau_result", "transcript", "other"]
+DOC_KEYS = ["cv", "national_id", "secondary_cert", "service_cert", "school_leaving", "degree_result", "transcript", "other"]
 PROMPT = """Read this job posting and list exactly what the applicant must provide and must meet.
 Return ONLY JSON with these keys:
-- "documents": list chosen from ["cv", "nin" (any national ID, NIN or NRC), "wassce" (secondary school certificate),
-  "nysc" (NYSC certificate), "leaving" (primary school leaving certificate), "oau_result" (university result or degree
+- "documents": list chosen from ["cv", "national_id" (any national identity document), "secondary_cert" (secondary school certificate),
+  "service_cert" (a national or civic service certificate), "school_leaving" (primary school leaving certificate), "degree_result" (university result or degree
   certificate), "transcript" (official transcript), "other" (any other document, e.g. references, portfolio, licence)].
   Include only documents the posting clearly asks for. Do not guess.
 - "academic_certificates": true if the posting asks for academic certificates in general.

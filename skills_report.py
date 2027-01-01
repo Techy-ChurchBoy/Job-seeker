@@ -15,7 +15,7 @@ SENT_PATH = "skills_report_sent.json"
 EMAIL_EVERY_DAYS = 7
 
 CATEGORIES = [
-    ("Accounting and finance", ["ifrs", "gaap", "tax", "audit", "consolidat", "modell", "budget", "forecast",
+    ("Technical and finance skills", ["ifrs", "gaap", "tax", "audit", "consolidat", "modell", "budget", "forecast",
                                 "cost accounting", "inventory", "reconcil", "financial reporting", "account"]),
     ("Systems and tools", ["sap", "oracle", "netsuite", "intacct", "power bi", "tableau", "sql", "python",
                            "salesforce", "xero", "quickbooks", "dynamics", "erp", "vba", "pivot", "excel"]),
@@ -24,57 +24,20 @@ CATEGORIES = [
                                     "marketing", "client", "relationship"]),
 ]
 ADVICE = {
-    "Accounting and finance": "Practise each one on a small real task, and keep the file as proof. For example, a short IFRS note or a simple budget model.",
+    "Technical and finance skills": "Practise each one on a small real task, and keep the file as proof. Choose a small real task that shows the skill.",
     "Systems and tools": "Learn one tool at a time. Pick the one that appears most often in the jobs below, and use its free trial or training first.",
     "Certifications": "Check the blockers list before deciding. If a certification is a hard requirement, decide whether the time and cost are worth it.",
-    "Business and communication": "Show these in your CV with a real example from your NCAT role or your fellowship work. Don't claim what you haven't done.",
+    "Business and communication": "Show these in your CV with a real example from your own work. Don't claim what you haven't done.",
     "Other": "Look at the example jobs to see what they actually need, then decide whether it's worth building.",
 }
 
 
 # Providers named by hand. The bot doesn't generate web addresses; each skill also gets a search link.
-RESOURCES = {
-    "power bi": ["Microsoft Learn (free Power BI modules)", "Coursera (Power BI courses)"],
-    "sql": ["freeCodeCamp (free SQL course)", "Microsoft Learn (SQL fundamentals)"],
-    "excel": ["Microsoft Learn (free Excel training)", "Coursera (Excel courses)"],
-    "ifrs": ["IFRS Foundation (free educational material)", "ACCA (IFRS study resources)"],
-    "sap": ["openSAP (free SAP courses)", "SAP Learning Hub (paid)"],
-    "oracle": ["Oracle Learning Library (free tutorials)"],
-    "netsuite": ["Oracle NetSuite SuiteAnswers (free help articles)"],
-    "dynamics": ["Microsoft Learn (Dynamics 365 Business Central modules)"],
-    "sage intacct": ["Sage official training videos"],
-    "quickbooks": ["QuickBooks ProAdvisor training (free)"],
-    "xero": ["Xero Central (free courses)"],
-    "python": ["python.org tutorial (free)", "freeCodeCamp (Python course)"],
-    "tableau": ["Tableau free training videos"],
-    "salesforce": ["Salesforce Trailhead (free)"],
-    "acca": ["ACCA official study route"],
-    "cpa": ["AICPA official CPA exam information"],
-    "financial modell": ["Corporate Finance Institute (free articles)", "Wall Street Prep (free resources)"],
-    "forecast": ["Corporate Finance Institute (free articles)"],
-    "budget": ["Corporate Finance Institute (free articles)"],
-    "inventory": ["Coursera (supply chain and inventory courses)"],
-}
+RESOURCES = {}  # no built-in providers: each skill gets a search link
 
 
 # YouTube channels named by hand (check each is still active before relying on it).
-YOUTUBE = {
-    "power bi": ["Alex The Analyst", "Microsoft Power BI"],
-    "sql": ["freeCodeCamp.org", "Alex The Analyst"],
-    "excel": ["Leila Gharani", "Excel Campus"],
-    "ifrs": ["ACCA Global", "Corporate Finance Institute"],
-    "financial modell": ["Corporate Finance Institute", "Wall Street Prep"],
-    "budget": ["Corporate Finance Institute"],
-    "forecast": ["Corporate Finance Institute"],
-    "python": ["Corey Schafer", "Programming with Mosh"],
-    "tableau": ["Tableau"],
-    "quickbooks": ["QuickBooks"],
-    "xero": ["Xero"],
-    "oracle": ["Oracle Developers"],
-    "acca": ["ACCA Global"],
-    "cpa": ["AICPA & CIMA"],
-    "salesforce": ["Salesforce"],
-}
+YOUTUBE = {}
 
 
 def learn_line(skill):

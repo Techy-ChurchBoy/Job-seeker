@@ -10,25 +10,18 @@ from io import BytesIO
 from email.message import EmailMessage
 from pypdf import PdfReader, PdfWriter
 
-DOCS = {
-    "cv": "documents/01_CV_Bolaji_Alexander_Ifeoluwa.pdf",
-    "nin": "documents/02_NIN_Slip_NIMC.pdf",
-    "wassce": "documents/03_WASSCE_Result_2018.pdf",
-    "leaving": "documents/04_Leaving_Certificate_Foundation_Junior_School_2009.pdf",
-    "nysc": "documents/05_NYSC_Certificate_2026.pdf",
-    "oau_result": "documents/06_OAU_Result_Notification_2025.pdf",
-}
+DOCS = {k: f"documents/{k}.pdf" for k in ["cv", "national_id", "secondary_cert", "service_cert", "school_leaving", "degree_result", "transcript", "other"]}
 if os.path.exists("documents/index.json"):
     # a user's own documents, downloaded from their Drive by the worker
     DOCS = json.load(open("documents/index.json", encoding="utf-8"))
-PACK_NAME = "Bolaji_Alexander_Ifeoluwa_Application_Pack.pdf"
+PACK_NAME = "Application_Pack.pdf"
 HOLD_PATH = "needs_attention.json"
 
 NIN_WORDS = (r"\bnin\b", "national identification", "national identity number", r"\bnrc\b", "national registration")
 ACADEMIC_WORDS = ("academic certificate", "academic qualification", "certificates")
-WASSCE_WORDS = (r"\bwassce\b", r"\bwaec\b", "o-level", "o level", "secondary school certificate", "senior school certificate")
+SECONDARY_WORDS = ("secondary school certificate", "senior school certificate")
 TRANSCRIPT_WORDS = ("transcript", "statement of result")
-NYSC_WORDS = (r"\bnysc\b", "national youth service", "discharge certificate")
+SERVICE_WORDS = ("service certificate", "national service")
 LEAVING_WORDS = ("leaving certificate", "primary school certificate")
 SINGLE_WORDS = ("single document", "one document", "single pdf", "as a single")
 
@@ -53,18 +46,18 @@ def select(description, url=""):
 def _from_requirements(req, description):
     wanted = set(req.get("documents", []))
     attach, missing, notes = ["cv"], [], []
-    if "nin" in wanted:
-        attach.append("nin")
+    if "national_id" in wanted:
+        attach.append("national_id")
         if "NRC" in (description or "") or "National Registration" in (description or ""):
-            notes.append("The posting asks for an NRC. Your NIN slip has been sent instead.")
-    if req.get("academic_certificates") or "wassce" in wanted or "oau_result" in wanted:
-        attach += ["wassce", "oau_result"]
-    if "nysc" in wanted:
-        attach.append("nysc")
-    if "leaving" in wanted:
-        attach.append("leaving")
+            notes.append("The posting asks for a different national ID. Your national ID document has been sent instead.")
+    if req.get("academic_certificates") or "secondary_cert" in wanted or "degree_result" in wanted:
+        attach += ["secondary_cert", "degree_result"]
+    if "service_cert" in wanted:
+        attach.append("service_cert")
+    if "school_leaving" in wanted:
+        attach.append("school_leaving")
     if "transcript" in wanted:
-        attach.append("oau_result")
+        attach.append("degree_result")
         missing.append("official transcript (you have a notification of results, not a transcript)")
     if "other" in wanted:
         missing.append("a document the posting asks for that is not on file")
@@ -76,18 +69,18 @@ def _keyword_select(description):
     text = (description or "").lower()
     attach, missing, notes = ["cv"], [], []
     if _has(text, NIN_WORDS):
-        attach.append("nin")
+        attach.append("national_id")
         if _has(text, [r"\bnrc\b", "national registration"]):
-            notes.append("The posting asks for an NRC. Your NIN slip has been sent instead.")
-    if _has(text, ACADEMIC_WORDS) or _has(text, WASSCE_WORDS):
-        attach += ["wassce", "oau_result"]
+            notes.append("The posting asks for a different national ID. Your national ID document has been sent instead.")
+    if _has(text, ACADEMIC_WORDS) or _has(text, SECONDARY_WORDS):
+        attach += ["secondary_cert", "degree_result"]
     if _has(text, TRANSCRIPT_WORDS):
-        attach.append("oau_result")
+        attach.append("degree_result")
         missing.append("official transcript (you have a notification of results, not a transcript)")
-    if _has(text, NYSC_WORDS):
-        attach.append("nysc")
+    if _has(text, SERVICE_WORDS):
+        attach.append("service_cert")
     if _has(text, LEAVING_WORDS):
-        attach.append("leaving")
+        attach.append("school_leaving")
     ordered = [k for k in DOCS if k in attach]
     return {"attach": ordered, "missing": missing, "notes": notes, "single": _has(text, SINGLE_WORDS)}
 

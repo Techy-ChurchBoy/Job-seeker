@@ -31,7 +31,7 @@ def gaps(r):
 
 FRIENDLY = {"remotive": "Remotive", "himalayas": "Himalayas", "workingnomads": "Working Nomads",
             "jobicy": "Jobicy", "remoteok": "RemoteOK", "greenhouse": "company boards (Greenhouse)",
-            "lever": "company boards (Lever)", "ashby": "company boards (Ashby)", "smartyacad": "Dixcover Hub (jobs.smartyacad.com)", "jooble": "Jooble (Nigeria)"}
+            "lever": "company boards (Lever)", "ashby": "company boards (Ashby)", "jooble": "Jooble"}
 
 
 def contact_address(description):
@@ -113,9 +113,7 @@ def load_tracker():
     return [{"company": k, "stage": v.get("stage", ""), "updated": v.get("updated", "")} for k, v in data.items()]
 
 
-REQ_LABELS = {"cv": "CV", "nin": "NIN slip (or NRC)", "wassce": "WASSCE result", "nysc": "NYSC certificate",
-              "leaving": "Leaving certificate", "oau_result": "University result notification", "transcript": "Official transcript",
-              "other": "Something else (not on file)"}
+REQ_LABELS = {"cv": "CV", "national_id": "National ID", "secondary_cert": "Secondary school certificate", "service_cert": "Service or national youth certificate", "school_leaving": "School leaving certificate", "degree_result": "Degree or university result", "transcript": "Official transcript", "other": "Other"}
 
 
 def requirement_summary(url, cache):

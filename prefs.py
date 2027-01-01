@@ -11,31 +11,29 @@ import json, os
 PATH = "prefs.json"
 SUGGESTIONS = "location_suggestions.json"
 MODES = ("onsite", "hybrid", "remote")
-DEFAULT_LOCATIONS = ["Lagos", "Abuja", "Nigeria", "Remote", "Philippines", "United Kingdom", "Canada", "United States"]
 
 
 def load():
     if not os.path.exists(PATH):
-        return {"city": "", "country": "", "modes": []}
+        return {"city": "", "country": "", "modes": [], "headline": ""}
     return json.load(open(PATH, encoding="utf-8"))
 
 
 def validate(p):
     city = str(p.get("city", "")).strip()[:60]
     country = str(p.get("country", "")).strip()[:60]
+    headline = str(p.get("headline", "")).strip()[:160]
     modes = [m for m in (p.get("modes") or []) if m in MODES]
     if not modes:
         raise ValueError("Choose at least one work mode: onsite, hybrid or remote.")
     if not city and not country:
         raise ValueError("Give your city or country, or use your location.")
-    return {"city": city, "country": country, "modes": modes}
+    return {"city": city, "country": country, "modes": modes, "headline": headline}
 
 
 def search_locations():
-    """The places to search for. The owner's default list applies only when the user has set no location."""
+    """The places to search for: the user's own city and country."""
     p = load()
-    if not (p.get("city") or p.get("country")):
-        return DEFAULT_LOCATIONS if os.getenv("CV_USER", "owner") in ("", "owner") else []
     return [x for x in (p.get("city"), p.get("country")) if x]
 
 

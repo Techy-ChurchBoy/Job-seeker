@@ -18,7 +18,7 @@ MATCHES_PATH = "matches.csv"
 MAX_PER_RUN = 15
 DRAFT_MIN_SCORE = 40  # only write letters for jobs worth applying to
 
-PROMPT = """You are an experienced career writer helping a Nigerian graduate apply for a job. Write the way a careful, senior recruiter expects: clear, warm, confident, specific, never boastful, never generic.
+PROMPT = """You are an experienced career writer helping a job candidate apply for a job. Write the way a careful, senior recruiter expects: clear, warm, confident, specific, never boastful, never generic.
 
 CANDIDATE CV (the only source of facts you may use):
 {cv}
@@ -34,7 +34,7 @@ Produce three parts, returned as JSON.
 1. "cover_letter": a professional cover letter of 230 to 290 words. Plain text only: no markdown, no bullet points, no bold, no headings. Use this structure, with one blank line between each part:
 - Greeting: "Dear Hiring Manager," unless the description names a person to address.
 - Opening paragraph (2 to 3 sentences): name the role and the company, and give one specific reason this role suits the candidate, drawn from the job description. Do not open with "I am applying" or "I am writing".
-- Middle paragraph (3 to 4 sentences): two or three concrete examples from the CV that match what the job asks for, such as the NCAT reconciliation work, month-end support, the software used, or the degree. Connect each example to a need in the job description. Rephrase the CV, do not copy its bullet points.
+- Middle paragraph (3 to 4 sentences): two or three concrete examples from the CV that match what the job asks for, such as a recent role or placementeconciliation work, month-end support, the software used, or the degree. Connect each example to a need in the job description. Rephrase the CV, do not copy its bullet points.
 - Third paragraph (2 to 3 sentences): if the candidate lacks a requirement, address it honestly and positively, for example by naming a learning step they are taking or their transferable skill. If the gap is minor, leave it out. Never claim a qualification or experience the CV does not show.
 - Closing paragraph (1 to 2 sentences): express interest in discussing the role, and say the CV is attached.
 - Sign-off: "Yours sincerely," on its own line, then "[FULL NAME]" on the next line, then "[PHONE] | [EMAIL]" on the line after.

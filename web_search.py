@@ -8,12 +8,7 @@ from urllib.parse import urlparse
 import requests
 import jobbot as jb
 
-QUERIES_DEFAULT = [
-    "graduate trainee accounts officer job Nigeria 2026 apply",
-    "entry level finance officer job Lagos 2026 apply",
-    "internship accounting job Abuja 2026 apply",
-    "junior accountant remote job Africa 2026 apply",
-]
+QUERIES_DEFAULT = []
 import keywords as _kw
 QUERIES = _kw.web_queries(QUERIES_DEFAULT)
 MAX_RESULTS = 10

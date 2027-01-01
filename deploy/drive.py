@@ -7,8 +7,8 @@ import io, json, os, urllib.request
 import auth
 import usersecrets
 
-NAMES = {"cv": "cv", "nin": "nin", "wassce": "wassce", "leaving": "leaving", "nysc": "nysc",
-         "oau_result": "oau_result", "transcript": "transcript", "other": "other"}
+NAMES = {"cv": "cv", "national_id": "national_id", "secondary_cert": "secondary_cert", "school_leaving": "school_leaving", "service_cert": "service_cert",
+         "degree_result": "degree_result", "transcript": "transcript", "other": "other"}
 
 
 def fetch_documents(user_id, folder):

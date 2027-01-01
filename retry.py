@@ -59,7 +59,7 @@ def find_row(path, url):
 
 def fill(text):
     return (text.replace("[FULL NAME]", NAME).replace("[PHONE]", PHONE)
-                .replace("[EMAIL]", SENDER).replace("[LOCATION]", "Nigeria"))
+                .replace("[EMAIL]", SENDER).replace("[LOCATION]", __import__("prefs").load().get("country", "")))
 
 
 def main():

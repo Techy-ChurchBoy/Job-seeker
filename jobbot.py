@@ -24,19 +24,7 @@ MAX_TO_SCORE = 80       # cap per run to control cost
 PROFILE = open("profile.txt", encoding="utf-8").read()
 
 # Words that must appear in title or description to be worth scoring
-ROLE_WORDS = [
-    # accounting and finance
-    "accountant", "accounting", "finance", "financial", "bookkeeper", "bookkeeping", "accounts", "audit",
-    "reconciliation", "payroll", "treasury", "fp&a", "controller", "tax", "credit", "risk", "compliance", "reporting",
-    # operations, process, data and product
-    "operations", "analyst", "business analyst", "data", "process", "product", "project", "coordinator",
-    "implementation", "erp", "dynamics", "power bi", "excel", "documentation", "customer success", "fintech", "payments",
-    # admin, procurement and support
-    "admin", "administrat", "procurement", "purchasing", "inventory", "stores", "storekeeper", "logistics",
-    "supply chain", "office manager", "bursary", "revenue", "officer", "assistant", "executive",
-    # entry level
-    "graduate", "trainee", "intern", "internship", "entry", "junior", "associate",
-]
+ROLE_WORDS = []  # title words come from the user's own CV and choices
 import keywords as _kw
 ROLE_WORDS = _kw.title_words(ROLE_WORDS)
 
@@ -67,7 +55,7 @@ def strip_html(s):
 
 def remotive():
     seen_ids = set()
-    for q in ["accountant", "finance", "bookkeeper", "accounts"]:
+    for q in __import__("keywords").search_terms():
         r = requests.get("https://remotive.com/api/remote-jobs", params={"search": q, "limit": 50}, timeout=30)
         for j in r.json().get("jobs", []):
             if j["id"] in seen_ids:
@@ -101,7 +89,7 @@ def workingnomads():
 
 
 def jobicy():
-    r = requests.get("https://jobicy.com/api/v2/remote-jobs", params={"count": 50, "industry": "accounting-finance"}, timeout=30)
+    r = requests.get("https://jobicy.com/api/v2/remote-jobs", params={"count": 50}, timeout=30)
     for j in r.json().get("jobs", []):
         yield dict(posted=to_dt(j.get("pubDate")), source="Jobicy", title=j.get("jobTitle", ""), company=j.get("companyName", ""),
                    location=j.get("jobGeo", ""), url=j.get("url", ""),
@@ -363,7 +351,7 @@ JOOBLE_ERRORS = []
 
 
 def jooble():
-    """Optional: free API key from jooble.org/api/about. Covers Nigerian listings."""
+    """Optional: free API key from jooble.org/api/about. Searches each of the user's locations."""
     key = os.getenv("JOOBLE_KEY")
     if not key:
         return
@@ -380,7 +368,7 @@ def jooble():
 
 
 def prefilter(j):
-    """Only checks the job title is finance/accounting or an entry-level role. No location restriction."""
+    """Checks the job title against the user's own title words, or an entry-level role. No location restriction."""
     title = j["title"].lower()
     return any(w in title for w in ROLE_WORDS)
 
@@ -388,7 +376,7 @@ def prefilter(j):
 PROMPT = """You screen jobs for a candidate. Candidate profile:
 {profile}
 
-Score how well this job uses the candidate's skills, including transferable fit. Accounting and finance roles fit best. Operations, reporting, data, process, product, admin, ERP and fintech roles can score well when the skills transfer. Entry-level, graduate trainee, internship and junior roles are welcome. Senior roles score low.
+Score how well this job uses the candidate's skills, including transferable fit. Operations, reporting, data, process, product, admin, ERP and fintech roles can score well when the skills transfer. Entry-level, graduate trainee, internship and junior roles are welcome. Senior roles score low.
 Job:
 Title: {title}
 Company: {company}
@@ -532,7 +520,7 @@ def main():
 
     from web_search import web_search_jobs  # loaded here: web_search imports this module
     jobs, lines, source_report = [], [], []
-    for src in (remotive, himalayas, workingnomads, jobicy, remoteok, greenhouse, lever, ashby, smartrecruiters, workable, smartyacad, jooble, arbeitnow, themuse, weworkremotely, web_search_jobs):
+    for src in (remotive, himalayas, workingnomads, jobicy, remoteok, greenhouse, lever, ashby, smartrecruiters, workable, jooble, arbeitnow, themuse, weworkremotely, web_search_jobs):
         try:
             got = list(src())
         except Exception as e:
@@ -548,7 +536,7 @@ def main():
     if JOOBLE_ERRORS:
         lines.append(f"- jooble errors ({len(JOOBLE_ERRORS)}). First: {JOOBLE_ERRORS[0]}")
     if not os.getenv("JOOBLE_KEY"):
-        lines.append("- jooble: skipped (no JOOBLE_KEY, so no Nigerian listings)")
+        lines.append("- jooble: skipped (no JOOBLE_KEY)")
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     too_old = sum(1 for j in jobs if j.get("posted") and j["posted"] < cutoff)
@@ -622,7 +610,7 @@ def main():
 def selftest():
     """Makes one real Gemini call and one fetch per source. Writes no files. Run with: python jobbot.py --selftest"""
     print("== Gemini check ==")
-    sample = dict(title="Accountant", company="Test Co", location="Remote (worldwide)",
+    sample = dict(title="Test role", company="Test Co", location="Remote (worldwide)",
                   description="Prepare monthly bank reconciliations and journal entries. Remote, open to all countries.")
     try:
         print("OK:", score(sample))

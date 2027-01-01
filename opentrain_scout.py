@@ -14,7 +14,7 @@ MCP_URL = os.getenv("OPENTRAIN_MCP_URL", "https://app.opentrain.ai/mcp").strip()
 SEEN_JOBS = "opentrain_seen.json"
 SEEN_MESSAGES = "opentrain_messages_seen.json"
 import keywords as _kw
-QUERIES = _kw.opentrain_queries(["finance", "accounting", "legal and finance evaluation"])
+QUERIES = _kw.opentrain_queries([])
 PER_QUERY = 10
 MAX_ALERTS = 10
 MAX_MESSAGES = 10

@@ -8,27 +8,19 @@ Edits go through validate(), so a bad entry is refused rather than saved.
 import json, os, re
 
 PATH = "keywords.json"
-DEFAULT_SEARCH = ["accountant", "finance officer", "graduate trainee accountant", "accounts assistant"]
-DEFAULT_OPENTRAIN = ["finance", "accounting", "legal and finance evaluation"]
+DEFAULT_SEARCH = []
+DEFAULT_OPENTRAIN = []
 MAX_TERMS, MAX_TITLE_WORDS, MAX_LEN = 40, 300, 60
 # Curated industries: each has search terms and title words that a posting in that industry would use.
 INDUSTRIES = {
-    "fintech": {"terms": ["fintech accountant", "payments analyst", "financial controller"],
-                "title_words": ["fintech", "payments", "treasury", "reconciliation"]},
-    "banking": {"terms": ["bank accountant", "credit analyst", "branch accountant"],
-                "title_words": ["bank", "banking", "credit", "loan"]},
-    "hospitality": {"terms": ["restaurant accountant", "hotel accountant", "kitchen accountant"],
-                    "title_words": ["restaurant", "hotel", "hospitality", "food"]},
-    "oil and gas": {"terms": ["oil and gas accountant", "joint venture accountant", "cost accountant"],
-                    "title_words": ["oil", "gas", "energy", "petroleum"]},
-    "telecoms": {"terms": ["telecom accountant", "revenue assurance analyst"],
-                 "title_words": ["telecom", "telecommunications", "revenue"]},
-    "healthcare": {"terms": ["hospital accountant", "healthcare finance officer"],
-                   "title_words": ["hospital", "health", "clinic", "pharmacy"]},
-    "logistics": {"terms": ["logistics accountant", "supply chain accountant"],
-                  "title_words": ["logistics", "supply chain", "shipping", "freight"]},
-    "ngo and development": {"terms": ["grants accountant", "programme finance officer"],
-                            "title_words": ["grant", "donor", "programme", "ngo"]},
+    "fintech": {"terms": [], "title_words": ["fintech", "payments", "treasury"]},
+    "banking": {"terms": [], "title_words": ["bank", "banking", "credit", "loan"]},
+    "hospitality": {"terms": [], "title_words": ["restaurant", "hotel", "hospitality"]},
+    "oil and gas": {"terms": [], "title_words": ["oil", "gas", "energy", "petroleum"]},
+    "telecoms": {"terms": [], "title_words": ["telecom", "telecommunications"]},
+    "healthcare": {"terms": [], "title_words": ["hospital", "health", "clinic"]},
+    "logistics": {"terms": [], "title_words": ["logistics", "supply chain", "shipping"]},
+    "ngo and development": {"terms": [], "title_words": ["grant", "donor", "programme", "ngo"]},
 }
 INDUSTRY_NAMES = set(INDUSTRIES)
 
@@ -42,22 +34,18 @@ def _load():
         return {}
 
 
-def _owner():
-    return os.getenv("CV_USER", "owner") in ("", "owner")
-
-
 def search_terms():
-    """The owner's defaults apply to the owner only. Everyone else searches for terms from their own CV."""
-    return _load().get("search_terms") or (DEFAULT_SEARCH if _owner() else [])
+    """Search terms come from the user's own CV and choices."""
+    return _load().get("search_terms") or DEFAULT_SEARCH
 
 
 def title_words(default):
-    return _load().get("title_words") or (default if _owner() else [])
+    return _load().get("title_words") or (default or [])
 
 
 def web_queries(default):
     terms = search_terms()
-    return [f"{t} job {loc} apply" for t in terms for loc in __import__("prefs").search_locations()] or (default if _owner() else [])
+    return [f"{t} job {loc} apply" for t in terms for loc in __import__("prefs").search_locations()] or (default or [])
 
 
 def industries():
@@ -69,7 +57,7 @@ def declined():
 
 
 def opentrain_queries(default):
-    return _load().get("opentrain_queries") or (DEFAULT_OPENTRAIN if _owner() else [])
+    return _load().get("opentrain_queries") or DEFAULT_OPENTRAIN
 
 
 def _clean_list(items, limit, what):

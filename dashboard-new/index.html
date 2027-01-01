@@ -191,7 +191,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     <div class="sub">Town or area</div>
     <input id="olocation" class="field" placeholder="For example: Ibadan" style="width:100%">
     <div class="sub">Kinds of organisation (optional, comma separated)</div>
-    <input id="ocategories" class="field" placeholder="banks, accountants, insurance" style="width:100%">
+    <input id="ocategories" class="field" placeholder="banks, insurance, consulting" style="width:100%">
     <p><button class="btn" id="osearch" type="button">Search this area</button></p>
     <p class="muted" id="omsg"></p>
     <p><button class="btn" id="osend" type="button">Send approved (up to 20 a day)</button></p>
@@ -300,10 +300,12 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <p class="muted">Where you want to work. Onsite and hybrid roles must be in your city. Other places in your country are listed as suggestions. Remote roles are kept wherever they are.</p>
   <div class="clay">
     <div class="sub">City</div>
-    <input id="prefCity" class="field" placeholder="For example: Abuja" style="width:100%">
+    <input id="prefCity" class="field" placeholder="For example: your city" style="width:100%">
     <p><button class="btn" id="prefLocate" type="button">Use my location</button></p>
     <div class="sub">Country</div>
-    <input id="prefCountry" class="field" placeholder="For example: Nigeria" style="width:100%">
+    <input id="prefCountry" class="field" placeholder="For example: your country" style="width:100%">
+    <div class="sub">About you, in one line (used in outreach letters)</div>
+    <input id="prefHeadline" class="field" placeholder="For example: your profession and what you do" style="width:100%">
     <div class="sub">Work modes</div>
     <label><input type="checkbox" class="prefMode" value="onsite"> Onsite</label><br>
     <label><input type="checkbox" class="prefMode" value="hybrid"> Hybrid</label><br>
@@ -358,9 +360,9 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
     <div class="sub">What is this document?</div>
     <select id="docKind" class="field" style="width:100%">
-      <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
-      <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
-      <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
+      <option value="cv">CV</option><option value="national_id">National ID</option>
+      <option value="secondary_cert">Secondary school certificate</option><option value="degree_result">Degree or university result</option>
+      <option value="service_cert">Service or national youth certificate</option><option value="school_leaving">School leaving certificate</option>
       <option value="transcript">Official transcript</option><option value="other">Other</option>
     </select>
     <div class="sub">PDF file (up to 5 MB)</div>
@@ -848,6 +850,7 @@ function loadPrefs() {
     if (!d) return;
     document.getElementById('prefCity').value = d.prefs.city || '';
     document.getElementById('prefCountry').value = d.prefs.country || '';
+    document.getElementById('prefHeadline').value = d.prefs.headline || '';
     document.querySelectorAll('.prefMode').forEach(c => c.checked = (d.prefs.modes || []).includes(c.value));
     const box = document.getElementById('prefSuggest'); box.replaceChildren();
     if (!(d.suggestions || []).length) box.append(note('No suggestions yet.'));
@@ -873,7 +876,7 @@ document.getElementById('prefSave').addEventListener('click', async () => {
   const msg = document.getElementById('prefMsg');
   const modes = [...document.querySelectorAll('.prefMode:checked')].map(c => c.value);
   const r = await fetch('/api/prefs', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ password: savedPassword(), city: document.getElementById('prefCity').value,
+    body: JSON.stringify({ password: savedPassword(), headline: document.getElementById('prefHeadline').value, city: document.getElementById('prefCity').value,
                            country: document.getElementById('prefCountry').value, modes: modes }) });
   const d = await r.json().catch(() => ({}));
   msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');

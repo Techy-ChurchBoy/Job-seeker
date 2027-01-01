@@ -20,7 +20,7 @@ MAX_PER_RUN = 5
 
 def fill_placeholders(text):
     return (text.replace("[FULL NAME]", NAME).replace("[PHONE]", PHONE)
-                .replace("[EMAIL]", SENDER).replace("[LOCATION]", "Nigeria"))
+                .replace("[EMAIL]", SENDER).replace("[LOCATION]", __import__("prefs").load().get("country", "")))
 
 
 def telegram(text, photo=None):

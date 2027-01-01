@@ -65,7 +65,7 @@ def read_cover_letter(job):
 
 def fill(text, name, phone, address):
     return (text.replace("[FULL NAME]", name).replace("[PHONE]", phone)
-                .replace("[EMAIL]", address).replace("[LOCATION]", "Nigeria"))
+                .replace("[EMAIL]", address).replace("[LOCATION]", __import__("prefs").load().get("country", "")))
 
 
 def main(dry_run):

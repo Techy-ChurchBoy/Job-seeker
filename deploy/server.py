@@ -202,7 +202,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(401, {"error": "Sign in first."})
             raw = store.get(store.prefix_for(user) + "prefs.json")
             sug = store.get(store.prefix_for(user) + "location_suggestions.json")
-            return self._send(200, {"prefs": json.loads(raw) if raw else {"city": "", "country": "", "modes": []},
+            return self._send(200, {"prefs": json.loads(raw) if raw else {"city": "", "country": "", "modes": [], "headline": ""},
                                     "suggestions": json.loads(sug) if sug else []})
         if path == "/api/mode":
             user = who(self)
@@ -332,7 +332,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(200, {"message": "Removed from the bot and from your Drive."})
             kind = str(body.get("kind", ""))
             file_id = str(body.get("file_id", ""))
-            if kind not in ("cv", "nin", "wassce", "leaving", "nysc", "oau_result", "transcript", "other") or not file_id:
+            if kind not in ("cv", "national_id", "secondary_cert", "school_leaving", "service_cert", "degree_result", "transcript", "other") or not file_id:
                 return self._send(400, {"error": "Choose a document type and a file."})
             auth.set_document(user, kind, file_id, str(body.get("label", ""))[:120])
             return self._send(200, {"message": "Document saved. The bot uses it from your next job search."})
@@ -455,7 +455,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def _upload(self, user, body):
         import base64, binascii, drive_store
-        kinds = ("cv", "nin", "wassce", "leaving", "nysc", "oau_result", "transcript", "other")
+        kinds = ("cv", "national_id", "secondary_cert", "school_leaving", "service_cert", "degree_result", "transcript", "other")
         kind = str(body.get("kind", ""))
         if kind not in kinds:
             return self._send(400, {"error": "Choose what the document is."})
