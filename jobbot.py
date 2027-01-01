@@ -21,7 +21,12 @@ MIN_SCORE = 55          # only keep jobs scoring at least this
 MAX_AGE_DAYS = 30       # skip jobs posted longer ago than this
 MAX_TO_SCORE = 80       # cap per run to control cost
 
-PROFILE = open("profile.txt", encoding="utf-8").read()
+if os.path.exists("profile.txt"):
+    PROFILE = open("profile.txt", encoding="utf-8").read()
+elif os.path.exists("cv/cv.txt"):
+    PROFILE = "Candidate profile (from the CV):\n" + open("cv/cv.txt", encoding="utf-8").read()[:6000]
+else:
+    PROFILE = ""  # no CV yet: scoring waits until the CV is built
 
 # Words that must appear in title or description to be worth scoring
 ROLE_WORDS = []  # title words come from the user's own CV and choices

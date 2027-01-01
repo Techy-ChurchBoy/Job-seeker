@@ -19,7 +19,7 @@ CODE_NAMES = ["deploy", "docs.py", "jobbot.py", "prepare.py", "direct_apply.py",
               "send_applications.py", "replies.py", "productivity.py", "opentrain_scout.py", "dashboard.py",
               "retry.py", "board_finder.py", "suggest.py", "keywords.py", "records.py", "paused.py",
               "contacts.py", "requirements.py", "web_search.py", "sentlog.py", "skills_report.py", "tracker.py",
-              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "outreach.py", "paused.py", "manual_apply.py", "formtest.py", "prefs.py", "companies.json", "companies_to_find.json", "requirements.txt",
+              "interview.py", "outstanding.py", "cv_job.py", "cvmaster.py", "outreach.py", "paused.py", "manual_apply.py", "formtest.py", "prefs.py", "sites.py", "board_finder.py", "web_search.py", "companies.json", "companies_to_find.json", "requirements.txt",
               "dashboard-new"]
 
 HANDLERS = {
@@ -31,6 +31,7 @@ HANDLERS = {
     "apply": (["python3", "-u", "manual_apply.py"], lambda p: {"APPLY_JOB": json.dumps(dict(p, action="apply"))}),
     "resend": (["python3", "-u", "manual_apply.py"], lambda p: {"APPLY_JOB": json.dumps(dict(p, action="resend"))}),
     "formtest": (["python3", "-u", "formtest.py"], None),
+    "sites": (["python3", "-u", "sites.py"], lambda p: {"SITES_JOB": json.dumps(p)}),
     "outreach": (["bash", "-lc", "python3 -u outreach.py; rc=$?; python3 -u dashboard.py; exit $rc"],
                  lambda p: {"OUTREACH_JOB": json.dumps(p)}),
     "interview": (["bash", "-lc", "python3 -u interview.py; rc=$?; python3 -u dashboard.py; exit $rc"],
@@ -59,6 +60,8 @@ def run(job):
     env = usec.build_env(user)
     env.update(env_for(job["payload"]) if env_for else {})
     env.update(WORKDIR=folder, WORKER_SYNCS="1", STORE_PREFIX=prefix, CV_USER=user)
+    import sitesfile
+    sitesfile.write_companies(folder)  # the user's watched boards, for the job search
     sp = os.path.join(folder, "settings.json")
     auto = os.path.exists(sp) and json.load(open(sp, encoding="utf-8")).get("auto_submit") is True
     env["AUTO_SUBMIT"] = "true" if auto else "false"
