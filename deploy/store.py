@@ -134,6 +134,20 @@ def list_under(prefix):
         "select path, content from bot_files where path like %s", (prefix + "%",))}
 
 
+def list_with_age(prefix):
+    """Saved files under a folder, with the time each was last changed: {relative path: (bytes, updated_at)}."""
+    c = conn()
+    return {p[len(prefix):]: (bytes(v), u) for p, v, u in c.execute(
+        "select path, content, updated_at from bot_files where path like %s", (prefix + "%",))}
+
+
+def delete_paths(prefix, rels):
+    c = conn()
+    for rel in rels:
+        c.execute("delete from bot_files where path = %s", (prefix + rel,))
+    return len(rels)
+
+
 def get(path):
     c = conn()
     row = c.execute("select content from bot_files where path = %s", (path,)).fetchone()

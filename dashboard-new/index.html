@@ -94,6 +94,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     </div>
     <div class="subgroup" data-group="account">
       <button class="tab" data-tab="keywords">Keywords</button>
+      <button class="tab" data-tab="cleanup">Clean up</button>
       <button class="tab" data-tab="preferences">Location</button>
       <button class="tab" data-tab="settings">Settings</button>
     </div>
@@ -317,6 +318,29 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
   <div id="prefSuggest"></div>
 </section>
 
+<section class="page" id="page-cleanup">
+  <h2>Clean up</h2>
+  <p class="muted">Remove old items so the bot stays uncluttered. Your sent history, your settings, your documents and your CV are never removed, so nothing is ever sent twice.</p>
+  <div class="clay">
+    <div class="sub">Remove items older than</div>
+    <select id="cleanAge" class="field" style="width:100%">
+      <option value="0">Any age (everything in the list)</option>
+      <option value="7">7 days</option>
+      <option value="30">30 days</option>
+      <option value="90">90 days</option>
+    </select>
+    <p class="muted">Choose what to clear:</p>
+    <p><button class="btn cleanBtn" data-what="drafts" type="button">Cover letters and drafts</button></p>
+    <p><button class="btn cleanBtn" data-what="results" type="button">Job results (they come back on the next search if still listed)</button></p>
+    <p><button class="btn cleanBtn" data-what="outreach" type="button">Outreach searches (not sent history)</button></p>
+    <p><button class="btn cleanBtn" data-what="interviews" type="button">Interview practice sessions</button></p>
+    <p><button class="btn cleanBtn" data-what="replies" type="button">Replies and job alerts</button></p>
+    <p><button class="btn cleanBtn" data-what="suggestions" type="button">Location and keyword suggestions</button></p>
+    <p><button class="btn cleanBtn" data-what="logs" type="button">Logs and usage history</button></p>
+    <p class="muted" id="cleanMsg"></p>
+  </div>
+</section>
+
 <section class="page" id="page-keywords">
   <h2>Search keywords</h2>
   <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
@@ -435,7 +459,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'preferences', 'keywords', 'cv', 'documents', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'preferences', 'cleanup', 'keywords', 'cv', 'documents', 'settings'];
 function groupOf(tab) {
   const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
   return b ? b.closest('.subgroup').dataset.group : 'home';
@@ -881,6 +905,16 @@ document.getElementById('prefSave').addEventListener('click', async () => {
   const d = await r.json().catch(() => ({}));
   msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
 });
+
+document.querySelectorAll('.cleanBtn').forEach(b => b.addEventListener('click', async () => {
+  const msg = document.getElementById('cleanMsg');
+  if (!confirm('Remove these items? This cannot be undone.')) return;
+  msg.textContent = 'Removing...';
+  const r = await fetch('/api/cleanup', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password: savedPassword(), what: b.dataset.what, older_than_days: document.getElementById('cleanAge').value }) });
+  const d = await r.json().catch(() => ({}));
+  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+}));
 
 function renderPause(f) {
   const paused = !!f.paused;

@@ -307,6 +307,11 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(400, {"error": "That application has no link."})
             jq.enqueue("resend", {"url": url_, "email": str(body.get("email", ""))[:120]}, user_id=user)
             return self._send(200, {"message": "Resending the saved letter. It is sent in about a minute."})
+        if path == "/api/cleanup":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            return self._cleanup(user, body)
         if path == "/api/outreach/approve":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
@@ -400,6 +405,40 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, {"error": str(e)})
         except RuntimeError as e:
             return self._send(503, {"error": str(e)})
+
+    # what each clean-up choice removes. Sent history, the records that stop repeat sends, and your settings,
+    # documents and CV are never in these lists.
+    CLEANUP = {
+        "drafts": (("applications/",), None),
+        "outreach": (("outreach/",), ("outreach/sent_log.json",)),
+        "interviews": (("interview_sessions/",), None),
+        "replies": (("replies.json", "job_alerts.json"), None),
+        "suggestions": (("location_suggestions.json", "suggestions.json"), None),
+        "results": (("matches.csv",), None),
+        "logs": (("logs/", "usage.jsonl"), None),
+    }
+
+    def _cleanup(self, user, body):
+        import time
+        what = str(body.get("what", ""))
+        if what not in self.CLEANUP:
+            return self._send(400, {"error": "Choose what to clean up."})
+        days = int(body.get("older_than_days") or 0)
+        cutoff = time.time() - days * 86400
+        prefix = store.prefix_for(user)
+        prefixes, keep = self.CLEANUP[what]
+        victims = []
+        for rel, (data, updated) in store.list_with_age(prefix).items():
+            if not any(rel == p or rel.startswith(p) for p in prefixes):
+                continue
+            if keep and rel in keep:
+                continue
+            if days and updated.timestamp() > cutoff:
+                continue
+            victims.append(rel)
+        removed = store.delete_paths(prefix, victims)
+        return self._send(200, {"message": f"Removed {removed} item{'s' if removed != 1 else ''}. "
+                                           "Your sent history and settings were kept."})
 
     def _outreach_approve(self, user, body):
         import outreach as ot
