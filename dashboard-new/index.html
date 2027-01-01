@@ -83,6 +83,7 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
       <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
       <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
       <button class="tab" data-tab="outreach">Outreach</button>
+      <button class="tab" data-tab="apply">Apply</button>
     </div>
     <div class="subgroup" data-group="practice">
       <button class="tab" data-tab="interview">Interview</button>
@@ -195,6 +196,26 @@ pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:1
     <p><button class="btn" id="osend" type="button">Send approved (up to 20 a day)</button></p>
   </div>
   <div id="obatches"></div>
+</section>
+
+<section class="page" id="page-apply">
+  <h2>Apply to a job</h2>
+  <p class="muted">Paste the job link, or the job description. If the posting has an email address, the bot emails your application with your CV. If not, it fills in the form on the page. It submits the form only if Form submission is on.</p>
+  <div class="clay">
+    <div class="sub">Job link (optional)</div>
+    <input id="applyLink" class="field" placeholder="https://..." style="width:100%">
+    <div class="sub">Job title</div>
+    <input id="applyTitle" class="field" style="width:100%">
+    <div class="sub">Company</div>
+    <input id="applyCompany" class="field" style="width:100%">
+    <div class="sub">Contact email (optional: found automatically if the posting has one)</div>
+    <input id="applyEmail" class="field" style="width:100%">
+    <div class="sub">Job description (paste it if there is no link)</div>
+    <textarea id="applyDesc" class="field" rows="6" style="width:100%"></textarea>
+    <p><button class="btn" id="applySend" type="button">Apply</button></p>
+    <p><button class="btn" id="applyTest" type="button">Test form filling on a test form</button></p>
+    <p class="muted" id="applyMsg"></p>
+  </div>
 </section>
 
 <section class="page" id="page-jobs">
@@ -391,7 +412,7 @@ function setBadge(id, n) {
 }
 
 /* ---------- tabs ---------- */
-const TABS = ['overview', 'drafts', 'interview', 'outreach', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'apply', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
 function groupOf(tab) {
   const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
   return b ? b.closest('.subgroup').dataset.group : 'home';
@@ -785,6 +806,22 @@ document.getElementById('osend').addEventListener('click', () => {
   });
 });
 
+document.getElementById('applySend').addEventListener('click', async () => {
+  const msg = document.getElementById('applyMsg');
+  msg.textContent = 'Sending...';
+  const r = await fetch('/api/apply', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+    password: savedPassword(), job_url: document.getElementById('applyLink').value.trim(),
+    title: document.getElementById('applyTitle').value.trim(), company: document.getElementById('applyCompany').value.trim(),
+    email: document.getElementById('applyEmail').value.trim(), description: document.getElementById('applyDesc').value.trim() }) });
+  const d = await r.json().catch(() => ({}));
+  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+});
+document.getElementById('applyTest').addEventListener('click', () => {
+  outreachPost({ action: 'formtest' }).then(r => {
+    document.getElementById('applyMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+});
+
 function renderPause(f) {
   const paused = !!f.paused;
   document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
@@ -874,6 +911,16 @@ function sentCard(r) {
   c.append(head, el('div', 'muted', [r.company, 'to ' + r.email, 'score ' + r.score].join(' \u00b7 ')));
   if (r.repeat) c.append(el('div', null, 'Sent more than once to this posting. Check before sending again.'));
   const a = link(r.url); if (a) { c.append(document.createElement('br'), a); }
+  const rs = el('button', 'btn', 'Resend letter'); rs.type = 'button'; rs.style.marginTop = '8px';
+  rs.addEventListener('click', async () => {
+    rs.disabled = true;
+    const res = await fetch('/api/resend', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: savedPassword(), url: r.url }) });
+    const d = await res.json().catch(() => ({}));
+    document.getElementById('applyMsg').textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+    rs.disabled = false;
+  });
+  c.append(rs);
   return c;
 }
 

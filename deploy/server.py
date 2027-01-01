@@ -36,7 +36,7 @@ def cookies(handler):
 # Open access is OFF in the code. The login is required. The environment setting is ignored on purpose.
 OPEN_ACCESS = False
 # While open access is on, these actions stay off: they can send email from the owner's Gmail.
-OPEN_BLOCKED = {"outreach_send", "retry", "run"}
+OPEN_BLOCKED = {"outreach_send", "retry", "run", "formtest"}
 
 
 def open_access():
@@ -187,6 +187,22 @@ class Handler(BaseHTTPRequestHandler):
             if not user or (user != "owner" and not consented(user)):
                 return self._send(401, {"error": "Sign in first."})
             return self._cv(user, "/api/cv", {})
+        if path == "/api/letter-pdf":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            name = re.sub(r"[^A-Za-z0-9._-]", "", parse_qs(url.query).get("name", [""])[0])
+            data = store.get(store.prefix_for(user) + f"applications/pdf/{name}.pdf") if name else None
+            if data is None:
+                return self._send(404, {"error": "No PDF yet for that letter."})
+            return self._send(200, data, "application/pdf")
+        if path == "/api/mode":
+            user = who(self)
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            raw = store.get(store.prefix_for(user) + "settings.json")
+            auto = bool(raw and json.loads(raw).get("auto_submit") is True)
+            return self._send(200, {"auto": auto, "on": auto})
         if path == "/api/me":
             user = who(self)
             if not user:
@@ -246,6 +262,32 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 return self._send(502, {"error": "Could not reach Google Drive. Try again."})
             return self._send(200, {"message": f"{body.get('name')} saved to your Google Drive, encrypted. It is not shown again."})
+        if path == "/api/mode":
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            auto = bool(body.get("auto", body.get("on", False)))
+            persist(user, "settings.json", json.dumps({"auto_submit": auto}).encode("utf-8"))
+            return self._send(200, {"auto": auto, "on": auto,
+                                    "message": "Automatic submission is ON. Forms are submitted without asking you."
+                                    if auto else "Review only: nothing is submitted for you."})
+        if path in ("/api/apply", "/api/resend"):
+            user = who(self, body.get("password"))
+            if not user or (user != "owner" and not consented(user)):
+                return self._send(401, {"error": "Sign in first."})
+            if OPEN_ACCESS:
+                return self._send(403, {"error": "Turned off while open access is on, because it sends email."})
+            if path == "/api/apply":
+                job = {"job_url": str(body.get("job_url", ""))[:500], "description": str(body.get("description", ""))[:12000],
+                       "company": str(body.get("company", ""))[:120], "email": str(body.get("email", ""))[:120],
+                       "title": str(body.get("title", ""))[:160]}
+                jq.enqueue("apply", job, user_id=user)
+                return self._send(200, {"message": "Applying. The result is sent to Telegram and shows in Sent in about a minute."})
+            url_ = str(body.get("url", "")).strip()
+            if not url_.startswith("http"):
+                return self._send(400, {"error": "That application has no link."})
+            jq.enqueue("resend", {"url": url_, "email": str(body.get("email", ""))[:120]}, user_id=user)
+            return self._send(200, {"message": "Resending the saved letter. It is sent in about a minute."})
         if path == "/api/outreach/approve":
             user = who(self, body.get("password"))
             if not user or (user != "owner" and not consented(user)):
@@ -462,6 +504,9 @@ class Handler(BaseHTTPRequestHandler):
             jq.enqueue("outreach", {"action": "search", "location": location,
                                     "categories": str(body.get("categories", ""))[:200]}, user_id=user)
             return self._send(200, {"message": "Searching. The results appear on the Outreach page in a few minutes."})
+        if action == "formtest":
+            jq.enqueue("formtest", {}, user_id=user)
+            return self._send(200, {"message": "Testing form filling on a test form. The result comes to Telegram in about a minute."})
         if action == "outreach_send":
             jq.enqueue("outreach", {"action": "send"}, user_id=user)
             return self._send(200, {"message": "Sending your approved organisations (up to 20 a day)."})
