@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Job search</title>
+<style>
+:root{--ink:#000;--paper:#FFFBF1;--soft:rgba(0,0,0,.55)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.45}
+header{position:sticky;top:0;z-index:5;background:var(--paper);padding:14px 16px 8px;box-shadow:0 6px 12px rgba(0,0,0,.06)}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:-.3px}
+nav{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;background:var(--paper);color:var(--ink);box-shadow:5px 5px 10px rgba(0,0,0,.09),-5px -5px 10px #fff;cursor:pointer}
+.tab.on{color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 8px rgba(0,0,0,.25)}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;font-size:12px;background:#000;color:var(--paper);text-align:center}
+main{padding:16px}
+section.page{display:none}
+section.page.on{display:block}
+h2{font-size:17px;margin:18px 0 10px}
+h2:first-child{margin-top:0}
+.muted{color:var(--soft);font-size:13px}
+a{color:var(--ink);font-weight:600}
+.neu{background:var(--paper);border-radius:22px;padding:16px;box-shadow:9px 9px 18px rgba(0,0,0,.10),-9px -9px 18px #fff}
+.clay{background:var(--paper);border-radius:28px;padding:14px 16px;margin-bottom:12px;box-shadow:inset 0 -7px 0 rgba(0,0,0,.06),8px 10px 22px rgba(0,0,0,.12)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat b{display:block;font-size:26px;margin-top:4px}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--paper);background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 8px rgba(0,0,0,.25)}
+.pill.off{background:linear-gradient(#555,#222)}
+.track{height:12px;border-radius:99px;background:var(--paper);box-shadow:inset 3px 3px 6px rgba(0,0,0,.14),inset -3px -3px 6px #fff;overflow:hidden;margin:8px 0}
+.fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#000,#3a3a3a)}
+.tag{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--paper);box-shadow:inset 2px 2px 4px rgba(0,0,0,.12),inset -2px -2px 4px #fff}
+.score{font-size:22px;font-weight:700}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+pre{white-space:pre-wrap;word-break:break-word;font-size:13px;margin:0;padding:14px;border-radius:18px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff}
+.btn{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:14px;color:var(--paper);border:0;font-size:15px;font-weight:600;background:linear-gradient(#262626,#000);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 5px 10px rgba(0,0,0,.25);cursor:pointer}
+.field{width:100%;padding:12px;border:0;border-radius:14px;background:var(--paper);box-shadow:inset 5px 5px 10px rgba(0,0,0,.10),inset -5px -5px 10px #fff;font-size:16px;margin-top:10px;font-family:inherit}
+.sub{margin:18px 0 8px;font-size:14px;color:var(--soft);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+
+.toggle{cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.14);margin-bottom:10px}
+.toggle::after{content:"\25BE";font-size:14px;opacity:.7;transition:transform .2s}
+.toggle.open::after{transform:rotate(180deg)}
+@media (min-width:601px){.toggle{cursor:default;border-bottom:none;padding:0;margin-bottom:12px}.toggle::after{display:none}}
+
+/* Runs section */
+.rn-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.rn-grid{grid-template-columns:1fr 1fr}}
+.rn-card{padding:16px;margin-bottom:10px}
+.rn-label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--soft);margin-bottom:10px}
+.rn-check{flex-direction:row;align-items:center;gap:8px}.rn-check input{width:auto}
+.rn-row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.rn-title{font-weight:600}.rn-meta{color:var(--soft);font-size:13px}
+.rn-tag{display:inline-block;font-size:12px;border:1px solid #ffb020;color:#ffb020;border-radius:999px;padding:2px 8px;margin-left:6px}
+.rn-msg-err{color:#ff7070;font-weight:600}
+#tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
+#subnav{padding:0 0 12px}
+#subnav .subgroup{display:none;gap:8px;overflow-x:auto;flex-wrap:nowrap}
+#subnav .subgroup.on{display:flex}
+</style><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Job search">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+<header>
+  <h1>Job search</h1>
+  <nav id="tabs">
+    <button class="tab gtab" data-group="home">Home</button>
+    <button class="tab gtab" data-group="jobs">Jobs</button>
+    <button class="tab gtab" data-group="practice">Practice</button>
+    <button class="tab gtab" data-group="cv">CV & documents</button>
+    <button class="tab gtab" data-group="account">Account</button>
+    <button class="tab gtab" data-group="activity">Activity</button>
+  </nav>
+  <nav id="subnav">
+    <div class="subgroup" data-group="home">
+      <button class="tab" data-tab="overview">Overview</button>
+    </div>
+    <div class="subgroup" data-group="jobs">
+      <button class="tab" data-tab="jobs">Jobs<span class="badge" id="jobsBadge" hidden></span></button>
+      <button class="tab" data-tab="drafts">Drafts<span class="badge" id="badgeDrafts" hidden></span></button>
+      <button class="tab" data-tab="sent">Sent<span class="badge" id="badgeSent" hidden></span></button>
+      <button class="tab" data-tab="replies">Replies<span class="badge" id="badgeReplies" hidden></span></button>
+      <button class="tab" data-tab="outreach">Outreach</button>
+    </div>
+    <div class="subgroup" data-group="practice">
+      <button class="tab" data-tab="interview">Interview</button>
+    </div>
+    <div class="subgroup" data-group="cv">
+      <button class="tab" data-tab="cv">My CV</button>
+      <button class="tab" data-tab="documents">Documents</button>
+    </div>
+    <div class="subgroup" data-group="account">
+      <button class="tab" data-tab="keywords">Keywords</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </div>
+    <div class="subgroup" data-group="activity">
+      <button class="tab" data-tab="history">History</button>
+      <button class="tab" data-tab="runs">Runs</button>
+    </div>
+  </nav>
+</header>
+<div id="openBanner" hidden style="background:#b00000;color:#fff;padding:8px 12px;text-align:center;font-weight:bold">Open access is on: no login. Anyone with this link can see your data.</div>
+<section id="lock" hidden style="padding:24px;max-width:420px;margin:40px auto">
+  <div class="clay">
+    <h2>Dashboard</h2>
+    <p class="muted">Sign in to see your job search.</p>
+    <p><a class="btn" href="/auth/login">Sign in with Google</a></p>
+    <p class="muted">Or enter the owner password:</p>
+    <input id="lockPw" class="field" type="password" placeholder="Password" autocomplete="current-password">
+    <button class="btn" id="lockBtn" type="button">Open</button>
+    <p class="muted" id="lockMsg"></p>
+  </div>
+</section>
+<main>
+
+<section class="page" id="page-overview">
+  <div class="row"><span id="badge" class="pill">Loading</span><span id="lastrun" class="muted"></span></div>
+  <div class="clay">
+    <b id="botState">Bot status: loading...</b>
+    <p><button class="btn" id="pauseBtn" type="button">Pause the bot</button></p>
+    <p class="muted" id="pauseMsg"></p>
+  </div>
+  <h2>Overview</h2>
+  <div id="stats" class="grid"></div>
+  <div class="clay">
+    <p class="muted">Start the full job search now, instead of waiting for the next scheduled run.</p>
+    <button class="btn" id="runBtn" type="button">Run the job search now</button>
+    <button class="btn" id="boardsBtn" type="button">Find job boards</button>
+    <p class="muted" id="runMsg"></p>
+  </div>
+  <h2>What happened last run</h2>
+  <div id="report"></div>
+  <h2>Consistency check</h2>
+  <div id="checks"></div>
+  <h2>Skills to build</h2>
+  <p class="muted">Skills the jobs ask for that your CV doesn't show yet, most common first.</p>
+  <div id="skills"></div>
+  <p class="muted" id="updated" style="margin-top:20px"></p>
+</section>
+
+<section class="page" id="page-drafts">
+  <h2>Draft-ready opportunities</h2>
+  <p class="muted">Cover letters written and waiting. Open a draft to read the letter, then apply through the link.</p>
+  <div class="clay">
+    <p class="muted" id="dMsg"></p>
+  </div>
+  <div class="sub">Ready to handle</div>
+  <div id="drafts-open"></div>
+  <div class="sub">Handled</div>
+  <div id="drafts-done"></div>
+</section>
+
+<section class="page" id="page-interview">
+  <h2>Mock interview</h2>
+  <p class="muted">Practise for a role you're interested in. Questions come from the posting and your CV. Each answer is marked honestly.</p>
+  <div class="clay">
+    <div class="sub">Posting to practise for</div>
+    <select id="ivPosting" class="field" style="width:100%"></select>
+    <div class="sub">How many questions (3 to 10)</div>
+    <input id="ivCount" class="field" type="number" min="3" max="10" value="5" style="width:100%">
+    <p><button class="btn" id="ivStart" type="button">Start a session</button></p>
+    <p class="muted" id="ivMsg"></p>
+  </div>
+  <h2>Voice interview</h2>
+  <p class="muted">Speak your answers. Use Chrome on Android or a desktop browser for voice. Your speech is turned into text by your browser's own speech service.</p>
+  <div class="clay">
+    <div class="sub">Posting</div>
+    <select id="vPosting" class="field" style="width:100%"></select>
+    <div class="sub">Questions</div>
+    <input id="vCount" class="field" type="number" min="3" max="10" value="5" style="width:100%">
+    <p><button class="btn" id="vStart" type="button">Start voice interview</button></p>
+    <p class="muted" id="vStatus"></p>
+    <div id="vLog" style="white-space:pre-wrap"></div>
+    <div id="vTypeBox" hidden>
+      <textarea id="vType" class="field" rows="3" style="width:100%" placeholder="Type your answer here if voice is not available"></textarea>
+      <p><button class="btn" id="vSendType" type="button">Send answer</button></p>
+    </div>
+  </div>
+  <div class="sub">Your sessions</div>
+  <div id="ivSessions"></div>
+</section>
+
+<section class="page" id="page-outreach">
+  <h2>Outreach</h2>
+  <p class="muted">Find organisations in a town or area that publish a contact address, and send them an open application. Nothing is sent until you tick and approve it. At most 20 are sent a day.</p>
+  <div class="clay">
+    <div class="sub">Town or area</div>
+    <input id="olocation" class="field" placeholder="For example: Ibadan" style="width:100%">
+    <div class="sub">Kinds of organisation (optional, comma separated)</div>
+    <input id="ocategories" class="field" placeholder="banks, accountants, insurance" style="width:100%">
+    <p><button class="btn" id="osearch" type="button">Search this area</button></p>
+    <p class="muted" id="omsg"></p>
+    <p><button class="btn" id="osend" type="button">Send approved (up to 20 a day)</button></p>
+  </div>
+  <div id="obatches"></div>
+</section>
+
+<section class="page" id="page-jobs">
+  <h2>Jobs</h2>
+  <p class="muted" id="jobcount"></p>
+  <div class="sub">New since the last update</div>
+  <div id="jobs-new"></div>
+  <div class="sub">Earlier</div>
+  <div id="jobs-old"></div>
+</section>
+
+<section class="page" id="page-sent">
+  <h2>Tracker</h2>
+  <p class="muted">Update a stage from Telegram: /track Company interview</p>
+  <div id="tracker"></div>
+  <h2>Sent applications</h2>
+  <div class="sub">Last 7 days</div>
+  <div id="sent-new"></div>
+  <div class="sub">Earlier</div>
+  <div id="sent-old"></div>
+</section>
+
+<section class="page" id="page-replies">
+  <h2>Replies</h2>
+  <p class="muted">Replies to applications you sent, from the last 120 days. Matched by the reply's threading headers, the sender, or the subject. Only the first part of a message is read, and only to find a company or role name.</p>
+  <div class="sub">Last 7 days</div>
+  <div id="replies-new"></div>
+  <div class="sub">Earlier</div>
+  <div id="replies-old"></div>
+  <div class="sub">Job alerts (not replies)</div>
+  <div id="alerts"></div>
+</section>
+
+
+<section class="page" id="page-history">
+  <h2>History</h2>
+  <p class="muted">Every job run, newest first.</p>
+  <div id="history"></div>
+</section>
+
+<section class="page" id="page-runs">
+  <h2>Outstanding</h2>
+  <p class="muted">Cover letters not written yet, and emails that failed. Retry runs that one item again.</p>
+  <div id="rnOutstanding"><p class="muted">Loading...</p></div>
+
+  <h2>Run a search</h2>
+  <div class="rn-grid">
+    <div class="clay rn-card">
+      <label class="rn-label">Where to search
+        <select id="rnMode" class="field"><option value="site">A saved site</option><option value="link">A pasted page link</option></select>
+      </label>
+      <div id="rnSiteBox"><label class="rn-label">Saved site<select id="rnSite" class="field"></select></label></div>
+      <div id="rnLinkBox" hidden>
+        <label class="rn-label">Page link<input id="rnLink" class="field" type="url" placeholder="https://..."></label>
+        <label class="rn-label rn-check"><input id="rnSave" type="checkbox"> Save this link as a site</label>
+        <label class="rn-label">Site name<input id="rnSiteName" class="field" placeholder="e.g. Careers page"></label>
+      </div>
+      <p class="muted">Leave any filter empty to use no filter.</p>
+      <label class="rn-label">Keyword (optional)<input id="rnKeyword" class="field" placeholder="e.g. audit"></label>
+      <div id="rnOtOnly">
+        <label class="rn-label">Category (OpenTrain only)<input id="rnCategory" class="field"></label>
+        <label class="rn-label">Domain (OpenTrain only)<input id="rnDomain" class="field"></label>
+        <label class="rn-label">Language (OpenTrain only), such as en<input id="rnLanguage" class="field"></label>
+        <label class="rn-label">Country (OpenTrain only), two letters such as US<input id="rnCountry" class="field" maxlength="2"></label>
+        <label class="rn-label">Pay type (OpenTrain only)<select id="rnPay" class="field"><option value="">Any</option><option>PAY_PER_HOUR</option><option>FIXED_PRICE</option><option>PAY_PER_LABEL</option></select></label>
+      </div>
+      <button class="btn" id="rnRun" type="button">Run</button>
+      <p class="muted" id="rnRunMsg"></p>
+    </div>
+    <div class="clay rn-card">
+      <div class="rn-row"><strong>Latest runs</strong><button class="btn" id="rnRefresh" type="button">Refresh</button></div>
+      <div id="rnRuns" style="margin-top:10px"><p class="muted">Loading...</p></div>
+    </div>
+  </div>
+
+  <h2 id="rnResultsTitle" hidden>Results</h2>
+  <div id="rnResults"></div>
+</section>
+<section class="page" id="page-keywords">
+  <h2>Search keywords</h2>
+  <p class="muted">What the job search looks for. One search term per line. The title words decide which postings are kept: a posting needs one of them in its title.</p>
+  <div class="clay">
+    <div class="sub">Search terms</div>
+    <textarea id="kwTerms" rows="6" class="field" style="width:100%"></textarea>
+    <div class="sub">Title words (separate with commas)</div>
+    <textarea id="kwTitles" rows="6" class="field" style="width:100%"></textarea>
+    <p><button class="btn" id="kwSave" type="button">Save keywords</button></p>
+    <p class="muted" id="kwMsg"></p>
+  </div>
+  <div class="sub">Industries</div>
+  <div class="clay" id="industries"></div>
+  <p><button class="btn" id="suggestBtn" type="button">Suggest keywords from my CV and industries</button></p>
+  <div class="sub">Suggestions (nothing is used until you add it)</div>
+  <div id="suggestions"></div>
+</section>
+
+<section class="page" id="page-cv">
+  <h2>My CV</h2>
+  <p class="muted">Your master CV. The bot only adds what you tell it, or what is already written in your uploaded CV. Skill gaps shown for a job never change this.</p>
+  <div class="clay">
+    <p><button class="btn" id="cvBuild" type="button">Build my CV from my uploaded CV</button></p>
+    <div class="sub">Suggestions for you to accept or decline</div>
+    <div id="cvProposals"></div>
+    <div class="sub">Add something you have done or learned</div>
+    <select id="cvSection" class="field" style="width:100%">
+      <option value="skills">Skill</option><option value="certificates">Certificate</option><option value="projects">Project</option>
+    </select>
+    <input id="cvItem" class="field" placeholder="For example: Power BI dashboards" style="width:100%">
+    <p><button class="btn" id="cvAdd" type="button">Add to my CV</button></p>
+    <p class="muted" id="cvMsg"></p>
+    <div id="cvView"></div>
+  </div>
+</section>
+
+<section class="page" id="page-documents">
+  <h2>My documents</h2>
+  <p class="muted">Upload your CV and certificates as PDF. They are saved in your own Google Drive, in the JobBot folder. The bot attaches only what each posting asks for.</p>
+  <div class="clay">
+    <p><a class="btn" href="/api/drive/connect">Connect Google Drive</a></p>
+    <div class="sub">What is this document?</div>
+    <select id="docKind" class="field" style="width:100%">
+      <option value="cv">CV</option><option value="nin">NIN slip or NRC</option>
+      <option value="wassce">WASSCE certificate</option><option value="oau_result">University result or degree</option>
+      <option value="nysc">NYSC certificate</option><option value="leaving">Leaving certificate</option>
+      <option value="transcript">Official transcript</option><option value="other">Other</option>
+    </select>
+    <div class="sub">PDF file (up to 5 MB)</div>
+    <input id="docFile" type="file" accept="application/pdf" style="width:100%">
+    <p><button class="btn" id="docUpload" type="button">Upload to my Drive</button></p>
+    <p class="muted" id="docMsg"></p>
+    <div id="docList"></div>
+  </div>
+  <div class="clay">
+    <div class="sub">Delete my account</div>
+    <p class="muted">Removes your account, settings, files and queued jobs. This cannot be undone.</p>
+    <input id="delConfirm" class="field" placeholder="Type DELETE" style="width:100%">
+    <p><button class="btn" id="delBtn" type="button">Delete my account</button></p>
+    <p class="muted" id="delMsg"></p>
+  </div>
+</section>
+
+<section class="page" id="page-settings">
+  <h2>Form submission</h2>
+  <div class="clay">
+    <div class="row"><b id="modeText">Checking...</b><button class="btn" id="modeBtn" type="button" disabled>...</button></div>
+    <p class="muted">Review only: the bot fills Greenhouse forms and sends you a screenshot, and you submit. Automatic: the bot submits them itself.</p>
+    <p class="muted" id="modeMsg"></p>
+  </div>
+  <h2>Usage</h2>
+  <p class="muted" id="usageNote"></p>
+  <div id="usage"></div>
+  <h2>My settings</h2>
+  <p class="muted">Stored encrypted. Used only for your own jobs. Values are never shown again after saving.</p>
+  <div class="clay">
+    <div class="sub">Setting</div>
+    <select id="setName" class="field" style="width:100%">
+      <option value="GMAIL_ADDRESS">Gmail address (applications are sent from it)</option>
+      <option value="GMAIL_APP_PASSWORD">Gmail app password</option>
+      <option value="GEMINI_API_KEY">Your AI key (optional)</option>
+      <option value="CANDIDATE_NAME">Your full name</option>
+      <option value="CANDIDATE_PHONE">Your phone number</option>
+    </select>
+    <div class="sub">Value</div>
+    <input id="setValue" class="field" type="password" autocomplete="off" style="width:100%">
+    <p><button class="btn" id="setSave" type="button">Save setting</button></p>
+    <p class="muted" id="setMsg"></p>
+    <p class="muted" id="setList"></p>
+  </div>
+  <h2>Technical log</h2>
+  <details class="clay"><summary style="cursor:pointer;font-weight:600">Show the raw log of the last run</summary><pre id="run" style="margin-top:12px">Loading...</pre></details>
+</section>
+
+</main>
+
+<script>
+function savedPassword() { return sessionStorage.getItem('dashboardPassword') || ''; }
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined && text !== null) e.textContent = text;
+  return e;
+}
+function card(cls) { return el('div', cls || 'clay'); }
+function note(msg) { const c = card(); c.append(el('span', 'muted', msg)); return c; }
+function link(url, text) {
+  if (!/^https?:\/\//.test(url || '')) return null;
+  const a = el('a', null, text || 'Open posting');
+  a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  return a;
+}
+function setBadge(id, n) {
+  const b = document.getElementById(id);
+  b.textContent = n; b.hidden = !n;
+}
+
+/* ---------- tabs ---------- */
+const TABS = ['overview', 'drafts', 'interview', 'outreach', 'jobs', 'sent', 'replies', 'history', 'runs', 'keywords', 'cv', 'documents', 'settings'];
+function groupOf(tab) {
+  const b = document.querySelector('.subgroup .tab[data-tab="' + tab + '"]');
+  return b ? b.closest('.subgroup').dataset.group : 'home';
+}
+function showGroup(g) {
+  document.querySelectorAll('.subgroup').forEach(x => x.classList.toggle('on', x.dataset.group === g));
+  document.querySelectorAll('.gtab').forEach(x => x.classList.toggle('on', x.dataset.group === g));
+}
+function showTab(name) {
+  if (!TABS.includes(name)) name = 'overview';
+  showGroup(groupOf(name));
+  TABS.forEach(t => {
+    document.getElementById('page-' + t).classList.toggle('on', t === name);
+    document.querySelector('.tab[data-tab="' + t + '"]').classList.toggle('on', t === name);
+  });
+  window.scrollTo(0, 0);
+  if (name === 'runs') rnStart();
+}
+document.querySelectorAll('.gtab').forEach(b => b.addEventListener('click', () => {
+  location.hash = document.querySelector('.subgroup[data-group="' + b.dataset.group + '"] .tab').dataset.tab;
+}));
+document.querySelectorAll('.subgroup .tab').forEach(b => b.addEventListener('click', () => {
+  location.hash = b.dataset.tab;
+}));
+window.addEventListener('hashchange', () => showTab(location.hash.slice(1)));
+showTab(location.hash.slice(1) || 'overview');
+
+/* ---------- feed ---------- */
+document.getElementById('runBtn').addEventListener('click', async () => {
+  const password = savedPassword();
+  const msg = document.getElementById('runMsg');
+  if (!password) { msg.textContent = 'Enter the password first.'; return; }
+  msg.textContent = 'Starting...';
+  const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password, action: 'run' }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+});
+
+document.getElementById('boardsBtn').addEventListener('click', async () => {
+  const password = savedPassword();
+  const msg = document.getElementById('runMsg');
+  if (!password) { msg.textContent = 'Enter the password first.'; return; }
+  msg.textContent = 'Starting the board finder...';
+  const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password, action: 'boards' }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+});
+
+function renderKeywords(f) {
+  const kw = f.keywords || {};
+  const terms = document.getElementById('kwTerms');
+  const titles = document.getElementById('kwTitles');
+  if (!terms.value && kw.search_terms) terms.value = kw.search_terms.join('\n');
+  if (!titles.value && kw.title_words) titles.value = kw.title_words.join(', ');
+}
+document.getElementById('kwSave').addEventListener('click', async () => {
+  const msg = document.getElementById('kwMsg');
+  const terms = document.getElementById('kwTerms').value.split('\n').map(t => t.trim()).filter(Boolean);
+  const titles = document.getElementById('kwTitles').value.split(',').map(t => t.trim()).filter(Boolean);
+  msg.textContent = 'Saving...';
+  const r = await outreachPost({ password: savedPassword(), action: 'keywords', payload: { search_terms: terms, title_words: titles } });
+  msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+});
+
+function renderSuggestions(f) {
+  const kw = f.keywords || {};
+  const box = document.getElementById('industries'); box.replaceChildren();
+  const chosen = new Set(kw.industries || []);
+  (f.industry_names || []).forEach(name => {
+    const lab = document.createElement('label'); lab.style.display = 'block';
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = name; cb.checked = chosen.has(name);
+    cb.addEventListener('change', () => saveLists(f, { industries: [...box.querySelectorAll('input:checked')].map(i => i.value) }));
+    lab.append(cb, ' ' + name); box.append(lab);
+  });
+  const list = document.getElementById('suggestions'); list.replaceChildren();
+  const items = f.suggestions || [];
+  if (!items.length) { list.append(note('No suggestions yet. Tap the button above.')); return; }
+  items.forEach(s => {
+    const c = card();
+    c.append(el('b', null, s.term), el('div', 'muted', (s.kind === 'title' ? 'title word' : 'search term') + ' \u00b7 from ' + s.source));
+    const add = el('button', 'btn', 'Add'); add.type = 'button'; add.style.marginRight = '8px';
+    const skip = el('button', 'btn', 'Skip'); skip.type = 'button';
+    add.addEventListener('click', () => {
+      const terms = (kw.search_terms || []).slice(); const words = (kw.title_words || []).slice();
+      if (s.kind === 'title') words.push(s.term); else terms.push(s.term);
+      saveLists(f, { search_terms: terms, title_words: words });
+    });
+    skip.addEventListener('click', () => saveLists(f, { declined: [...(kw.declined || []), s.term] }));
+    c.append(add, skip); list.append(c);
+  });
+}
+function saveLists(f, change) {
+  const kw = f.keywords || {};
+  const payload = Object.assign({
+    search_terms: kw.search_terms || [], title_words: kw.title_words || [],
+    opentrain_queries: kw.opentrain_queries || [], industries: kw.industries || [], declined: kw.declined || []
+  }, change);
+  document.getElementById('kwMsg').textContent = 'Saving...';
+  outreachPost({ password: savedPassword(), action: 'keywords', payload }).then(r => {
+    document.getElementById('kwMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+}
+document.getElementById('suggestBtn').addEventListener('click', async () => {
+  const r = await outreachPost({ password: savedPassword(), action: 'suggest' });
+  document.getElementById('kwMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+});
+
+function renderInterview(f) {
+  const sel = document.getElementById('ivPosting');
+  if (!sel.options.length) {
+    const seen = new Set();
+    (f.drafts || []).concat(f.jobs || []).forEach(j => {
+      if (!j.url || seen.has(j.url)) return; seen.add(j.url);
+      const o = document.createElement('option'); o.value = j.url; o.textContent = (j.title || 'Role') + ' at ' + (j.company || '');
+      sel.append(o);
+    });
+    const vsel = document.getElementById('vPosting');
+    vsel.replaceChildren(...[...sel.options].map(o => o.cloneNode(true)));
+  }
+  const box = document.getElementById('ivSessions'); box.replaceChildren();
+  const list = f.interviews || [];
+  if (!list.length) { box.append(note('No sessions yet.')); return; }
+  list.forEach(sess => {
+    const c = card();
+    c.append(el('b', null, sess.title + (sess.company ? ' at ' + sess.company : '')), el('div', 'muted', (sess.created || '').replace('T', ' ') + ' UTC'));
+    sess.questions.forEach((q, i) => {
+      const block = el('div'); block.style.marginTop = '10px';
+      block.append(el('div', null, (i + 1) + '. ' + q.q));
+      if (q.feedback) {
+        const fb = q.feedback;
+        block.append(el('div', 'muted', 'Your answer: ' + (q.answer || '')));
+        block.append(el('div', 'muted', 'Score ' + fb.score + ' of 5. ' + (fb.strengths ? 'Strong: ' + fb.strengths + '. ' : '') + (fb.missing ? 'Missing: ' + fb.missing + '.' : '')));
+        if (fb.better_outline) block.append(el('div', 'muted', 'A stronger answer: ' + fb.better_outline));
+        if ((fb.claims_not_in_cv || []).length) block.append(el('div', 'muted', 'Not in your CV, so do not say it: ' + fb.claims_not_in_cv.join('; ')));
+      } else {
+        const ta = document.createElement('textarea'); ta.rows = 4; ta.className = 'field'; ta.style.width = '100%';
+        const go = el('button', 'btn', 'Mark my answer'); go.type = 'button'; go.style.marginTop = '6px';
+        go.addEventListener('click', () => ivPost({ action: 'interview_answer', session: sess.id, index: i, text: ta.value }));
+        block.append(ta, go);
+      }
+      c.append(block);
+    });
+    if (sess.summary) {
+      c.append(el('div', null, 'Summary: ' + sess.summary.overall));
+      (sess.summary.weak_areas || []).forEach(w => c.append(el('div', 'muted', 'Weak area: ' + w)));
+      (sess.summary.practise_next || []).forEach(w => c.append(el('div', 'muted', 'Practise: ' + w)));
+    } else if ((sess.questions || []).some(q => q.feedback)) {
+      const sb = el('button', 'btn', 'Summarise this session'); sb.type = 'button'; sb.style.marginTop = '10px';
+      sb.addEventListener('click', () => ivPost({ action: 'interview_summary', session: sess.id }));
+      c.append(sb);
+    }
+    box.append(c);
+  });
+}
+function ivPost(body) {
+  const msg = document.getElementById('ivMsg');
+  msg.textContent = 'Working...';
+  outreachPost(Object.assign({ password: savedPassword() }, body)).then(r => {
+    msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+}
+document.getElementById('ivStart').addEventListener('click', () => {
+  ivPost({ action: 'interview_start', url: document.getElementById('ivPosting').value, count: document.getElementById('ivCount').value });
+});
+
+document.getElementById('setSave').addEventListener('click', async () => {
+  const msg = document.getElementById('setMsg');
+  msg.textContent = 'Saving...';
+  const res = await fetch('/api/secrets', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: document.getElementById('setName').value, value: document.getElementById('setValue').value, password: savedPassword() }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+  if (res.ok) document.getElementById('setValue').value = '';
+});
+document.getElementById('delBtn').addEventListener('click', async () => {
+  const msg = document.getElementById('delMsg');
+  const res = await fetch('/api/delete-account', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ confirm: document.getElementById('delConfirm').value, password: savedPassword() }) });
+  const d = await res.json().catch(() => ({}));
+  msg.textContent = res.ok ? d.message : (d.error || 'Something went wrong.');
+  if (res.ok) { sessionStorage.clear(); setTimeout(() => location.href = '/', 1500); }
+});
+
+function loadDocs() {
+  fetch('/api/documents', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).then(list => {
+    const box = document.getElementById('docList'); box.replaceChildren();
+    if (!list.length) { box.append(note('No documents yet.')); return; }
+    list.forEach(d => {
+      const c = card();
+      c.append(el('b', null, d.kind), el('div', 'muted', d.label || d.file_id));
+      const rm = el('button', 'btn', 'Remove'); rm.type = 'button';
+      rm.addEventListener('click', () => docPost({ remove: d.kind }).then(loadDocs));
+      c.append(rm); box.append(c);
+    });
+  });
+}
+document.getElementById('docUpload').addEventListener('click', async () => {
+  const msg = document.getElementById('docMsg');
+  const file = document.getElementById('docFile').files[0];
+  if (!file) { msg.textContent = 'Choose a PDF first.'; return; }
+  if (file.size > 5 * 1024 * 1024) { msg.textContent = 'That file is over 5 MB. Please make it smaller.'; return; }
+  msg.textContent = 'Uploading...';
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  let bin = ''; for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  const r = await fetch('/api/documents/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password: savedPassword(), kind: document.getElementById('docKind').value,
+                           filename: file.name, data: btoa(bin) }) });
+  const d = await r.json().catch(() => ({}));
+  msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+  if (r.ok) { document.getElementById('docFile').value = ''; loadDocs(); }
+});
+function docPost(body) {
+  return fetch('/api/documents', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+
+/* ---- voice interview: the browser speaks and listens; the server decides what is said ---- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let vSession = null;
+function vSay(text) {
+  document.getElementById('vLog').append(document.createTextNode('Interviewer: ' + text + '\n'));
+  return new Promise(res => {
+    if (!window.speechSynthesis) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB'; u.rate = 0.95;
+    const v = speechSynthesis.getVoices().find(x => /^en[-_](GB|NG|US)/i.test(x.lang));
+    if (v) u.voice = v;
+    u.onend = res; u.onerror = res;
+    speechSynthesis.speak(u);
+  });
+}
+function vHear() {
+  return new Promise((res, rej) => {
+    if (!SR) return rej(new Error('Voice answers are not supported in this browser. Use Chrome, or type your answer below.'));
+    const r = new SR();
+    r.lang = 'en-GB'; r.interimResults = false; r.maxAlternatives = 1;
+    r.onresult = e => res(e.results[0][0].transcript);
+    r.onerror = e => rej(new Error('I could not hear that (' + e.error + ').'));
+    r.onnomatch = () => rej(new Error('I could not hear that.'));
+    r.start();
+  });
+}
+function vPost(path, body) {
+  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+async function vAsk(question) {
+  await vSay(question);
+  document.getElementById('vStatus').textContent = 'Listening...';
+  let said = '';
+  try { said = await vHear(); }
+  catch (e) {
+    document.getElementById('vStatus').textContent = e.message;
+    document.getElementById('vTypeBox').hidden = false;
+    return new Promise(res => {
+      document.getElementById('vSendType').onclick = () => {
+        const t = document.getElementById('vType').value.trim();
+        document.getElementById('vTypeBox').hidden = true;
+        document.getElementById('vType').value = '';
+        res(t);
+      };
+    }).then(t => vAnswer(t));
+  }
+  return vAnswer(said);
+}
+async function vAnswer(said) {
+  const log = document.getElementById('vLog');
+  log.append(document.createTextNode('You: ' + said + '\n'));
+  document.getElementById('vStatus').textContent = 'Thinking...';
+  const r = await vPost('/api/voice/answer', { session: vSession.id, text: said });
+  if (!r.ok) { document.getElementById('vStatus').textContent = r.d.error || 'Something went wrong.'; return; }
+  vSession = r.d.session;
+  await vSay(r.d.spoken);
+  if (r.d.done) {
+    document.getElementById('vStatus').textContent = 'Summarising...';
+    const s = await vPost('/api/voice/summary', { session: vSession.id });
+    if (s.ok) {
+      const sm = s.d.summary;
+      log.append(document.createTextNode('\nSummary: ' + sm.overall + '\n'));
+      (sm.weak_areas || []).forEach(w => log.append(document.createTextNode('Weak area: ' + w + '\n')));
+      (sm.practise_next || []).forEach(w => log.append(document.createTextNode('Practise: ' + w + '\n')));
+    }
+    document.getElementById('vStatus').textContent = 'Interview finished.';
+    return;
+  }
+  vAsk(r.d.next);
+}
+document.getElementById('vStart').addEventListener('click', async () => {
+  const st = document.getElementById('vStatus');
+  st.textContent = 'Preparing your interview...';
+  document.getElementById('vLog').replaceChildren();
+  const r = await vPost('/api/voice/start', { url: document.getElementById('vPosting').value,
+                                             count: document.getElementById('vCount').value });
+  if (!r.ok) { st.textContent = r.d.error || 'Something went wrong.'; return; }
+  vSession = r.d.session;
+  st.textContent = 'Interview started. Speak when the interviewer finishes.';
+  vAsk(r.d.question);
+});
+document.getElementById('vSendType').addEventListener('click', () => {});
+
+function cvPost(path, body) {
+  return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ password: savedPassword() }, body)) })
+    .then(r => r.json().then(d => ({ ok: r.ok, d: d })));
+}
+function renderCv(master) {
+  const view = document.getElementById('cvView'); view.replaceChildren();
+  const props = document.getElementById('cvProposals'); props.replaceChildren();
+  (master.proposals || []).forEach(pr => {
+    const c = card();
+    c.append(el('b', null, typeof pr.item === 'string' ? pr.item : JSON.stringify(pr.item)), el('div', 'muted', pr.reason || ''));
+    const ok = el('button', 'btn', 'Accept'); ok.type = 'button'; ok.style.marginRight = '8px';
+    ok.addEventListener('click', () => cvPost('/api/cv/accept', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
+    const no = el('button', 'btn', 'Decline'); no.type = 'button';
+    no.addEventListener('click', () => cvPost('/api/cv/decline', { id: pr.id }).then(r => { cvMsg(r); loadCv(); }));
+    c.append(ok, no); props.append(c);
+  });
+  if (!(master.proposals || []).length) props.append(note('No suggestions waiting.'));
+  ['skills', 'certificates', 'projects', 'experience', 'education'].forEach(k => {
+    const items = master[k] || [];
+    if (!items.length) return;
+    view.append(el('div', 'sub', k[0].toUpperCase() + k.slice(1)));
+    items.forEach(it => view.append(el('div', 'muted', typeof it === 'string' ? it : [it.role || it.name || it.qualification, it.organisation || it.issuer || it.description || ''].filter(Boolean).join(' · '))));
+  });
+}
+function cvMsg(r) { document.getElementById('cvMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.'); }
+function loadCv() {
+  fetch('/api/cv', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(m => { if (m) renderCv(m); });
+}
+document.getElementById('cvBuild').addEventListener('click', () => cvPost('/api/cv/build', {}).then(cvMsg));
+document.getElementById('cvAdd').addEventListener('click', () => {
+  const item = document.getElementById('cvItem').value.trim();
+  cvPost('/api/cv/add', { section: document.getElementById('cvSection').value, item: item }).then(r => {
+    cvMsg(r); if (r.ok) { document.getElementById('cvItem').value = ''; renderCv(r.d.cv); }
+  });
+});
+
+let obTimer = null;
+function loadOutreach(f) {
+  fetch('/api/outreach/batches', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(list => {
+    if (list) renderOutreach(f, list);
+  });
+}
+function renderOutreach(f, batchList) {
+  const box = document.getElementById('obatches'); box.replaceChildren();
+  const list = batchList || f.batches || [];
+  const running = list.some(b => b.status === 'running');
+  clearTimeout(obTimer);
+  if (running) obTimer = setTimeout(() => loadOutreach(f), 10000);
+  if (!list.length) { box.append(note('No searches yet.')); return; }
+  list.forEach(b => {
+    const c = card();
+    c.append(el('b', null, b.location + ' · ' + (b.created || '').replace('T', ' ')));
+    if (b.status === 'running') c.append(el('div', 'muted', 'Searching... checked ' + ((b.progress || {}).done || 0) + ' of ' + ((b.progress || {}).total || 0) + ' websites so far.'));
+    if (b.note) c.append(el('div', 'muted', b.note));
+    const form = el('div');
+    (b.items || []).forEach(it => {
+      const row = el('label'); row.style.display = 'block'; row.style.marginTop = '6px';
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.value = it.id;
+      cb.disabled = it.status !== 'found';
+      row.append(cb, ' ' + it.name + ' · ' + it.email + (it.status === 'found' ? '' : ' · ' + it.status));
+      form.append(row);
+    });
+    if ((b.items || []).some(it => it.status === 'found')) {
+      const go = el('button', 'btn', 'Approve ticked'); go.type = 'button'; go.style.marginTop = '8px';
+      go.addEventListener('click', async () => {
+        const ids = [...form.querySelectorAll('input:checked')].map(i => i.value);
+        const msg = document.getElementById('omsg');
+        if (!ids.length) { msg.textContent = 'Tick at least one organisation.'; return; }
+        const r = await fetch('/api/outreach/approve', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: savedPassword(), batch: b.id, ids: ids }) });
+        const d = await r.json().catch(() => ({}));
+        msg.textContent = r.ok ? d.message : (d.error || 'Something went wrong.');
+      });
+      c.append(form, go);
+    } else { c.append(form); }
+    box.append(c);
+  });
+}
+document.getElementById('osearch').addEventListener('click', () => {
+  outreachPost({ action: 'outreach_search', location: document.getElementById('olocation').value.trim(),
+                 categories: document.getElementById('ocategories').value }).then(r => {
+    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+});
+document.getElementById('osend').addEventListener('click', () => {
+  outreachPost({ action: 'outreach_send' }).then(r => {
+    document.getElementById('omsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  });
+});
+
+function renderPause(f) {
+  const paused = !!f.paused;
+  document.getElementById('botState').textContent = 'Bot status: ' + (paused ? 'PAUSED' : 'running');
+  const btn = document.getElementById('pauseBtn');
+  btn.textContent = paused ? 'Resume the bot' : 'Pause the bot';
+  btn.dataset.target = paused ? 'running' : 'paused';
+}
+document.getElementById('pauseBtn').addEventListener('click', async () => {
+  const btn = document.getElementById('pauseBtn');
+  const msg = document.getElementById('pauseMsg');
+  btn.disabled = true; msg.textContent = 'Saving...';
+  const r = await outreachPost({ password: savedPassword(), action: 'pause', state: btn.dataset.target });
+  btn.disabled = false;
+  msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+});
+
+function renderOverview(f, feed) {
+  const st = f.stats || {};
+  const badge = document.getElementById('badge');
+  badge.className = f.paused ? 'pill off' : 'pill';
+  badge.textContent = f.paused ? 'Sending paused' : (feed ? 'Sending on' : 'No data yet');
+  document.getElementById('lastrun').textContent = f.last_run ? 'Last run: ' + f.last_run + ' UTC' : 'No run recorded yet';
+  document.getElementById('updated').textContent = f.generated ? 'Data updated ' + f.generated : '';
+
+  const stats = document.getElementById('stats'); stats.replaceChildren();
+  [['Jobs scored', st.jobs_scored ?? 0], ['Email-ready (40+)', st.strong ?? 0], ['Drafts ready', st.drafts ?? 0],
+   ['Sent today', st.sent_today ?? 0], ['Sent in total', st.sent_total ?? 0]]
+    .forEach(([label, value]) => {
+      const c = card('neu stat'); c.append(el('div', 'muted', label), el('b', null, String(value))); stats.append(c);
+    });
+
+  const rep = document.getElementById('report'); rep.replaceChildren();
+  (f.report || ['No run recorded yet.']).forEach(line => { const c = card(); c.append(el('div', null, line)); rep.append(c); });
+
+  const skills = document.getElementById('skills'); skills.replaceChildren();
+  if (!f.skills || !f.skills.length) skills.append(note('No skill gaps recorded yet. They appear after the job search has scored some jobs.'));
+  (f.skills || []).forEach(s => {
+    const c = card();
+    const head = el('div', 'row'); head.append(el('b', null, s.skill), el('span', 'muted', 'in ' + s.count + ' job' + (s.count === 1 ? '' : 's')));
+    c.append(head, el('div', 'muted', (s.examples || []).join('; ')));
+    skills.append(c);
+  });
+
+  document.getElementById('run').textContent = (f.summary && f.summary.length) ? f.summary.join('\n') : 'No run recorded yet.';
+}
+
+function jobCard(j) {
+  const c = card();
+  const head = el('div', 'row');
+  head.append(el('span', 'score', String(j.score)), el('span', 'muted', (j.source || '') + ' \u00b7 ' + (j.drafted ? 'draft ready' : 'no draft yet')));
+  const track = el('div', 'track'); const fill = el('div', 'fill'); fill.style.width = Math.max(0, Math.min(100, j.score)) + '%';
+  track.append(fill);
+  c.append(head, track, el('b', null, j.title), el('div', 'muted', [j.company, j.location].filter(Boolean).join(' \u00b7 ')));
+  if (j.reason) c.append(el('div', 'muted', j.reason));
+  c.append(el('div', 'muted', 'Blockers: ' + (j.blockers || 'none')));
+  const tags = el('div');
+  (j.gaps || []).forEach(g => tags.append(el('span', 'tag', g)));
+  if (!(j.gaps || []).length) tags.append(el('span', 'muted', 'No skill gaps listed'));
+  c.append(tags);
+  if (j.pdf) {
+    const b = el('button', 'btn', 'Download cover letter (PDF)');
+    b.type = 'button';
+    b.onclick = async () => {
+      const old = b.textContent; b.disabled = true; b.textContent = 'Preparing...';
+      try {
+        const r = await fetch('/api/letter-pdf?name=' + encodeURIComponent(j.pdf), { headers: { 'x-dashboard-password': savedPassword() } });
+        if (!r.ok) throw new Error('Could not get the PDF. Try again after the next run.');
+        const blob = await r.blob();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = ('Cover letter - ' + j.title + ' - ' + j.company).replace(/[^\w .-]+/g, '').slice(0, 90) + '.pdf';
+        document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      } catch (e) { alert(e.message); }
+      b.disabled = false; b.textContent = old;
+    };
+    c.append(document.createElement('br'), b);
+  }
+  const a = link(j.url); if (a) { c.append(document.createElement('br'), a); }
+  return c;
+}
+
+function sentCard(r) {
+  const c = card();
+  const head = el('div', 'row');
+  head.append(el('b', null, r.title), el('span', 'muted', (r.sent_at || '').slice(0, 16).replace('T', ' ') + ' UTC'));
+  c.append(head, el('div', 'muted', [r.company, 'to ' + r.email, 'score ' + r.score].join(' \u00b7 ')));
+  if (r.repeat) c.append(el('div', null, 'Sent more than once to this posting. Check before sending again.'));
+  const a = link(r.url); if (a) { c.append(document.createElement('br'), a); }
+  return c;
+}
+
+function replyCard(r) {
+  const c = card();
+  const head = el('div', 'row');
+  head.append(el('b', null, r.company || r.from), el('span', 'muted', (r.received || '').slice(0, 16).replace('T', ' ') + ' UTC'));
+  c.append(head, el('div', null, r.subject || '(no subject)'), el('div', 'muted', 'From ' + r.from + ' \u00b7 about ' + (r.application || 'your application')));
+  const a = link(r.url); if (a) { c.append(document.createElement('br'), a); }
+  return c;
+}
+
+function alertCard(r) {
+  const c = card();
+  c.append(el('b', null, r.subject || '(no subject)'), el('div', 'muted', r.from + ' \u00b7 ' + (r.received || '').slice(0, 16).replace('T', ' ') + ' UTC'));
+  return c;
+}
+
+function fill(container, items, make, emptyText) {
+  container.replaceChildren();
+  if (!items.length) container.append(note(emptyText));
+  items.forEach(i => container.append(make(i)));
+}
+
+function renderJobs(f) {
+  const jobs = f.jobs || [];
+  document.getElementById('jobcount').textContent = jobs.length + ' jobs, highest score first.';
+  fill(document.getElementById('jobs-new'), jobs.filter(j => j.recent), jobCard, 'No new jobs since the last update.');
+  fill(document.getElementById('jobs-old'), jobs.filter(j => !j.recent), jobCard, 'No earlier jobs.');
+}
+
+function renderTracker(f) {
+  const box = document.getElementById('tracker'); box.replaceChildren();
+  const list = f.tracker || [];
+  if (!list.length) { box.append(note('No applications tracked yet.')); return; }
+  list.forEach(t => {
+    const c = card();
+    c.append(el('b', null, t.company));
+    c.append(el('div', 'muted', t.stage + (t.updated ? ' \u00b7 updated ' + t.updated : '')));
+    box.append(c);
+  });
+}
+
+function renderChecks(f) {
+  const box = document.getElementById('checks'); box.replaceChildren();
+  const list = f.checks || [];
+  if (!list.length) { box.append(note('All records agree with the logs.')); return; }
+  list.slice(0, 20).forEach(issue => { const c = card(); c.append(el('div', null, issue)); box.append(c); });
+}
+
+function renderUsage(f) {
+  const box = document.getElementById('usage'); box.replaceChildren();
+  const u = f.usage || {};
+  document.getElementById('usageNote').textContent = u.note || '';
+  const procs = u.processes || [];
+  if (!procs.length) { box.append(note('No Gemini calls logged yet.')); return; }
+  procs.forEach(p => {
+    const c = card();
+    c.append(el('b', null, p.process), el('div', 'muted', 'Today: ' + p.today + ' calls \u00b7 last 7 days: ' + p.week));
+    c.append(el('div', 'muted', 'Quota hits (429): ' + p.limited + ' \u00b7 overloads (503): ' + p.overloaded));
+    c.append(el('div', 'muted', 'Tokens in ' + p.tokens_in + ' \u00b7 out ' + p.tokens_out));
+    box.append(c);
+  });
+}
+
+function draftCard(d, handled) {
+  const c = card();
+  const head = el('div', 'row');
+  head.append(el('b', null, d.title), el('span', 'score', String(d.score)));
+  c.append(head, el('div', 'muted', d.company));
+  if (d.notes) c.append(el('div', 'muted', d.notes));
+  if ((d.requirements || []).length) {
+    const rq = el('details'); rq.style.marginTop = '6px';
+    rq.append(el('summary', null, 'What the posting asks for'));
+    d.requirements.forEach(line => rq.append(el('div', 'muted', line)));
+    c.append(rq);
+  }
+  const a = link(d.url); if (a) { c.append(document.createElement('br'), a); }
+  const det = el('details'); det.style.marginTop = '8px';
+  det.append(el('summary', null, 'Read the cover letter'), el('pre', null, d.letter || 'No letter text saved.'));
+  c.append(det);
+  const retry = el('button', 'btn', 'Retry');
+  retry.type = 'button'; retry.style.marginTop = '10px'; retry.style.marginRight = '8px';
+  retry.addEventListener('click', async () => {
+    retry.disabled = true;
+    const r = await outreachPost({ password: savedPassword(), action: 'retry', url: d.url });
+    document.getElementById('dMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+    retry.disabled = false;
+  });
+  c.append(retry);
+  const tailor = el('button', 'btn', 'Tailor my CV'); tailor.type = 'button'; tailor.style.marginTop = '10px'; tailor.style.marginRight = '8px';
+  tailor.addEventListener('click', () => cvPost('/api/cv/tailor', { url: d.url }).then(r => {
+    document.getElementById('dMsg').textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  }));
+  c.append(tailor);
+  const btn = el('button', 'btn', handled ? 'Reopen' : 'Mark handled');
+  btn.type = 'button'; btn.style.marginTop = '10px';
+  btn.addEventListener('click', () => markDraft(d.url, handled ? 'open' : 'handled', c, btn, handled));
+  c.append(btn);
+  return c;
+}
+async function markDraft(url, state, card, btn, wasHandled) {
+  const password = savedPassword();
+  const msg = document.getElementById('dMsg');
+  if (!password) { msg.textContent = 'Enter the password first.'; return; }
+  btn.disabled = true; msg.textContent = 'Saving...';
+  const r = await outreachPost({ password, action: 'handled', url, state });
+  btn.disabled = false;
+  msg.textContent = r.ok ? r.d.message : (r.d.error || 'Something went wrong.');
+  if (r.ok) {
+    const target = document.getElementById(state === 'handled' ? 'drafts-done' : 'drafts-open');
+    target.prepend(card);
+    btn.textContent = state === 'handled' ? 'Reopen' : 'Mark handled';
+    btn.onclick = null;
+    btn.replaceWith(btn.cloneNode(true));
+  }
+}
+function renderDrafts(f) {
+  const open = document.getElementById('drafts-open');
+  const done = document.getElementById('drafts-done');
+  open.replaceChildren(); done.replaceChildren();
+  const list = f.drafts || [];
+  const pending = list.filter(d => !d.handled);
+  const handled = list.filter(d => d.handled);
+  setBadge('badgeDrafts', pending.length);
+  if (!pending.length) open.append(note('No drafts waiting.'));
+  pending.forEach(d => open.append(draftCard(d, false)));
+  if (!handled.length) done.append(note('Nothing handled yet.'));
+  handled.forEach(d => done.append(draftCard(d, true)));
+}
+
+function renderSent(f) {
+  const sent = f.sent || [];
+  fill(document.getElementById('sent-new'), sent.filter(r => r.recent), sentCard, 'Nothing sent in the last 7 days.');
+  fill(document.getElementById('sent-old'), sent.filter(r => !r.recent), sentCard, 'Nothing earlier.');
+  setBadge('badgeSent', sent.filter(r => r.recent).length);
+}
+
+function renderReplies(f) {
+  const box = { 'new': document.getElementById('replies-new'), 'old': document.getElementById('replies-old') };
+  box.new.replaceChildren(); box.old.replaceChildren();
+  if (f.replies_hidden) {
+    box.new.append(note('Replies are hidden until this dashboard is protected with a login.'));
+    setBadge('badgeReplies', 0);
+    return;
+  }
+  const list = f.replies || [];
+  fill(box.new, list.filter(r => r.recent), replyCard, 'No replies in the last 7 days.');
+  fill(box.old, list.filter(r => !r.recent), replyCard, 'No earlier replies.');
+  setBadge('badgeReplies', list.filter(r => r.recent).length);
+  const alerts = document.getElementById('alerts'); alerts.replaceChildren();
+  fill(alerts, f.alerts || [], alertCard, 'No job alerts.');
+}
+
+function renderHistory(f) {
+  const box = document.getElementById('history'); box.replaceChildren();
+  const runs = f.history || [];
+  if (!runs.length) { box.append(note('No runs recorded yet.')); return; }
+  runs.forEach(run => {
+    const c = card();
+    c.append(el('b', null, 'Run at ' + run.last_run + ' UTC'));
+    (run.report || []).forEach(line => c.append(el('div', 'muted', line)));
+    box.append(c);
+  });
+}
+
+/* ---------- requests to the server ---------- */
+async function outreachPost(body) {
+  const res = await fetch('/api/outreach', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (res.status === 401) { sessionStorage.removeItem('dashboardPassword'); location.reload(); }
+  const d = await res.json().catch(() => ({}));
+  return { ok: res.ok, d };
+}
+/* ---------- form submission switch ---------- */
+function setMode(auto) {
+  document.getElementById('modeText').textContent = auto ? 'Automatic submission is ON' : 'Review only: nothing is submitted for you';
+  const b = document.getElementById('modeBtn');
+  b.textContent = auto ? 'Switch to review only' : 'Turn on automatic submission';
+  b.dataset.auto = auto ? 'false' : 'true';
+  b.disabled = false;
+}
+function modeMessage(text) { document.getElementById('modeMsg').textContent = text; }
+fetch('/api/mode', { cache: 'no-store' })
+  .then(r => r.json())
+  .then(d => d.error ? (document.getElementById('modeText').textContent = 'Could not read the setting', modeMessage(d.error)) : setMode(d.auto))
+  .catch(() => { document.getElementById('modeText').textContent = 'Could not read the setting'; modeMessage('Could not reach the switch. Check APPLY_PASSWORD and GITHUB_TOKEN are set on this site.'); });
+document.getElementById('modeBtn').addEventListener('click', async () => {
+  const want = document.getElementById('modeBtn').dataset.auto === 'true';
+  const pw = savedPassword();
+  if (!pw) { modeMessage('Enter the password first.'); return; }
+  if (want && !confirm('Turn on automatic submission? The bot will submit Greenhouse applications itself, without asking you first.')) return;
+  modeMessage('Saving...');
+  try {
+    const res = await fetch('/api/mode', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: pw, auto: want }) });
+    const d = await res.json().catch(() => ({}));
+    if (res.ok) { setMode(d.auto); modeMessage('Saved.'); }
+    else modeMessage(d.error || 'Something went wrong.');
+  } catch (err) { modeMessage('Could not reach the site: ' + err.message); }
+});
+
+/* ---------- tap to open sections on small screens ---------- */
+function makeCollapsible() {
+  const small = window.matchMedia('(max-width: 600px)');
+  document.querySelectorAll('main section.page h2').forEach(h => {
+    const page = h.closest('section.page');
+    if (page.querySelector('h2') === h) return; // the tab's own title stays open
+    const body = document.createElement('div');
+    body.className = 'collapsible';
+    let n = h.nextSibling;
+    const moved = [];
+    while (n && !(n.nodeType === 1 && (n.tagName === 'H2' || n.tagName === 'SECTION'))) { moved.push(n); n = n.nextSibling; }
+    moved.forEach(x => body.appendChild(x));
+    h.after(body);
+    h.classList.add('toggle');
+    h.setAttribute('role', 'button');
+    h.tabIndex = 0;
+    const set = open => { body.hidden = !open; h.classList.toggle('open', open); };
+    const apply = () => set(!small.matches);
+    apply();
+    small.addEventListener('change', apply);
+    const flip = () => { if (small.matches) set(body.hidden); };
+    h.addEventListener('click', flip);
+    h.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+  });
+}
+makeCollapsible();
+
+/* ---------- load the feed ---------- */
+function loadFeed(password) {
+  const headers = password ? { 'x-dashboard-password': password } : {};
+  return fetch('/api/feed', { cache: 'no-store', headers: headers })
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .catch(status => {
+      const msg = document.getElementById('lockMsg');
+      msg.textContent = '';
+      if (status === 403) {
+        msg.append('You need to accept the terms first. ');
+        const a = document.createElement('a'); a.href = '/consent.html'; a.textContent = 'Read and accept';
+        msg.append(a);
+      } else if (status === 401) {
+        msg.textContent = password ? 'Wrong password.' : 'Sign in with Google to continue.';
+      } else {
+        msg.textContent = 'Could not load your dashboard yet. Your feed appears after the first run finishes.';
+      }
+      document.getElementById('lock').hidden = false;
+      return null;
+    });
+}
+function showFeed(feed) {
+    const f = feed || {};
+    renderOverview(f, feed);
+    renderJobs(f);
+    loadOutreach(f);
+    renderDrafts(f);
+    renderSent(f);
+    renderTracker(f);
+    renderUsage(f);
+    loadCv();
+    loadDocs();
+    fetch("/api/me",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(me=>{ if(me) document.getElementById("setList").textContent="Saved: "+(me.settings_set.join(", ")||"nothing yet"); });
+    renderPause(f);
+    renderKeywords(f);
+    renderSuggestions(f);
+    renderInterview(f);
+    renderChecks(f);
+    renderReplies(f);
+    renderHistory(f);
+    setBadge('jobsBadge', (f.jobs || []).filter(j => j.recent).length);
+  document.getElementById('lock').hidden = true;
+  document.querySelector('header').hidden = false;
+  document.querySelector('main').hidden = false;
+}
+document.getElementById('lockBtn').addEventListener('click', async () => {
+  const password = document.getElementById('lockPw').value;
+  if (!password) return;
+  const feed = await loadFeed(password);
+  if (feed) { sessionStorage.setItem('dashboardPassword', password); showFeed(feed); }
+});
+/* ---------- runs (inside the dashboard) ---------- */
+function rnEl(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  Object.entries(props || {}).forEach(([k, v]) => {
+    if (k === 'cls') n.className = v; else if (k === 'text') n.textContent = v;
+    else if (k === 'onclick') n.onclick = v; else n.setAttribute(k, v);
+  });
+  kids.forEach(k => { if (k !== '' && k != null) n.append(k); });
+  return n;
+}
+function rnLink(url, text) {
+  const a = rnEl('a', { text: text || url });
+  if (/^https?:\/\//.test(url)) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+  return a;
+}
+function rnAgo(iso) { const d = new Date(iso); return isNaN(d) ? (iso || '') : d.toLocaleString(); }
+async function rnGetFile(path) {
+  const r = await fetch('/api/feed-file?path=' + encodeURIComponent(path), { cache: 'no-store', headers: { 'x-dashboard-password': savedPassword() } });
+  if (r.status === 401) throw new Error('Wrong password. Log in again.');
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('Could not load ' + path + '.');
+  return r.json();
+}
+async function rnPost(path, body) {
+  const r = await fetch('/api/' + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: savedPassword(), ...body }) });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || 'Something went wrong.');
+  return data;
+}
+function rnSyncMode() {
+  const link = document.getElementById('rnMode').value === 'link';
+  document.getElementById('rnSiteBox').hidden = link;
+  document.getElementById('rnLinkBox').hidden = !link;
+  document.getElementById('rnOtOnly').hidden = link;
+}
+async function rnLoadOutstanding() {
+  const box = document.getElementById('rnOutstanding');
+  box.replaceChildren(rnEl('p', { cls: 'muted', text: 'Loading...' }));
+  const data = await rnGetFile('feed/outstanding.json');
+  box.replaceChildren();
+  if (!data) { box.append(rnEl('p', { cls: 'muted', text: 'Nothing loaded yet. It appears after the next run.' })); return; }
+  const item = (it, label) => {
+    const msg = rnEl('p', { cls: 'muted' });
+    const btn = rnEl('button', { cls: 'btn', type: 'button', text: 'Retry', onclick: async () => {
+      btn.disabled = true; msg.textContent = 'Starting...'; msg.className = 'muted';
+      try { msg.textContent = (await rnPost('retry', { kind: it.kind, url: it.url })).message; }
+      catch (e) { msg.textContent = e.message; msg.className = 'muted rn-msg-err'; }
+      btn.disabled = false;
+    } });
+    return rnEl('div', { cls: 'clay rn-card' },
+      rnEl('div', { cls: 'rn-row' },
+        rnEl('div', {}, rnEl('div', { cls: 'rn-title', text: it.title || 'Job' }),
+          rnEl('div', { cls: 'rn-meta', text: [it.company, label].filter(Boolean).join(' · ') })),
+        btn),
+      rnEl('div', { cls: 'rn-meta' }, rnLink(it.url, 'Job link')),
+      msg);
+  };
+  if (!data.letters.length && !data.sends.length) box.append(rnEl('p', { cls: 'muted', text: 'Nothing waiting.' }));
+  data.sends.forEach(s => box.append(item(s, 'Email failed')));
+  if (data.letters_total) box.append(rnEl('p', { cls: 'muted', text: `${data.letters_total} cover letter(s) waiting. Showing the first ${data.letters.length}, fewest failed tries first.` }));
+  data.letters.forEach(l => box.append(item(l, `Score ${l.score} · tries failed: ${l.tries_failed}`)));
+}
+async function rnLoadSites() {
+  const sites = (await rnGetFile('feed/sites.json')) || [];
+  document.getElementById('rnSite').replaceChildren(...sites.map(s => rnEl('option', { value: s.id, text: s.name })));
+}
+async function rnLoadRuns() {
+  const box = document.getElementById('rnRuns');
+  const index = (await rnGetFile('feed/runs/index.json')) || [];
+  box.replaceChildren();
+  if (!index.length) { box.append(rnEl('p', { cls: 'muted', text: 'No runs yet.' })); return; }
+  index.forEach(r => box.append(rnEl('div', { cls: 'clay rn-card' },
+    rnEl('div', { cls: 'rn-row' },
+      rnEl('div', {}, rnEl('div', { cls: 'rn-title', text: r.site || 'Search' }),
+        rnEl('div', { cls: 'rn-meta', text: `${rnAgo(r.created)} · ${r.count} job(s)${r.blocked ? ' · ' + r.blocked + ' blocked' : ''}` })),
+      rnEl('button', { cls: 'btn', type: 'button', text: 'Open', onclick: () => rnShowRun(r.id) })))));
+}
+async function rnShowRun(id) {
+  const box = document.getElementById('rnResults');
+  document.getElementById('rnResultsTitle').hidden = false;
+  box.replaceChildren(rnEl('p', { cls: 'muted', text: 'Loading...' }));
+  const data = await rnGetFile(`feed/runs/${id}.json`);
+  box.replaceChildren();
+  if (!data) { box.append(rnEl('p', { cls: 'muted', text: 'That run is not ready yet.' })); return; }
+  const filters = Object.entries(data.filters || {}).map(([k, v]) => `${k} = ${v}`).join(', ');
+  box.append(rnEl('div', { cls: 'clay rn-card' },
+    rnEl('div', { cls: 'rn-title', text: data.site || 'Search' }),
+    rnEl('div', { cls: 'rn-meta', text: rnAgo(data.created) }),
+    rnEl('p', { cls: 'muted', text: data.note }),
+    rnEl('div', { cls: 'rn-meta', text: filters ? 'Filters: ' + filters : 'No filters' })));
+  if (!data.jobs.length) box.append(rnEl('p', { cls: 'muted', text: 'No jobs found.' }));
+  data.jobs.forEach(j => box.append(rnEl('div', { cls: 'clay rn-card' },
+    rnEl('div', { cls: 'rn-title' }, j.title, j.blocked ? rnEl('span', { cls: 'rn-tag', text: 'Blocked: ' + j.blocked_reason }) : ''),
+    rnEl('div', { cls: 'rn-meta', text: `Pay: ${j.pay} · Countries: ${j.countries}` }),
+    rnEl('div', { cls: 'rn-meta' }, rnLink(j.url)))));
+}
+let rnPollTimer = null;
+function rnPollRuns() {
+  clearTimeout(rnPollTimer);
+  let tries = 0;
+  const tick = async () => { await rnLoadRuns().catch(() => {}); if (++tries < 30) rnPollTimer = setTimeout(tick, 20000); };
+  rnPollTimer = setTimeout(tick, 60000);
+}
+async function rnStart() {
+  if (!savedPassword()) return;
+  try { await Promise.all([rnLoadSites(), rnLoadOutstanding(), rnLoadRuns()]); rnSyncMode(); }
+  catch (e) { document.getElementById('rnRunMsg').textContent = e.message; }
+}
+document.getElementById('rnMode').addEventListener('change', rnSyncMode);
+document.getElementById('rnRefresh').addEventListener('click', () => rnLoadRuns().catch(e => alert(e.message)));
+document.getElementById('rnRun').addEventListener('click', async () => {
+  const link = document.getElementById('rnMode').value === 'link';
+  const v = id => document.getElementById(id).value.trim();
+  const msg = document.getElementById('rnRunMsg');
+  msg.className = 'muted'; msg.textContent = 'Starting...';
+  const btn = document.getElementById('rnRun'); btn.disabled = true;
+  try {
+    const d = await rnPost('run', {
+      mode: link ? 'link' : 'site', site_id: v('rnSite'), link_url: v('rnLink'),
+      save_site: document.getElementById('rnSave').checked, site_name: v('rnSiteName'),
+      keyword: v('rnKeyword'), category: v('rnCategory'), domain: v('rnDomain'),
+      language: v('rnLanguage'), country: v('rnCountry'), pay_type: document.getElementById('rnPay').value,
+    });
+    msg.textContent = d.message;
+    rnPollRuns();
+  } catch (e) { msg.textContent = e.message; msg.className = 'muted rn-msg-err'; }
+  btn.disabled = false;
+});
+(function start() {
+  document.querySelector('header').hidden = true;
+  document.querySelector('main').hidden = true;
+  fetch('/api/me', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(me => {
+    if (me && me.open_access) document.getElementById('openBanner').hidden = false;
+  });
+  const saved = sessionStorage.getItem('dashboardPassword') || '';
+  loadFeed(saved).then(feed => { if (feed) showFeed(feed); else document.getElementById('lock').hidden = false; });
+})();
+</script>
+<script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
+</body></html>
