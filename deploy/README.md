@@ -1,6 +1,11 @@
 # Job search service: setup
 
-This is the current version. It runs on Render (dashboard, background worker and scheduling), with Neon Postgres for state.
+This is the current version. The website is hosted on Vercel. The bot runs on Render: the dashboard server, the background worker (which also runs the scheduled searches), and Neon Postgres for state. There are no GitHub workflows and no external cron.
+
+## How the pieces connect
+- **Vercel** serves the dashboard pages (`dashboard-new/`). Every `/api/` and `/auth/` request is forwarded to Render by `api/proxy.js`, and cookies pass through unchanged.
+- **Render** runs the dashboard server (web service) and the worker (background service). The worker queues each active user's job search every 6 hours.
+- **Google sign-in** redirects to the Vercel address, so the redirect address must be `https://<your-vercel-domain>/auth/callback`.
 
 ## What runs where
 - **Dashboard (web service):** `deploy/server.py`. Serves the dashboard and its actions. Users sign in with Google.
@@ -9,6 +14,8 @@ This is the current version. It runs on Render (dashboard, background worker and
 - **User settings and documents:** kept in each user's own Google Drive (an encrypted settings file, and the documents they pick).
 
 ## Settings on Render
+- `RENDER_URL` is set on Vercel, not Render: it's the Render web service address.
+- `PUBLIC_URL` on Render is the Vercel address, for example `https://roi.vercel.app`.
 - `DATABASE_URL`, from the Neon connection string (with `sslmode=require`).
 - `MASTER_KEY`: a Fernet key. Keep a copy somewhere safe. Without it, saved settings cannot be read.
 - `SESSION_SECRET`: a long random value (the blueprint generates it).
@@ -29,4 +36,4 @@ Personal files (CV, certificates, profile, the application history) are not in t
 `python deploy/store.py backup` writes every saved file to a local `backups/` folder. Do this regularly.
 
 ## Older version
-The GitHub Actions and Netlify/Vercel version is kept under the tag `legacy-github-version`.
+The GitHub Actions version is kept under the tag `legacy-github-version`. It is no longer used.
